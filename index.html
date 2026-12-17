@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pedro Mazieiro</title>
-<meta name="claude:search" content="Site pessoal de portfólio de um profissional de automação financeira para pequenas empresas. Mostra quem ele é, os serviços, casos reais de trabalho, projetos no GitHub e formas de contato. Visual verde escuro com um painel financeiro ilustrado na abertura, no estilo de página de apresentação profissional.">
-<meta name="description" content="Pequenos sistemas de gestão financeira para pequenas empresas: fluxo de caixa, precificação, DRE e painéis que se atualizam sozinhos.">
+<meta name="claude:search" content="Site pessoal de portfólio de um analista de negócios para pequenas empresas. Mostra quem ele é, a oferta de entrada, os serviços, casos reais de trabalho, projetos no GitHub e formas de contato. Visual verde escuro com um painel financeiro ilustrado na abertura, no estilo de página de apresentação profissional.">
+<meta name="description" content="Análise de negócios para pequenas empresas: processos organizados, pequenos sistemas e painéis. Comece pelo controle de fluxo de caixa com painel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -85,6 +85,12 @@ nav .links a:hover,nav .links a:focus-visible{opacity:1;text-decoration:underlin
 .card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
 .card p{color:var(--soft);margin:0}
 
+.offer{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;background:var(--deep);color:#fff;border-radius:20px;padding:clamp(22px,4vw,40px);margin-top:20px}
+@media(max-width:760px){.offer{grid-template-columns:minmax(0,1fr)}}
+.offer h3{font-size:clamp(22px,2.6vw,30px);color:var(--lime)}
+.offer p{color:#e2efe9;margin:0}
+.offer ul{margin:0;padding-left:20px;display:grid;gap:8px}
+.offer li::marker{color:var(--lime)}
 /* casos */
 .case{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid var(--line)}
 .case:last-child{border-bottom:1px solid var(--line)}
@@ -138,10 +144,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <header class="hero band">
   <div class="wrap">
     <div>
-      <h1>Pequenos sistemas de gestão para pequenas empresas</h1>
-      <p class="lead">Sistemas sob medida para controle financeiro, vendas e rotinas do dia a dia, com painéis que se atualizam sozinhos. Você para de copiar números de um lado para o outro e passa a enxergar quanto entra, quanto sai e quanto sobra.</p>
+      <h1>Seu caixa organizado e visível em um painel</h1>
+      <p class="lead">Sou analista de negócios e ajudo pequenas empresas a organizar processos, criar pequenos sistemas e acompanhar os números certos. O primeiro passo é o seu fluxo de caixa: você para de copiar números de um lado para o outro e passa a enxergar quanto entra, quanto sai e quanto sobra.</p>
       <div class="btns">
-        <a class="btn main" href="#contato">Pedir uma avaliação grátis</a>
+        <a class="btn main" href="#contato">Avaliar meu caixa grátis</a>
         <a class="btn" href="#casos">Ver casos</a>
       </div>
     </div>
@@ -165,9 +171,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="wrap">
     <div>
       <h2>Quem sou eu</h2>
-      <p class="lead">Sou o Pedro. Trabalho com gestão administrativa e financeira e análise de dados, e enxergo as finanças de uma empresa como um sistema.</p>
+      <p class="lead">Sou o Pedro, analista de negócios. Trabalho com processos, gestão financeira e análise de dados, e enxergo uma empresa como um sistema: cada processo gera números, e os números mostram onde o processo falha.</p>
       <p>Comecei organizando processos e controles no dia a dia de uma operação com muito volume, muitos prazos e pouca margem para erro. Ali aprendi que a maior parte das horas perdidas vem de controles espalhados, conferências manuais e relatórios montados na mão todo mês.</p>
-      <p>Hoje ajudo pequenas empresas e autônomos a resolver exatamente isso. Meu ponto forte é o raciocínio lógico-matemático: monto sistemas que não quebram quando o negócio cresce. Uso inteligência artificial para entregar mais rápido, sem abrir mão de conferir cada regra e cada cálculo.</p>
+      <p>Hoje ajudo pequenas empresas e autônomos a resolver exatamente isso: primeiro entendo o processo, depois automatizo o que é repetitivo e, por fim, coloco os indicadores em um painel. Meu ponto forte é o raciocínio lógico-matemático: monto sistemas que não quebram quando o negócio cresce. Uso inteligência artificial para entregar mais rápido, sem abrir mão de conferir cada regra e cada cálculo.</p>
       <p>Atendo 100% online, no Brasil todo.</p>
     </div>
     <div class="facts">
@@ -180,8 +186,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <section id="servicos" class="services band">
   <div class="wrap">
-    <h2>O que eu faço</h2>
-    <p class="lead">Tudo sob medida para o jeito que o seu dinheiro circula hoje.</p>
+    <h2>Comece pelo caixa</h2>
+    <div class="offer">
+      <div>
+        <h3>Controle de fluxo de caixa com painel</h3>
+        <p>Um pequeno sistema montado para o jeito que o seu dinheiro circula hoje. Em poucos dias você sabe quanto tem, quanto vai entrar, o que vence na semana e quanto realmente sobra no fim do mês.</p>
+      </div>
+      <ul>
+        <li>Contas a pagar e a receber em um só lugar</li>
+        <li>Saldo projetado para as próximas semanas</li>
+        <li>Alerta do que vence nos próximos 7 dias</li>
+        <li>Painel com entradas, saídas e margem do mês</li>
+      </ul>
+    </div>
+    <h2 style="margin-top:56px">Quando o caixa estiver em ordem</h2>
+    <p class="lead">Com os números à vista, fica fácil enxergar o próximo gargalo. Aí entra o serviço completo.</p>
     <div class="grid" id="services"></div>
   </div>
 </section>
@@ -215,8 +234,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <section id="contato" class="contact band">
   <div class="wrap">
     <div>
-      <h2>Vamos ver se dá para automatizar o seu controle?</h2>
-      <p class="lead">Me conte como você controla as finanças hoje. Respondo em até 24 horas com uma sugestão, sem compromisso.</p>
+      <h2>Quer ver o seu caixa com clareza?</h2>
+      <p class="lead">Me conte como você controla o dinheiro da empresa hoje. Respondo em até 24 horas com uma sugestão, sem compromisso.</p>
       <p>Também atendo pelo Workana, 99Freelas e Fiverr.</p>
     </div>
     <div class="btns">
@@ -228,7 +247,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <footer>
   <div class="wrap">
-    <span>Pedro Mazieiro · Automação financeira para pequenas empresas</span>
+    <span>Pedro Mazieiro · Análise de negócios para pequenas empresas</span>
     <span>Atendimento online em todo o Brasil</span>
   </div>
 </footer>
@@ -236,11 +255,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <script>
 {
   const services = [
-    ["Fluxo de caixa", "Contas a pagar e a receber, saldo projetado e alerta do que vence na semana."],
-    ["Painéis (dashboards)", "Faturamento, despesas e margem em uma tela, atualizados sem você mexer."],
-    ["Automações", "Apps Script no Google Sheets e recursos do Excel: relatórios automáticos, importação de extratos, avisos por e-mail."],
+    ["Mapeamento de processos", "Desenho como o trabalho acontece hoje, do pedido ao pagamento, e mostro onde se perde tempo e dinheiro."],
+    ["Pequenos sistemas sob medida", "Controles de vendas, estoque, pedidos ou equipe, com padrão de preenchimento e sem retrabalho."],
+    ["Automações", "Relatórios que se montam sozinhos, importação de extratos, avisos de vencimento por e-mail."],
+    ["Painéis e indicadores (BI)", "Faturamento, despesas, margem e produtividade em uma tela, atualizados sem você mexer."],
     ["Precificação e DRE", "Quanto cobrar a partir do custo e da margem, e quanto o negócio realmente lucra no mês."],
-    ["Organização de controles antigos", "Aquele arquivo que ninguém mais entende vira um sistema limpo e documentado."],
     ["Simulações", "E se eu aumentar o preço em 10%? E se contratar mais uma pessoa? O sistema responde."]
   ];
   const cases = [
