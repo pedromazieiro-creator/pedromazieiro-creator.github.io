@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Mazieiro</title>
+<meta name="claude:search" content="Site pessoal de portfólio de um profissional de automação financeira para pequenas empresas. Mostra quem ele é, os serviços, casos reais de trabalho, projetos no GitHub e formas de contato. Visual verde escuro com um painel financeiro ilustrado na abertura, no estilo de página de apresentação profissional.">
+<meta name="description" content="Planilhas financeiras e automações para pequenas empresas: fluxo de caixa, precificação, DRE e painéis que se atualizam sozinhos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--deep:#00463c;--deep2:#003129;--lime:#e6f5c8;--coral:#ff6f59;
+--bg:light-dark(#ffffff,#0d1a17);--ink:light-dark(#10201c,#e8efe9);--soft:light-dark(#4a5c57,#a9bbb4);
+--line:light-dark(#dbe4e0,#24372f);--panel:light-dark(#f3f7f4,#13241f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+h3{font-size:20px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft)}
+
+/* topo */
+nav{position:sticky;top:0;z-index:5;background:var(--deep2);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-family:"Inter Tight";font-size:18px;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{text-decoration:none;opacity:.85;white-space:nowrap;font-size:15px;padding:10px 0}
+nav .links a:hover,nav .links a:focus-visible{opacity:1;text-decoration:underline}
+@media(max-width:640px){nav .links{display:none}}
+
+/* abertura */
+.hero{background:var(--deep);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(36px,5.2vw,56px);margin-bottom:18px}
+.hero .lead{color:var(--lime);font-size:19px;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--lime)}
+.btn.main{background:var(--lime);color:var(--deep2)}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* painel ilustrado */
+.dash{background:#0a3a32;border:1px solid #1f5a4f;border-radius:18px;padding:20px;box-shadow:0 30px 60px -30px #000a}
+.dash .bar{display:flex;gap:6px;margin-bottom:16px}
+.dash .bar i{width:10px;height:10px;border-radius:50%;background:#2f6f62}
+.dash .bar span{margin-left:auto;font-size:13px;color:#9fc7bb}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.kpi{background:#0f463c;border-radius:12px;padding:12px}
+.kpi small{display:block;font-size:13px;color:#9fc7bb}
+.kpi strong{font:700 clamp(18px,2.2vw,24px) "Inter Tight";color:#fff;white-space:nowrap}
+.kpi em{font-style:normal;font-size:13px;color:var(--lime)}
+.kpi.warn em{color:var(--coral)}
+.chart{display:flex;align-items:flex-end;gap:8px;height:150px;padding:0 4px;border-bottom:1px solid #2f6f62}
+.col{flex:1;display:flex;gap:3px;align-items:flex-end;height:100%}
+.col div{flex:1;border-radius:4px 4px 0 0}
+.col .in{background:var(--lime)}
+.col .out{background:#4e8f80}
+.months{display:flex;gap:8px;padding:6px 4px 0}
+.months span{flex:1;text-align:center;font-size:13px;color:#9fc7bb}
+.legend{display:flex;gap:16px;font-size:13px;color:#cfe3dc;margin-top:12px;flex-wrap:wrap}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.note{font-size:13px;color:#9fc7bb;margin-top:10px}
+
+/* sobre */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.facts{display:grid;gap:14px;align-content:start}
+.fact{border-top:3px solid var(--deep);padding-top:12px}
+:root .fact{border-color:light-dark(var(--deep),var(--lime))}
+.fact strong{font:700 30px "Inter Tight";display:block}
+.fact span{color:var(--soft)}
+
+/* serviços */
+.services{background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card p{color:var(--soft);margin:0}
+
+/* casos */
+.case{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.case:last-child{border-bottom:1px solid var(--line)}
+@media(max-width:640px){.case{grid-template-columns:minmax(0,1fr);gap:8px}}
+.case .big{font:700 clamp(34px,4vw,46px) "Inter Tight";color:light-dark(var(--deep),var(--lime));line-height:1}
+.case .tag{display:block;font-size:14px;color:var(--soft);margin-top:6px}
+.case .status{display:inline-block;font-size:13px;padding:3px 10px;border-radius:999px;background:light-dark(#ffe3de,#4a1f19);color:light-dark(#8a2414,#ffc2b8);margin-top:6px}
+
+/* processo */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;counter-reset:s}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{padding:0 18px 0 0;position:relative}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--deep);color:#fff;font:700 18px "Inter Tight";margin-bottom:12px}
+.step p{color:var(--soft);margin:0}
+
+/* github */
+.code{background:var(--deep2);color:#fff}
+.code .lead{color:var(--lime)}
+.repo{display:block;background:#0a3a32;border:1px solid #1f5a4f;border-radius:16px;padding:22px;text-decoration:none}
+.repo:hover,.repo:focus-visible{border-color:var(--lime)}
+.repo p{color:#cfe3dc;margin:0 0 10px}
+.repo small{font-size:13px;color:#9fc7bb}
+.code .grid .repo.soon{border-style:dashed}
+
+/* contato */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact .btn{border-color:var(--deep);color:light-dark(var(--deep),var(--lime))}
+.contact .btn.main{background:var(--deep);color:#fff}
+footer{background:var(--deep2);color:#9fc7bb;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Seções">
+  <div class="wrap">
+    <b>Pedro Mazieiro</b>
+    <div class="links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#casos">Casos</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Planilhas financeiras e automações para pequenas empresas</h1>
+      <p class="lead">Fluxo de caixa, precificação, DRE e painéis que se atualizam sozinhos, em Google Sheets e Excel. Você para de copiar números de um lado para o outro e passa a enxergar quanto entra, quanto sai e quanto sobra.</p>
+      <div class="btns">
+        <a class="btn main" href="#contato">Pedir uma avaliação grátis</a>
+        <a class="btn" href="#casos">Ver casos</a>
+      </div>
+    </div>
+
+    <figure class="dash" aria-label="Exemplo de painel de fluxo de caixa">
+      <div class="bar"><i></i><i></i><i></i><span>Fluxo de caixa · 1º semestre</span></div>
+      <div class="kpis">
+        <div class="kpi"><small>Entradas</small><strong>R$ 48,2 mil</strong><br><em>+9% no mês</em></div>
+        <div class="kpi"><small>Saídas</small><strong>R$ 39,7 mil</strong><br><em>−1% no mês</em></div>
+        <div class="kpi warn"><small>A vencer em 7 dias</small><strong>R$ 4,1 mil</strong><br><em>3 contas</em></div>
+      </div>
+      <div class="chart" id="chart"></div>
+      <div class="months" id="months"></div>
+      <div class="legend"><span><b style="background:var(--lime)"></b>Entradas</span><span><b style="background:#4e8f80"></b>Saídas</span></div>
+      <figcaption class="note">Dados fictícios, para ilustrar o tipo de painel que eu monto.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section id="sobre" class="about band">
+  <div class="wrap">
+    <div>
+      <h2>Quem sou eu</h2>
+      <p class="lead">Sou o Pedro. Trabalho com gestão administrativa e financeira e análise de dados, e enxergo as finanças de uma empresa como um sistema.</p>
+      <p>Comecei organizando processos e planilhas no dia a dia de um cartório, uma operação com muito volume, muitos prazos e pouca margem para erro. Ali aprendi que a maior parte das horas perdidas vem de planilhas espalhadas, conferências manuais e relatórios montados na mão todo mês.</p>
+      <p>Hoje ajudo pequenas empresas e autônomos a resolver exatamente isso. Meu ponto forte é o raciocínio lógico-matemático: monto planilhas que não quebram quando o negócio cresce. Uso inteligência artificial para entregar mais rápido, sem abrir mão de conferir cada fórmula.</p>
+      <p>Atendo 100% online, no Brasil todo.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><strong>14 → 1</strong><span>planilhas unificadas em um só controle</span></div>
+      <div class="fact"><strong>Desde 2021</strong><span>histórico organizado em um painel por competência</span></div>
+      <div class="fact"><strong>Sheets e Excel</strong><span>com Apps Script, QUERY, PROCX e tabelas dinâmicas</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="services band">
+  <div class="wrap">
+    <h2>O que eu faço</h2>
+    <p class="lead">Tudo sob medida para o jeito que o seu dinheiro circula hoje.</p>
+    <div class="grid" id="services"></div>
+  </div>
+</section>
+
+<section id="casos" class="band">
+  <div class="wrap">
+    <h2>Casos reais</h2>
+    <p class="lead">Trabalhos feitos na rotina administrativa e financeira de um cartório. Detalhes internos e dados ficam de fora por sigilo.</p>
+    <div id="cases" style="margin-top:28px"></div>
+  </div>
+</section>
+
+<section class="services band">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section id="projetos" class="code band">
+  <div class="wrap">
+    <h2>Projetos no GitHub</h2>
+    <p class="lead">Modelos e automações abertos, com dados fictícios, para você ver como eu trabalho antes de contratar.</p>
+    <div class="grid" id="repos"></div>
+    <div class="btns" style="margin-top:28px">
+      <a class="btn" href="https://github.com/pedromazieiro-creator">Ver meu GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contact band">
+  <div class="wrap">
+    <div>
+      <h2>Vamos ver se dá para automatizar o seu controle?</h2>
+      <p class="lead">Me conte como você controla as finanças hoje. Respondo em até 24 horas com uma sugestão, sem compromisso.</p>
+      <p>Também atendo pelo Workana, 99Freelas e Fiverr.</p>
+    </div>
+    <div class="btns">
+      <a class="btn main" href="https://www.linkedin.com/in/pedromazieiro">Falar no LinkedIn</a>
+      <a class="btn" href="https://github.com/pedromazieiro-creator">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Pedro Mazieiro · Automação financeira para pequenas empresas</span>
+    <span>Atendimento online em todo o Brasil</span>
+  </div>
+</footer>
+
+<script>
+{
+  const services = [
+    ["Fluxo de caixa", "Contas a pagar e a receber, saldo projetado e alerta do que vence na semana."],
+    ["Painéis (dashboards)", "Faturamento, despesas e margem em uma tela, atualizados sem você mexer."],
+    ["Automações", "Apps Script no Google Sheets e recursos do Excel: relatórios automáticos, importação de extratos, avisos por e-mail."],
+    ["Precificação e DRE", "Quanto cobrar a partir do custo e da margem, e quanto o negócio realmente lucra no mês."],
+    ["Organização de planilhas antigas", "Aquela planilha que ninguém mais entende vira um controle limpo e documentado."],
+    ["Simulações", "E se eu aumentar o preço em 10%? E se contratar mais uma pessoa? A planilha responde."]
+  ];
+  const cases = [
+    ["14 → 1", "Unificação de controles", "Pedidos de certidões entre cartórios ficavam espalhados em 14 planilhas. Juntei tudo em um controle único, com padrão de preenchimento e filtros, o que acabou com retrabalho e busca em vários arquivos.", ""],
+    ["2021 →", "Painel de atos por competência", "Montei um painel que organiza os atos realizados por mês de competência desde 2021, para a gestão acompanhar volume e receita ao longo do tempo sem montar relatório na mão.", ""],
+    ["Cobrança", "Automação de orçamento, cobrança e baixa", "Desenhei uma ferramenta que gera o orçamento, acompanha a cobrança e dá baixa no pagamento. O projeto foi aprovado pela gestão e aguarda a implantação pela equipe de TI.", "Aprovado, implantação em andamento"]
+  ];
+  const steps = [
+    ["Conversa", "Você me conta como controla o dinheiro hoje. Sem custo."],
+    ["Proposta", "Mostro o que dá para automatizar, o prazo e o valor."],
+    ["Entrega", "Planilha pronta e um vídeo curto explicando o uso."],
+    ["Ajustes", "15 dias de ajustes inclusos depois da entrega."]
+  ];
+  const repos = [
+    ["Fluxo de caixa automático", "Modelo em Google Sheets com Apps Script: lançamentos, saldo projetado e alerta de vencimentos.", "Em breve", "https://github.com/pedromazieiro-creator"]
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+
+  document.getElementById("services").innerHTML = services.map(([t, d]) =>
+    `<div class="card"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+
+  document.getElementById("cases").innerHTML = cases.map(([n, t, d, s]) =>
+    `<div class="case"><div><div class="big">${esc(n)}</div></div><div><h3>${esc(t)}</h3><p>${esc(d)}</p>${s ? `<span class="status">${esc(s)}</span>` : ""}</div></div>`).join("");
+
+  document.getElementById("steps").innerHTML = steps.map(([t, d]) =>
+    `<div class="step"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+
+  document.getElementById("repos").innerHTML = repos.map(([t, d, s, u]) =>
+    `<a class="repo soon" href="${esc(u)}"><h3>${esc(t)}</h3><p>${esc(d)}</p><small>${esc(s)}</small></a>`).join("");
+
+  // gráfico fictício do painel
+  const data = [["Jan",38,35],["Fev",36,37],["Mar",41,36],["Abr",43,38],["Mai",44,40],["Jun",48,40]];
+  const max = 50;
+  document.getElementById("chart").innerHTML = data.map(([m, a, b]) =>
+    `<div class="col" title="${m}: entradas R$ ${a} mil, saídas R$ ${b} mil"><div class="in" style="height:${a/max*100}%"></div><div class="out" style="height:${b/max*100}%"></div></div>`).join("");
+  document.getElementById("months").innerHTML = data.map(([m]) => `<span>${m}</span>`).join("");
+}
+</script>
+</body>
+</html>
