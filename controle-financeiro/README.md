@@ -1,46 +1,55 @@
-# Controle Financeiro para pequenas empresas
+# Aurora Finanças · o dono do café entende o caixa em 5 segundos
 
-Pequeno sistema de gestão financeira para negócios que hoje controlam o caixa "de cabeça" ou em várias planilhas soltas. Ele organiza entradas e saídas, mostra o que está a pagar e a receber, avisa sobre contas atrasadas e monta a DRE do ano automaticamente.
+> Caso fictício para portfólio. O Café Aurora não existe e todos os números foram inventados.
 
-**[Abrir a demonstração](https://pedromazieiro-creator.github.io/controle-financeiro/demo/)** · roda no navegador, sem login.
+**[Abrir o sistema (demonstração)](https://pedromazieiro-creator.github.io/controle-financeiro/app/)** · roda no navegador, sem login.
 
-![Painel do sistema](docs/painel.png)
+![Tela inicial do Aurora Finanças](docs/inicio.png)
 
 ## O problema
 
-Em pequenos negócios é comum o dono saber quanto vendeu, mas não quanto sobrou. Contas vencem sem ninguém perceber, o dinheiro de cartão e aplicativo cai em datas diferentes, e o lucro real só aparece (quando aparece) no fim do ano, pelo contador.
+O Café Aurora vendia bem, mas a dona nunca sabia responder três perguntas: *estou tendo lucro?*, *o dinheiro aguenta até o fim do mês?* e *para onde está indo o que eu vendo?*. Ela anotava tudo numa planilha cheia de abas e fórmulas que só o contador entendia, e descobria problemas quando já era tarde: uma conta atrasada, um fornecedor que tinha subido o preço.
 
-## O que o sistema faz
+## A solução
 
-- **Lançamentos:** cada movimentação em uma linha. O tipo (entrada ou saída) e o grupo da DRE vêm da categoria, então não há como classificar errado.
-- **Contas a pagar e a receber:** tudo que está pendente, ordenado por vencimento, com destaque para o que já venceu.
-- **Fluxo de caixa mensal:** entradas e saídas por categoria, mês a mês, com saldo acumulado.
-- **DRE simplificada:** receita, impostos, custos variáveis, margem de contribuição, despesas fixas e resultado.
-- **Ponto de equilíbrio:** quanto a empresa precisa faturar por mês para pagar todos os custos fixos.
-- **Painel:** saldo em caixa, resultado, margem, pendências e gráfico de entradas x saídas.
+Um sistema simples, com cara de aplicativo, em que ela lança o que entrou e o que saiu e recebe de volta **respostas em português claro**, não tabelas:
 
-## Duas versões
+- **Sinal verde, amarelo ou vermelho** dizendo se o negócio está saudável, com o lucro dos últimos 30 dias.
+- **Fôlego do caixa:** "com o dinheiro de hoje, o café paga as contas por 111 dias".
+- **Meta para não ter prejuízo:** quanto falta vender no mês para cobrir os custos fixos.
+- **Contas da semana** com botão "Paguei" / "Recebi", e as atrasadas em destaque.
+- **O que o sistema percebeu:** alertas automáticos, como *"o custo com ingredientes subiu: de cada R$ 100 vendidos, R$ 30 vão para ingredientes (antes eram R$ 29)"*.
+- **Para onde foi o dinheiro:** "de cada R$ 100 vendidos, sobraram R$ 14", com a DRE completa escondida em "ver detalhes" para quando o contador pedir.
 
-| Versão | Para quem | Onde |
-|---|---|---|
-| Planilha (Excel / Google Sheets) | Uso no dia a dia, sem instalar nada | [`planilha/controle-financeiro.xlsx`](planilha/controle-financeiro.xlsx) |
-| Demonstração web | Testar a lógica em um clique | [`demo/`](demo/) |
-
-Na planilha, todas as contas são fórmulas (`SUMIFS`, `VLOOKUP`, `COUNTIFS`): basta lançar uma nova linha e Fluxo de Caixa, DRE e Painel se atualizam. Listas suspensas evitam erros de digitação e lançamentos atrasados ficam em vermelho. Para usar no Google Sheets, abra o arquivo pelo Google Drive.
-
-| Lançamentos | DRE |
+| Para onde foi o dinheiro | Contas a pagar e receber |
 |---|---|
-| ![Lançamentos](docs/lancamentos.png) | ![DRE](docs/dre.png) |
+| ![Relatório](docs/relatorio.png) | ![Contas](docs/contas.png) |
 
-## Como foi feito
+## Por que Google Sheets por trás
 
-- `planilha/gerar_planilha.py` gera a planilha e os dados de exemplo com Python + openpyxl. A mesma base alimenta a demo, então os números batem nas duas versões.
-- `demo/` é HTML, CSS e JavaScript puro, sem frameworks. Os dados que você adiciona ficam salvos só no seu navegador (localStorage).
+A dona do café já usava a conta Google. Os dados ficam numa planilha dela (backup, histórico e acesso do contador de graça), mas **ninguém precisa mexer na planilha**: o dia a dia acontece só nas telas. Sem mensalidade de software e sem instalar nada.
 
-## Dados
+## Como instalar numa planilha Google
 
-Todos os dados são fictícios. O "Café Aurora" não existe; os valores foram gerados com variação sazonal para parecerem um ano real de um café pequeno.
+1. Crie uma planilha Google nova e abra **Extensões → Apps Script**.
+2. Cole o conteúdo de [`apps-script/Code.gs`](apps-script/Code.gs) no arquivo `Code.gs`.
+3. Crie um arquivo HTML chamado `Index` e cole o conteúdo de [`apps-script/Index.html`](apps-script/Index.html).
+4. Rode a função `instalar` uma vez (o Google vai pedir autorização). Ela cria as abas com os cabeçalhos.
+5. Opcional: importe os arquivos da pasta [`dados/`](dados/) (`lancamentos.csv` vai na aba Lançamentos) para começar com os dados de exemplo.
+6. Em **Implantar → Nova implantação → App da Web**, gere o link. Esse link é o sistema.
+
+O sistema também abre pela própria planilha, no menu que aparece ao lado de "Ajuda".
+
+## Estrutura
+
+| Pasta | O que tem |
+|---|---|
+| `app/` | As telas (HTML, CSS e JavaScript puro). Rodam sozinhas no navegador como demonstração. |
+| `apps-script/` | O back-end para Google Apps Script e o `Index.html` com as telas prontas para colar. |
+| `dados/` | Gerador dos dados fictícios (Python) e os CSVs para importar na planilha. |
+
+`apps-script/montar.py` junta os arquivos de `app/` num único `Index.html`, porque o Apps Script não serve arquivos separados. O mesmo código de tela funciona nos dois lugares: se estiver dentro do Google, lê e grava na planilha; se não, usa os dados de demonstração.
 
 ---
 
-Feito por **Pedro Mazieiro** · sistemas sob medida para organizar finanças, vendas e rotinas de pequenas empresas. [LinkedIn](https://www.linkedin.com/in/pedromazieiro) · [Site](https://pedromazieiro-creator.github.io)
+Projeto de portfólio de **Pedro Mazieiro**: pequenos sistemas sob medida para organizar finanças, vendas e rotinas de pequenas empresas. [Site](https://pedromazieiro-creator.github.io) · [LinkedIn](https://www.linkedin.com/in/pedromazieiro)

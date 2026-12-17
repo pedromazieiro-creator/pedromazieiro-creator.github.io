@@ -1,49 +1,59 @@
-# Controle de RH para pequenas empresas
+# Bem Viver Pessoas · nenhuma férias vencida pega a clínica de surpresa
 
-Pequeno sistema de gestão de pessoas para empresas com 5 a 50 funcionários que ainda não têm um software de RH. Ele reúne o cadastro da equipe, controla férias e prazos da CLT, acompanha o banco de horas e estima o custo real da folha por setor.
+> Caso fictício para portfólio. A Clínica Bem Viver e sua equipe não existem; nomes e números foram gerados aleatoriamente.
 
-**[Abrir a demonstração](https://pedromazieiro-creator.github.io/controle-rh/demo/)** · roda no navegador, sem login.
+**[Abrir o sistema (demonstração)](https://pedromazieiro-creator.github.io/controle-rh/app/)** · roda no navegador, sem login.
 
-![Painel de RH](docs/painel.png)
+![Tela inicial do Bem Viver Pessoas](docs/inicio.png)
 
 ## O problema
 
-Em empresas pequenas o RH costuma ser "o dono e o contador". Férias vencem sem ninguém perceber (e pela CLT passam a ser pagas em dobro), o banco de horas fica no papel e ninguém sabe quanto cada setor custa de verdade, com FGTS e provisões.
+A clínica tem 21 funcionários e nenhum setor de RH. Férias eram controladas de memória, e uma enfermeira passou do prazo, o que pela CLT obriga a pagar as férias **em dobro**. O banco de horas ficava no papel e ninguém sabia quanto a equipe custava de verdade, com FGTS, 13º e férias.
 
-## O que o sistema faz
+## A solução
 
-- **Cadastro da equipe:** cargo, setor, admissão, salário e desligamento. Status e tempo de casa são calculados.
-- **Férias pela regra da CLT:** a cada 12 meses a pessoa ganha 30 dias, que precisam ser tirados nos 12 meses seguintes. O sistema calcula o saldo, o prazo e a situação de cada um:
-  - **Em dia** · nada pendente, ou férias já programadas;
-  - **A programar** · tem saldo, prazo distante;
-  - **Programar já** · prazo nos próximos 90 dias;
-  - **Vencida** · passou do prazo, risco de pagar em dobro.
-- **Férias fracionadas:** aceita períodos de 5 a 30 dias (ex.: 20 + 10).
-- **Banco de horas:** horas extras e compensações por pessoa, com saldo atualizado.
-- **Folha resumida:** salário, FGTS, provisão de 13º e de férias com 1/3, por setor.
-- **Painel:** funcionários ativos, custo da folha, turnover do ano, tempo médio de casa, alertas de férias e aniversariantes do mês.
+Um sistema de RH que transforma as regras da CLT em avisos simples:
 
-## Duas versões
+- **"O que fazer":** lista de pendências em ordem de urgência, com botão para resolver na hora.
+  - férias vencidas, com o custo do pagamento em dobro;
+  - quem precisa sair de férias nos próximos 90 dias;
+  - fim do contrato de experiência (45 e 90 dias);
+  - quem passou de 40 horas extras acumuladas.
+- **Quem está fora** hoje e quem sai nas próximas semanas.
+- **Linha do tempo de férias** dos próximos 6 meses, com o prazo-limite de cada pessoa.
+- **Banco de horas** com o valor que as horas custariam se fossem pagas.
+- **Custo real da equipe:** "para cada R$ 100 de salário, a clínica gasta R$ 127", e quanto guardar por mês para 13º e férias.
 
-| Versão | Para quem | Onde |
-|---|---|---|
-| Planilha (Excel / Google Sheets) | Uso no dia a dia, sem instalar nada | [`planilha/controle-rh.xlsx`](planilha/controle-rh.xlsx) |
-| Demonstração web | Testar a lógica em um clique | [`demo/`](demo/) |
-
-| Equipe | Folha por setor |
+| Férias | Custo da equipe |
 |---|---|
-| ![Equipe](docs/equipe.png) | ![Folha](docs/folha.png) |
+| ![Férias](docs/ferias.png) | ![Custos](docs/custos.png) |
 
-## Como foi feito
+## Regras usadas
 
-- `planilha/gerar_planilha.py` gera a planilha e os dados de exemplo com Python + openpyxl. As regras de férias usam `DATEDIF` e `EDATE`; os totais usam `SUMIFS`, `COUNTIFS` e `AVERAGEIFS`. Tudo continua funcionando quando novos funcionários, férias ou horas são lançados.
-- `demo/` é HTML, CSS e JavaScript puro, sem frameworks, com as mesmas regras da planilha. As férias que você programa ficam salvas só no seu navegador.
+- A cada 12 meses de trabalho a pessoa ganha 30 dias de férias, que precisam ser tirados nos 12 meses seguintes (CLT, arts. 130 e 134). Férias podem ser divididas em até 3 períodos.
+- Encargos estimados para empresa do Simples Nacional (sem INSS patronal): FGTS de 8% e reservas de 1/12 para o 13º e 1/12 + 1/3 para as férias. É uma estimativa e não substitui a contabilidade.
 
-## Observações
+## Como instalar numa planilha Google
 
-- Os encargos são uma estimativa para empresas do Simples Nacional (sem INSS patronal) e não substituem o cálculo da contabilidade.
-- Todos os dados são fictícios. A "Clínica Bem Viver" e seus funcionários não existem; os nomes foram gerados aleatoriamente.
+1. Crie uma planilha Google nova e abra **Extensões → Apps Script**.
+2. Cole o conteúdo de [`apps-script/Code.gs`](apps-script/Code.gs) no arquivo `Code.gs`.
+3. Crie um arquivo HTML chamado `Index` e cole o conteúdo de [`apps-script/Index.html`](apps-script/Index.html).
+4. Rode a função `instalar` uma vez (o Google vai pedir autorização). Ela cria as abas com os cabeçalhos.
+5. Opcional: importe os arquivos da pasta [`dados/`](dados/) nas abas de mesmo nome para começar com os dados de exemplo.
+6. Em **Implantar → Nova implantação → App da Web**, gere o link. Esse link é o sistema.
+
+O sistema também abre pela própria planilha, no menu que aparece ao lado de "Ajuda".
+
+## Estrutura
+
+| Pasta | O que tem |
+|---|---|
+| `app/` | As telas (HTML, CSS e JavaScript puro). Rodam sozinhas no navegador como demonstração. |
+| `apps-script/` | O back-end para Google Apps Script e o `Index.html` com as telas prontas para colar. |
+| `dados/` | Gerador dos dados fictícios (Python) e os CSVs para importar na planilha. |
+
+`apps-script/montar.py` junta os arquivos de `app/` num único `Index.html`, porque o Apps Script não serve arquivos separados. O mesmo código de tela funciona nos dois lugares: se estiver dentro do Google, lê e grava na planilha; se não, usa os dados de demonstração.
 
 ---
 
-Feito por **Pedro Mazieiro** · sistemas sob medida para organizar finanças, vendas e rotinas de pequenas empresas. [LinkedIn](https://www.linkedin.com/in/pedromazieiro) · [Site](https://pedromazieiro-creator.github.io)
+Projeto de portfólio de **Pedro Mazieiro**: pequenos sistemas sob medida para organizar finanças, vendas e rotinas de pequenas empresas. [Site](https://pedromazieiro-creator.github.io) · [LinkedIn](https://www.linkedin.com/in/pedromazieiro)

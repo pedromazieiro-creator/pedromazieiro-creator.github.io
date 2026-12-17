@@ -1,0 +1,1580 @@
+Pedido,Data,Cliente,Vendedor,Canal,Produto,Qtd,Desconto
+V0001,02/01/2026,Rafael Moura,Loja online,Site,P10,3,5%
+V0002,02/01/2026,Aline Moura,Ana,Loja,P01,2,5%
+V0003,03/01/2026,Patrícia Moura,Carla,Loja,P04,3,0%
+V0003,03/01/2026,Patrícia Moura,Carla,Loja,P08,3,5%
+V0003,03/01/2026,Patrícia Moura,Carla,Loja,P02,1,0%
+V0004,03/01/2026,Lucas Barros,Ana,Loja,P09,1,0%
+V0005,03/01/2026,Aline Moura,Carla,Instagram,P11,3,0%
+V0005,03/01/2026,Aline Moura,Carla,Instagram,P04,1,5%
+V0005,03/01/2026,Aline Moura,Carla,Instagram,P04,1,0%
+V0006,05/01/2026,Gustavo Pires,Ana,WhatsApp,P01,1,0%
+V0006,05/01/2026,Gustavo Pires,Ana,WhatsApp,P07,1,10%
+V0007,05/01/2026,Aline Pires,Loja online,Site,P01,2,0%
+V0007,05/01/2026,Aline Pires,Loja online,Site,P05,1,10%
+V0008,05/01/2026,Camila Farias,Ana,Instagram,P02,1,0%
+V0009,05/01/2026,Camila Pires,Ana,WhatsApp,P03,1,0%
+V0010,05/01/2026,Gustavo Pires,Ana,WhatsApp,P07,3,0%
+V0011,06/01/2026,Diego Moura,Bruno,WhatsApp,P10,3,0%
+V0012,06/01/2026,Diego Farias,Carla,Loja,P02,1,5%
+V0013,06/01/2026,Patrícia Barros,Ana,Loja,P10,1,0%
+V0013,06/01/2026,Patrícia Barros,Ana,Loja,P04,1,0%
+V0014,06/01/2026,Gustavo Gomes,Ana,WhatsApp,P14,1,0%
+V0015,07/01/2026,Beatriz Barros,Bruno,Instagram,P01,1,0%
+V0016,07/01/2026,Diego Almeida,Ana,Loja,P10,1,5%
+V0017,08/01/2026,Diego Moura,Loja online,Site,P14,1,5%
+V0018,08/01/2026,Rafael Cardoso,Ana,WhatsApp,P11,2,0%
+V0018,08/01/2026,Rafael Cardoso,Ana,WhatsApp,P08,1,5%
+V0019,09/01/2026,Aline Gomes,Carla,Loja,P05,1,5%
+V0020,09/01/2026,Larissa Dias,Carla,Instagram,P01,2,5%
+V0021,09/01/2026,Aline Moura,Bruno,Instagram,P04,1,0%
+V0021,09/01/2026,Aline Moura,Bruno,Instagram,P11,1,5%
+V0022,10/01/2026,Larissa Dias,Bruno,Loja,P10,2,0%
+V0022,10/01/2026,Larissa Dias,Bruno,Loja,P02,1,5%
+V0023,10/01/2026,Aline Moura,Carla,Loja,P10,2,0%
+V0024,10/01/2026,Fernanda Dias,Bruno,Loja,P12,1,10%
+V0025,10/01/2026,Felipe Pires,Bruno,WhatsApp,P04,3,0%
+V0026,10/01/2026,Rafael Moura,Ana,Instagram,P11,1,5%
+V0027,12/01/2026,Fernanda Moura,Loja online,Site,P01,1,0%
+V0028,12/01/2026,Diego Cardoso,Ana,Loja,P01,2,5%
+V0028,12/01/2026,Diego Cardoso,Ana,Loja,P01,3,5%
+V0029,12/01/2026,João Dias,Bruno,Loja,P07,1,0%
+V0030,13/01/2026,Camila Farias,Loja online,Site,P08,1,0%
+V0031,14/01/2026,Rafael Moura,Loja online,Site,P11,1,5%
+V0032,14/01/2026,Camila Pires,Carla,Instagram,P13,1,0%
+V0033,14/01/2026,Camila Farias,Ana,WhatsApp,P05,1,0%
+V0033,14/01/2026,Camila Farias,Ana,WhatsApp,P02,1,0%
+V0034,15/01/2026,Felipe Pires,Loja online,Site,P03,1,0%
+V0035,15/01/2026,Gustavo Pires,Ana,Loja,P11,1,0%
+V0035,15/01/2026,Gustavo Pires,Ana,Loja,P08,1,0%
+V0036,15/01/2026,André Cardoso,Ana,WhatsApp,P10,2,0%
+V0037,15/01/2026,Felipe Pires,Ana,Loja,P12,2,0%
+V0037,15/01/2026,Felipe Pires,Ana,Loja,P01,2,5%
+V0037,15/01/2026,Felipe Pires,Ana,Loja,P07,1,0%
+V0038,17/01/2026,Larissa Dias,Ana,Instagram,P11,2,5%
+V0038,17/01/2026,Larissa Dias,Ana,Instagram,P07,1,0%
+V0038,17/01/2026,Larissa Dias,Ana,Instagram,P11,1,10%
+V0039,17/01/2026,Camila Farias,Ana,Loja,P10,1,0%
+V0039,17/01/2026,Camila Farias,Ana,Loja,P08,1,0%
+V0040,17/01/2026,Diego Almeida,Carla,Loja,P14,2,5%
+V0041,19/01/2026,Larissa Lima,Ana,WhatsApp,P01,1,0%
+V0042,19/01/2026,Rafael Gomes,Ana,Instagram,P01,1,0%
+V0043,19/01/2026,Lucas Dias,Ana,WhatsApp,P04,3,0%
+V0044,20/01/2026,Rafael Moura,Carla,Loja,P03,1,0%
+V0045,20/01/2026,André Cardoso,Loja online,Site,P04,3,0%
+V0046,20/01/2026,Rafael Dias,Ana,Loja,P11,3,10%
+V0046,20/01/2026,Rafael Dias,Ana,Loja,P05,1,10%
+V0047,21/01/2026,Diego Gomes,Carla,Loja,P02,1,0%
+V0048,21/01/2026,André Cardoso,Loja online,Site,P04,1,5%
+V0048,21/01/2026,André Cardoso,Loja online,Site,P11,1,0%
+V0048,21/01/2026,André Cardoso,Loja online,Site,P07,1,10%
+V0049,21/01/2026,Aline Gomes,Bruno,WhatsApp,P11,2,0%
+V0050,21/01/2026,Camila Farias,Ana,WhatsApp,P12,1,0%
+V0050,21/01/2026,Camila Farias,Ana,WhatsApp,P14,1,0%
+V0051,21/01/2026,Aline Barros,Bruno,Loja,P13,1,10%
+V0051,21/01/2026,Aline Barros,Bruno,Loja,P01,1,0%
+V0052,22/01/2026,Fernanda Moura,Ana,Loja,P03,2,5%
+V0052,22/01/2026,Fernanda Moura,Ana,Loja,P11,2,0%
+V0052,22/01/2026,Fernanda Moura,Ana,Loja,P05,1,0%
+V0053,22/01/2026,Camila Farias,Ana,WhatsApp,P01,1,0%
+V0054,23/01/2026,Fernanda Moura,Ana,Loja,P07,1,0%
+V0054,23/01/2026,Fernanda Moura,Ana,Loja,P10,2,5%
+V0055,23/01/2026,Diego Almeida,Ana,WhatsApp,P06,2,0%
+V0055,23/01/2026,Diego Almeida,Ana,WhatsApp,P04,1,0%
+V0056,23/01/2026,Fernanda Moura,Bruno,Loja,P11,2,10%
+V0057,23/01/2026,Patrícia Barros,Bruno,WhatsApp,P01,1,0%
+V0057,23/01/2026,Patrícia Barros,Bruno,WhatsApp,P03,3,0%
+V0057,23/01/2026,Patrícia Barros,Bruno,WhatsApp,P13,1,5%
+V0058,24/01/2026,Rafael Moura,Loja online,Site,P10,1,0%
+V0059,24/01/2026,Camila Farias,Ana,Loja,P10,1,0%
+V0059,24/01/2026,Camila Farias,Ana,Loja,P05,2,0%
+V0060,24/01/2026,Gustavo Gomes,Ana,WhatsApp,P01,1,0%
+V0061,24/01/2026,Larissa Gomes,Ana,Loja,P04,1,10%
+V0062,26/01/2026,Patrícia Gomes,Bruno,Loja,P05,1,5%
+V0062,26/01/2026,Patrícia Gomes,Bruno,Loja,P04,1,10%
+V0062,26/01/2026,Patrícia Gomes,Bruno,Loja,P07,2,0%
+V0063,26/01/2026,Gustavo Pires,Ana,Loja,P13,1,0%
+V0063,26/01/2026,Gustavo Pires,Ana,Loja,P06,1,0%
+V0064,27/01/2026,André Cardoso,Loja online,Site,P11,3,0%
+V0065,27/01/2026,Fernanda Esteves,Loja online,Site,P13,1,10%
+V0066,27/01/2026,André Cardoso,Loja online,Site,P04,1,5%
+V0066,27/01/2026,André Cardoso,Loja online,Site,P12,1,0%
+V0067,28/01/2026,Camila Farias,Bruno,Loja,P12,1,0%
+V0067,28/01/2026,Camila Farias,Bruno,Loja,P11,1,5%
+V0068,28/01/2026,João Esteves,Carla,Instagram,P07,1,0%
+V0069,28/01/2026,Aline Farias,Bruno,Loja,P08,1,5%
+V0069,28/01/2026,Aline Farias,Bruno,Loja,P11,1,0%
+V0070,28/01/2026,Felipe Moura,Ana,Loja,P07,1,0%
+V0071,29/01/2026,Fernanda Moura,Carla,WhatsApp,P08,1,10%
+V0072,29/01/2026,Lucas Cardoso,Loja online,Site,P03,3,0%
+V0072,29/01/2026,Lucas Cardoso,Loja online,Site,P14,3,0%
+V0073,30/01/2026,Rafael Cardoso,Carla,Loja,P11,1,0%
+V0074,31/01/2026,Aline Gomes,Bruno,Loja,P02,3,0%
+V0075,31/01/2026,André Cardoso,Ana,WhatsApp,P10,1,5%
+V0076,31/01/2026,André Barros,Carla,WhatsApp,P10,1,5%
+V0076,31/01/2026,André Barros,Carla,WhatsApp,P04,3,0%
+V0076,31/01/2026,André Barros,Carla,WhatsApp,P05,2,0%
+V0077,02/02/2026,Camila Farias,Loja online,Site,P14,1,0%
+V0077,02/02/2026,Camila Farias,Loja online,Site,P05,1,0%
+V0078,02/02/2026,Fernanda Pires,Carla,Loja,P02,1,0%
+V0078,02/02/2026,Fernanda Pires,Carla,Loja,P01,1,0%
+V0078,02/02/2026,Fernanda Pires,Carla,Loja,P01,1,0%
+V0079,03/02/2026,Fernanda Esteves,Ana,Instagram,P13,1,0%
+V0080,03/02/2026,Marcelo Barros,Carla,WhatsApp,P04,1,0%
+V0081,03/02/2026,Felipe Pires,Bruno,Instagram,P11,1,10%
+V0081,03/02/2026,Felipe Pires,Bruno,Instagram,P01,1,0%
+V0081,03/02/2026,Felipe Pires,Bruno,Instagram,P04,1,5%
+V0082,03/02/2026,André Cardoso,Carla,WhatsApp,P10,1,0%
+V0083,04/02/2026,Aline Gomes,Bruno,Loja,P11,2,0%
+V0083,04/02/2026,Aline Gomes,Bruno,Loja,P12,2,0%
+V0083,04/02/2026,Aline Gomes,Bruno,Loja,P11,1,0%
+V0084,04/02/2026,Diego Cardoso,Ana,Loja,P10,2,5%
+V0084,04/02/2026,Diego Cardoso,Ana,Loja,P04,1,0%
+V0085,04/02/2026,Beatriz Lima,Ana,Instagram,P01,1,0%
+V0085,04/02/2026,Beatriz Lima,Ana,Instagram,P11,3,5%
+V0086,04/02/2026,Diego Cardoso,Loja online,Site,P13,1,0%
+V0087,05/02/2026,Larissa Lima,Loja online,Site,P07,2,0%
+V0087,05/02/2026,Larissa Lima,Loja online,Site,P05,1,0%
+V0088,05/02/2026,André Cardoso,Loja online,Site,P01,3,0%
+V0089,05/02/2026,Larissa Gomes,Ana,Loja,P10,2,0%
+V0089,05/02/2026,Larissa Gomes,Ana,Loja,P10,1,5%
+V0090,06/02/2026,Rafael Gomes,Loja online,Site,P01,1,0%
+V0090,06/02/2026,Rafael Gomes,Loja online,Site,P01,2,5%
+V0090,06/02/2026,Rafael Gomes,Loja online,Site,P10,2,0%
+V0091,06/02/2026,Lucas Pires,Ana,Loja,P05,1,0%
+V0092,06/02/2026,Diego Gomes,Ana,WhatsApp,P14,1,5%
+V0093,06/02/2026,Felipe Moura,Ana,Loja,P05,2,0%
+V0093,06/02/2026,Felipe Moura,Ana,Loja,P04,2,0%
+V0094,07/02/2026,Lucas Pires,Ana,Loja,P01,1,0%
+V0094,07/02/2026,Lucas Pires,Ana,Loja,P11,1,0%
+V0094,07/02/2026,Lucas Pires,Ana,Loja,P05,2,0%
+V0095,07/02/2026,Fernanda Moura,Ana,Instagram,P10,1,5%
+V0096,07/02/2026,João Esteves,Loja online,Site,P06,1,5%
+V0097,07/02/2026,Aline Farias,Loja online,Site,P04,2,0%
+V0098,09/02/2026,Lucas Dias,Bruno,Instagram,P10,1,0%
+V0098,09/02/2026,Lucas Dias,Bruno,Instagram,P02,2,0%
+V0099,09/02/2026,João Barros,Bruno,WhatsApp,P07,2,0%
+V0100,10/02/2026,André Cardoso,Carla,WhatsApp,P04,1,0%
+V0101,10/02/2026,Lucas Cardoso,Bruno,Loja,P14,1,0%
+V0102,11/02/2026,André Barros,Ana,Instagram,P06,1,0%
+V0103,11/02/2026,Fernanda Dias,Bruno,Instagram,P10,1,5%
+V0104,12/02/2026,Camila Farias,Carla,Loja,P12,2,5%
+V0104,12/02/2026,Camila Farias,Carla,Loja,P12,2,0%
+V0105,12/02/2026,André Barros,Bruno,Instagram,P11,2,0%
+V0106,12/02/2026,João Esteves,Bruno,Loja,P10,3,0%
+V0107,12/02/2026,Diego Moura,Loja online,Site,P14,1,0%
+V0108,13/02/2026,Gustavo Gomes,Ana,Instagram,P08,2,5%
+V0108,13/02/2026,Gustavo Gomes,Ana,Instagram,P08,1,10%
+V0109,14/02/2026,André Cardoso,Bruno,WhatsApp,P05,1,0%
+V0109,14/02/2026,André Cardoso,Bruno,WhatsApp,P06,1,0%
+V0109,14/02/2026,André Cardoso,Bruno,WhatsApp,P07,2,0%
+V0110,14/02/2026,Rafael Moura,Ana,WhatsApp,P04,2,0%
+V0111,14/02/2026,Mariana Cardoso,Ana,WhatsApp,P07,1,0%
+V0111,14/02/2026,Mariana Cardoso,Ana,WhatsApp,P14,1,0%
+V0112,16/02/2026,André Cardoso,Ana,Instagram,P05,2,0%
+V0112,16/02/2026,André Cardoso,Ana,Instagram,P06,1,0%
+V0113,16/02/2026,Camila Pires,Ana,WhatsApp,P05,1,0%
+V0114,16/02/2026,Rafael Moura,Carla,Loja,P01,2,10%
+V0114,16/02/2026,Rafael Moura,Carla,Loja,P11,1,5%
+V0115,16/02/2026,Rafael Moura,Ana,Loja,P04,1,0%
+V0115,16/02/2026,Rafael Moura,Ana,Loja,P04,2,0%
+V0116,17/02/2026,João Dias,Loja online,Site,P10,2,5%
+V0116,17/02/2026,João Dias,Loja online,Site,P12,1,0%
+V0117,18/02/2026,Gustavo Pires,Loja online,Site,P04,1,0%
+V0118,18/02/2026,Fernanda Moura,Bruno,Loja,P09,2,0%
+V0119,19/02/2026,Diego Gomes,Carla,WhatsApp,P14,1,0%
+V0120,19/02/2026,Larissa Dias,Ana,Instagram,P05,3,0%
+V0120,19/02/2026,Larissa Dias,Ana,Instagram,P08,2,0%
+V0120,19/02/2026,Larissa Dias,Ana,Instagram,P11,1,0%
+V0121,19/02/2026,Marcelo Almeida,Bruno,Instagram,P07,1,0%
+V0122,20/02/2026,Felipe Barros,Loja online,Site,P04,1,10%
+V0123,20/02/2026,Diego Cardoso,Loja online,Site,P05,1,0%
+V0124,20/02/2026,Gustavo Gomes,Carla,WhatsApp,P05,1,0%
+V0125,21/02/2026,Rafael Dias,Loja online,Site,P10,1,0%
+V0125,21/02/2026,Rafael Dias,Loja online,Site,P10,2,0%
+V0126,21/02/2026,André Barros,Bruno,WhatsApp,P01,2,10%
+V0127,21/02/2026,Marcelo Barros,Bruno,WhatsApp,P04,1,0%
+V0127,21/02/2026,Marcelo Barros,Bruno,WhatsApp,P05,1,0%
+V0128,23/02/2026,Mariana Cardoso,Ana,Loja,P13,1,0%
+V0128,23/02/2026,Mariana Cardoso,Ana,Loja,P06,1,10%
+V0129,24/02/2026,Beatriz Lima,Ana,Instagram,P01,1,0%
+V0130,24/02/2026,André Barros,Loja online,Site,P02,1,5%
+V0130,24/02/2026,André Barros,Loja online,Site,P04,2,0%
+V0131,24/02/2026,Larissa Lima,Loja online,Site,P11,1,0%
+V0131,24/02/2026,Larissa Lima,Loja online,Site,P11,1,10%
+V0132,24/02/2026,Lucas Barros,Loja online,Site,P01,2,5%
+V0133,25/02/2026,Patrícia Gomes,Carla,Loja,P01,1,0%
+V0134,25/02/2026,Marcelo Dias,Carla,Loja,P10,1,0%
+V0135,26/02/2026,Larissa Lima,Ana,Loja,P05,1,10%
+V0135,26/02/2026,Larissa Lima,Ana,Loja,P12,1,0%
+V0136,27/02/2026,Rafael Cardoso,Carla,Instagram,P04,1,0%
+V0136,27/02/2026,Rafael Cardoso,Carla,Instagram,P07,1,5%
+V0137,27/02/2026,Mariana Cardoso,Loja online,Site,P10,1,5%
+V0137,27/02/2026,Mariana Cardoso,Loja online,Site,P11,2,10%
+V0138,28/02/2026,Beatriz Barros,Carla,WhatsApp,P13,1,0%
+V0138,28/02/2026,Beatriz Barros,Carla,WhatsApp,P10,1,0%
+V0139,28/02/2026,Fernanda Cardoso,Carla,WhatsApp,P11,2,0%
+V0140,28/02/2026,Rafael Cardoso,Loja online,Site,P07,1,0%
+V0141,02/03/2026,Gustavo Pires,Carla,Loja,P08,1,0%
+V0142,02/03/2026,Marcelo Barros,Ana,Instagram,P10,1,0%
+V0143,03/03/2026,Patrícia Moura,Loja online,Site,P10,1,5%
+V0144,03/03/2026,Lucas Pires,Loja online,Site,P14,1,0%
+V0144,03/03/2026,Lucas Pires,Loja online,Site,P04,1,0%
+V0145,04/03/2026,Fernanda Cardoso,Loja online,Site,P13,1,0%
+V0145,04/03/2026,Fernanda Cardoso,Loja online,Site,P06,1,10%
+V0145,04/03/2026,Fernanda Cardoso,Loja online,Site,P04,1,0%
+V0146,05/03/2026,Camila Cardoso,Bruno,Loja,P04,1,10%
+V0147,05/03/2026,Larissa Lima,Ana,WhatsApp,P14,1,0%
+V0147,05/03/2026,Larissa Lima,Ana,WhatsApp,P11,3,0%
+V0148,05/03/2026,André Barros,Carla,WhatsApp,P04,1,0%
+V0149,06/03/2026,Aline Esteves,Ana,Instagram,P03,1,10%
+V0149,06/03/2026,Aline Esteves,Ana,Instagram,P04,3,5%
+V0150,06/03/2026,Rafael Moura,Bruno,Loja,P10,1,0%
+V0150,06/03/2026,Rafael Moura,Bruno,Loja,P11,1,0%
+V0151,07/03/2026,Gustavo Pires,Ana,WhatsApp,P12,1,0%
+V0152,07/03/2026,Diego Cardoso,Ana,WhatsApp,P08,1,10%
+V0153,07/03/2026,Aline Gomes,Loja online,Site,P10,1,0%
+V0153,07/03/2026,Aline Gomes,Loja online,Site,P04,1,0%
+V0153,07/03/2026,Aline Gomes,Loja online,Site,P05,3,10%
+V0154,09/03/2026,Aline Moura,Ana,WhatsApp,P04,3,0%
+V0154,09/03/2026,Aline Moura,Ana,WhatsApp,P11,1,0%
+V0155,09/03/2026,Gustavo Dias,Loja online,Site,P07,3,0%
+V0156,09/03/2026,Marcelo Almeida,Ana,Loja,P04,1,0%
+V0156,09/03/2026,Marcelo Almeida,Ana,Loja,P10,1,0%
+V0157,09/03/2026,Mariana Cardoso,Carla,WhatsApp,P04,1,5%
+V0157,09/03/2026,Mariana Cardoso,Carla,WhatsApp,P07,2,0%
+V0158,09/03/2026,Patrícia Gomes,Bruno,WhatsApp,P01,3,0%
+V0159,10/03/2026,Diego Gomes,Loja online,Site,P06,1,0%
+V0160,10/03/2026,André Cardoso,Bruno,Instagram,P11,2,0%
+V0160,10/03/2026,André Cardoso,Bruno,Instagram,P11,1,5%
+V0161,10/03/2026,Rafael Moura,Loja online,Site,P08,1,0%
+V0162,11/03/2026,Camila Farias,Ana,Loja,P01,1,0%
+V0162,11/03/2026,Camila Farias,Ana,Loja,P03,1,0%
+V0163,12/03/2026,Patrícia Moura,Carla,Loja,P01,1,0%
+V0163,12/03/2026,Patrícia Moura,Carla,Loja,P08,1,0%
+V0164,12/03/2026,Patrícia Gomes,Ana,Instagram,P10,2,0%
+V0165,12/03/2026,Diego Moura,Loja online,Site,P12,1,0%
+V0166,13/03/2026,Felipe Moura,Ana,Loja,P11,3,5%
+V0166,13/03/2026,Felipe Moura,Ana,Loja,P12,1,0%
+V0166,13/03/2026,Felipe Moura,Ana,Loja,P14,3,0%
+V0167,13/03/2026,Gustavo Dias,Carla,Loja,P07,1,0%
+V0168,13/03/2026,Marcelo Almeida,Loja online,Site,P10,2,5%
+V0168,13/03/2026,Marcelo Almeida,Loja online,Site,P12,1,0%
+V0168,13/03/2026,Marcelo Almeida,Loja online,Site,P04,2,0%
+V0169,13/03/2026,João Esteves,Loja online,Site,P08,1,10%
+V0170,13/03/2026,André Cardoso,Ana,Instagram,P14,1,0%
+V0170,13/03/2026,André Cardoso,Ana,Instagram,P07,1,0%
+V0171,14/03/2026,Camila Pires,Ana,Loja,P01,1,5%
+V0172,14/03/2026,Beatriz Barros,Carla,Instagram,P07,1,0%
+V0172,14/03/2026,Beatriz Barros,Carla,Instagram,P07,1,0%
+V0173,14/03/2026,João Barros,Bruno,Loja,P05,2,0%
+V0174,16/03/2026,Diego Almeida,Ana,WhatsApp,P02,1,5%
+V0174,16/03/2026,Diego Almeida,Ana,WhatsApp,P07,1,0%
+V0175,16/03/2026,Camila Cardoso,Carla,Loja,P11,1,0%
+V0175,16/03/2026,Camila Cardoso,Carla,Loja,P05,2,0%
+V0175,16/03/2026,Camila Cardoso,Carla,Loja,P12,2,0%
+V0176,16/03/2026,Fernanda Esteves,Carla,WhatsApp,P11,3,0%
+V0176,16/03/2026,Fernanda Esteves,Carla,WhatsApp,P12,1,5%
+V0177,16/03/2026,Gustavo Pires,Bruno,WhatsApp,P11,2,0%
+V0178,17/03/2026,Camila Pires,Bruno,WhatsApp,P09,1,0%
+V0179,17/03/2026,Fernanda Moura,Loja online,Site,P03,1,0%
+V0180,17/03/2026,Rafael Gomes,Carla,Loja,P12,2,10%
+V0181,17/03/2026,Aline Esteves,Bruno,WhatsApp,P10,1,10%
+V0182,18/03/2026,Fernanda Pires,Loja online,Site,P10,1,0%
+V0183,18/03/2026,Larissa Almeida,Bruno,WhatsApp,P01,1,0%
+V0184,18/03/2026,Fernanda Moura,Carla,WhatsApp,P10,3,0%
+V0185,18/03/2026,André Esteves,Loja online,Site,P14,2,0%
+V0186,18/03/2026,Larissa Gomes,Loja online,Site,P14,2,0%
+V0186,18/03/2026,Larissa Gomes,Loja online,Site,P02,1,0%
+V0187,19/03/2026,João Dias,Ana,Instagram,P14,2,0%
+V0188,19/03/2026,Diego Cardoso,Loja online,Site,P01,1,5%
+V0188,19/03/2026,Diego Cardoso,Loja online,Site,P10,2,0%
+V0189,19/03/2026,João Pires,Carla,Loja,P14,1,0%
+V0190,19/03/2026,André Barros,Ana,WhatsApp,P02,1,5%
+V0191,20/03/2026,Marcelo Almeida,Ana,Loja,P11,1,0%
+V0192,20/03/2026,João Barros,Ana,WhatsApp,P07,1,0%
+V0193,20/03/2026,Felipe Pires,Loja online,Site,P04,1,10%
+V0193,20/03/2026,Felipe Pires,Loja online,Site,P12,1,5%
+V0194,21/03/2026,Fernanda Moura,Carla,WhatsApp,P04,1,5%
+V0194,21/03/2026,Fernanda Moura,Carla,WhatsApp,P04,1,5%
+V0194,21/03/2026,Fernanda Moura,Carla,WhatsApp,P08,2,0%
+V0195,21/03/2026,Camila Pires,Bruno,Loja,P01,1,0%
+V0195,21/03/2026,Camila Pires,Bruno,Loja,P06,1,0%
+V0196,21/03/2026,André Pires,Bruno,Loja,P04,1,0%
+V0197,21/03/2026,André Barros,Ana,WhatsApp,P12,1,0%
+V0198,21/03/2026,André Cardoso,Loja online,Site,P11,1,10%
+V0199,23/03/2026,André Cardoso,Ana,Loja,P04,2,0%
+V0199,23/03/2026,André Cardoso,Ana,Loja,P05,1,0%
+V0200,23/03/2026,André Cardoso,Loja online,Site,P09,1,5%
+V0201,24/03/2026,Diego Moura,Carla,Loja,P03,2,0%
+V0202,24/03/2026,Diego Gomes,Ana,Instagram,P05,1,0%
+V0203,24/03/2026,Camila Pires,Ana,WhatsApp,P13,2,5%
+V0204,25/03/2026,Juliana Esteves,Ana,Instagram,P07,2,0%
+V0205,25/03/2026,Diego Farias,Loja online,Site,P03,1,10%
+V0205,25/03/2026,Diego Farias,Loja online,Site,P11,2,0%
+V0206,25/03/2026,Diego Almeida,Ana,Loja,P01,1,0%
+V0207,26/03/2026,Camila Farias,Carla,WhatsApp,P10,1,0%
+V0208,26/03/2026,Camila Pires,Loja online,Site,P12,1,0%
+V0209,26/03/2026,Beatriz Lima,Ana,WhatsApp,P11,1,0%
+V0209,26/03/2026,Beatriz Lima,Ana,WhatsApp,P06,2,5%
+V0209,26/03/2026,Beatriz Lima,Ana,WhatsApp,P04,1,10%
+V0210,27/03/2026,João Esteves,Carla,WhatsApp,P01,2,0%
+V0211,27/03/2026,André Cardoso,Loja online,Site,P01,2,5%
+V0211,27/03/2026,André Cardoso,Loja online,Site,P04,1,10%
+V0212,27/03/2026,Aline Moura,Carla,Loja,P07,1,0%
+V0213,28/03/2026,Camila Farias,Carla,Loja,P07,3,0%
+V0214,28/03/2026,André Cardoso,Loja online,Site,P05,2,0%
+V0214,28/03/2026,André Cardoso,Loja online,Site,P11,1,0%
+V0215,28/03/2026,Mariana Lima,Bruno,WhatsApp,P04,1,0%
+V0216,30/03/2026,Felipe Pires,Ana,WhatsApp,P05,1,0%
+V0217,30/03/2026,Lucas Dias,Ana,Loja,P11,3,0%
+V0218,31/03/2026,Gustavo Gomes,Bruno,Loja,P13,2,0%
+V0219,31/03/2026,André Cardoso,Ana,Loja,P11,2,0%
+V0220,01/04/2026,Rafael Gomes,Loja online,Site,P11,2,5%
+V0221,01/04/2026,Diego Cardoso,Ana,WhatsApp,P09,1,5%
+V0222,01/04/2026,João Esteves,Ana,Instagram,P11,2,10%
+V0222,01/04/2026,João Esteves,Ana,Instagram,P08,1,0%
+V0223,02/04/2026,André Cardoso,Ana,Instagram,P14,1,0%
+V0224,02/04/2026,Aline Barros,Ana,WhatsApp,P12,2,0%
+V0224,02/04/2026,Aline Barros,Ana,WhatsApp,P04,2,0%
+V0225,02/04/2026,Juliana Esteves,Bruno,Loja,P13,1,0%
+V0225,02/04/2026,Juliana Esteves,Bruno,Loja,P07,1,0%
+V0226,03/04/2026,Rafael Dias,Bruno,Loja,P14,3,0%
+V0226,03/04/2026,Rafael Dias,Bruno,Loja,P11,1,0%
+V0227,03/04/2026,Rafael Moura,Ana,Instagram,P10,1,0%
+V0228,04/04/2026,Aline Pires,Carla,Loja,P06,1,0%
+V0228,04/04/2026,Aline Pires,Carla,Loja,P09,1,0%
+V0229,04/04/2026,Gustavo Gomes,Ana,WhatsApp,P12,1,0%
+V0230,06/04/2026,Camila Cardoso,Bruno,Instagram,P01,1,0%
+V0230,06/04/2026,Camila Cardoso,Bruno,Instagram,P01,1,0%
+V0231,06/04/2026,Gustavo Pires,Loja online,Site,P11,1,10%
+V0231,06/04/2026,Gustavo Pires,Loja online,Site,P11,1,5%
+V0232,06/04/2026,Gustavo Pires,Ana,WhatsApp,P02,2,0%
+V0232,06/04/2026,Gustavo Pires,Ana,WhatsApp,P04,1,0%
+V0233,06/04/2026,Larissa Lima,Ana,Loja,P12,1,5%
+V0234,07/04/2026,Lucas Pires,Carla,Loja,P11,1,0%
+V0234,07/04/2026,Lucas Pires,Carla,Loja,P11,3,5%
+V0235,07/04/2026,Gustavo Pires,Carla,Loja,P01,3,0%
+V0235,07/04/2026,Gustavo Pires,Carla,Loja,P04,1,0%
+V0236,08/04/2026,André Cardoso,Ana,Loja,P03,1,0%
+V0236,08/04/2026,André Cardoso,Ana,Loja,P10,1,0%
+V0237,08/04/2026,Rafael Moura,Carla,WhatsApp,P05,1,0%
+V0238,08/04/2026,Mariana Cardoso,Ana,Loja,P06,1,0%
+V0238,08/04/2026,Mariana Cardoso,Ana,Loja,P12,1,5%
+V0239,09/04/2026,Rafael Cardoso,Bruno,Loja,P01,1,0%
+V0239,09/04/2026,Rafael Cardoso,Bruno,Loja,P07,1,0%
+V0240,09/04/2026,Diego Cardoso,Ana,Instagram,P07,3,0%
+V0241,09/04/2026,Camila Farias,Carla,Loja,P04,1,0%
+V0242,10/04/2026,Patrícia Moura,Carla,WhatsApp,P10,1,0%
+V0242,10/04/2026,Patrícia Moura,Carla,WhatsApp,P04,2,5%
+V0243,10/04/2026,Lucas Dias,Ana,WhatsApp,P10,1,0%
+V0244,10/04/2026,Diego Cardoso,Ana,Loja,P08,1,0%
+V0244,10/04/2026,Diego Cardoso,Ana,Loja,P04,1,0%
+V0244,10/04/2026,Diego Cardoso,Ana,Loja,P01,2,0%
+V0245,10/04/2026,André Cardoso,Carla,Loja,P05,1,5%
+V0246,10/04/2026,Diego Cardoso,Loja online,Site,P10,1,0%
+V0246,10/04/2026,Diego Cardoso,Loja online,Site,P10,3,0%
+V0246,10/04/2026,Diego Cardoso,Loja online,Site,P11,1,5%
+V0247,11/04/2026,Camila Farias,Loja online,Site,P01,1,0%
+V0248,11/04/2026,Beatriz Barros,Ana,Loja,P12,2,0%
+V0248,11/04/2026,Beatriz Barros,Ana,Loja,P11,3,0%
+V0249,13/04/2026,Diego Farias,Loja online,Site,P03,1,5%
+V0250,13/04/2026,Beatriz Lima,Loja online,Site,P11,2,0%
+V0251,14/04/2026,Aline Gomes,Ana,Loja,P05,1,0%
+V0251,14/04/2026,Aline Gomes,Ana,Loja,P04,1,0%
+V0252,14/04/2026,Aline Gomes,Loja online,Site,P11,1,0%
+V0252,14/04/2026,Aline Gomes,Loja online,Site,P02,1,5%
+V0253,14/04/2026,Felipe Gomes,Loja online,Site,P10,1,0%
+V0254,15/04/2026,Larissa Lima,Carla,Loja,P11,1,5%
+V0254,15/04/2026,Larissa Lima,Carla,Loja,P14,1,0%
+V0255,15/04/2026,André Cardoso,Loja online,Site,P07,2,5%
+V0256,15/04/2026,Camila Farias,Loja online,Site,P01,1,0%
+V0256,15/04/2026,Camila Farias,Loja online,Site,P01,1,0%
+V0257,15/04/2026,Diego Gomes,Loja online,Site,P03,2,10%
+V0258,16/04/2026,Camila Farias,Loja online,Site,P08,1,0%
+V0258,16/04/2026,Camila Farias,Loja online,Site,P11,1,0%
+V0258,16/04/2026,Camila Farias,Loja online,Site,P13,1,5%
+V0259,16/04/2026,Patrícia Gomes,Carla,Loja,P10,1,10%
+V0260,17/04/2026,Felipe Moura,Ana,Loja,P04,2,0%
+V0261,17/04/2026,Beatriz Lima,Loja online,Site,P02,2,5%
+V0261,17/04/2026,Beatriz Lima,Loja online,Site,P04,2,5%
+V0262,17/04/2026,Rafael Cardoso,Bruno,Loja,P10,1,0%
+V0263,17/04/2026,Beatriz Lima,Loja online,Site,P05,2,5%
+V0263,17/04/2026,Beatriz Lima,Loja online,Site,P03,2,10%
+V0264,18/04/2026,Aline Barros,Ana,WhatsApp,P02,2,0%
+V0264,18/04/2026,Aline Barros,Ana,WhatsApp,P02,2,0%
+V0264,18/04/2026,Aline Barros,Ana,WhatsApp,P05,3,5%
+V0265,18/04/2026,Aline Gomes,Loja online,Site,P11,2,0%
+V0266,18/04/2026,André Barros,Ana,Loja,P14,1,5%
+V0267,20/04/2026,André Esteves,Ana,Loja,P02,2,0%
+V0267,20/04/2026,André Esteves,Ana,Loja,P01,1,0%
+V0268,20/04/2026,Patrícia Moura,Ana,WhatsApp,P04,1,0%
+V0268,20/04/2026,Patrícia Moura,Ana,WhatsApp,P01,1,0%
+V0269,21/04/2026,Larissa Gomes,Bruno,Loja,P09,1,0%
+V0269,21/04/2026,Larissa Gomes,Bruno,Loja,P14,2,5%
+V0270,21/04/2026,Diego Moura,Bruno,Loja,P07,1,10%
+V0271,21/04/2026,Camila Farias,Carla,WhatsApp,P06,1,0%
+V0271,21/04/2026,Camila Farias,Carla,WhatsApp,P01,2,5%
+V0272,22/04/2026,Gustavo Pires,Bruno,Instagram,P14,1,5%
+V0273,23/04/2026,Camila Farias,Loja online,Site,P11,1,5%
+V0273,23/04/2026,Camila Farias,Loja online,Site,P06,1,0%
+V0274,23/04/2026,Gustavo Gomes,Bruno,Instagram,P10,1,10%
+V0275,23/04/2026,Fernanda Esteves,Carla,Instagram,P02,3,0%
+V0276,23/04/2026,Camila Farias,Bruno,WhatsApp,P11,1,0%
+V0277,24/04/2026,Mariana Cardoso,Bruno,WhatsApp,P02,1,0%
+V0278,24/04/2026,Fernanda Pires,Loja online,Site,P01,1,10%
+V0279,24/04/2026,Marcelo Dias,Bruno,Loja,P02,2,0%
+V0279,24/04/2026,Marcelo Dias,Bruno,Loja,P08,1,0%
+V0280,25/04/2026,Gustavo Pires,Ana,Loja,P03,2,0%
+V0281,25/04/2026,André Barros,Ana,WhatsApp,P12,1,0%
+V0281,25/04/2026,André Barros,Ana,WhatsApp,P11,1,0%
+V0282,25/04/2026,Larissa Lima,Bruno,Loja,P07,2,5%
+V0283,27/04/2026,André Pires,Carla,WhatsApp,P11,1,0%
+V0283,27/04/2026,André Pires,Carla,WhatsApp,P05,1,5%
+V0283,27/04/2026,André Pires,Carla,WhatsApp,P06,1,0%
+V0284,27/04/2026,Fernanda Dias,Ana,Instagram,P12,1,0%
+V0285,28/04/2026,Mariana Lima,Bruno,Instagram,P11,1,0%
+V0285,28/04/2026,Mariana Lima,Bruno,Instagram,P10,1,5%
+V0286,28/04/2026,Aline Pires,Ana,Loja,P01,1,5%
+V0286,28/04/2026,Aline Pires,Ana,Loja,P10,1,0%
+V0287,28/04/2026,Larissa Gomes,Bruno,Loja,P10,3,5%
+V0288,28/04/2026,Aline Barros,Bruno,Instagram,P04,1,0%
+V0288,28/04/2026,Aline Barros,Bruno,Instagram,P04,2,0%
+V0288,28/04/2026,Aline Barros,Bruno,Instagram,P08,1,0%
+V0289,29/04/2026,Camila Farias,Loja online,Site,P01,1,0%
+V0290,29/04/2026,Diego Gomes,Bruno,Instagram,P04,3,0%
+V0290,29/04/2026,Diego Gomes,Bruno,Instagram,P01,1,0%
+V0291,30/04/2026,Marcelo Dias,Bruno,Loja,P11,2,0%
+V0292,30/04/2026,Felipe Pires,Loja online,Site,P01,1,0%
+V0292,30/04/2026,Felipe Pires,Loja online,Site,P01,2,0%
+V0293,30/04/2026,Gustavo Pires,Ana,WhatsApp,P08,2,0%
+V0293,30/04/2026,Gustavo Pires,Ana,WhatsApp,P05,1,5%
+V0294,30/04/2026,Beatriz Barros,Loja online,Site,P01,2,10%
+V0295,01/05/2026,Larissa Dias,Ana,WhatsApp,P01,2,0%
+V0296,01/05/2026,João Barros,Ana,Loja,P10,1,10%
+V0297,01/05/2026,André Cardoso,Loja online,Site,P14,1,0%
+V0297,01/05/2026,André Cardoso,Loja online,Site,P06,2,0%
+V0298,01/05/2026,Lucas Cardoso,Ana,Loja,P10,1,5%
+V0299,02/05/2026,Rafael Moura,Loja online,Site,P04,1,5%
+V0300,02/05/2026,André Barros,Loja online,Site,P12,1,0%
+V0301,02/05/2026,Rafael Cardoso,Ana,Loja,P04,3,0%
+V0301,02/05/2026,Rafael Cardoso,Ana,Loja,P10,3,0%
+V0302,04/05/2026,Felipe Pires,Ana,Loja,P11,1,5%
+V0303,04/05/2026,André Barros,Ana,Instagram,P11,1,0%
+V0304,04/05/2026,João Pires,Bruno,Loja,P10,1,0%
+V0305,04/05/2026,Rafael Moura,Ana,Loja,P12,2,0%
+V0306,04/05/2026,André Cardoso,Ana,WhatsApp,P09,1,0%
+V0307,04/05/2026,Diego Gomes,Bruno,Instagram,P06,1,0%
+V0308,05/05/2026,Aline Esteves,Bruno,WhatsApp,P08,2,0%
+V0308,05/05/2026,Aline Esteves,Bruno,WhatsApp,P10,1,5%
+V0308,05/05/2026,Aline Esteves,Bruno,WhatsApp,P02,1,0%
+V0309,05/05/2026,Rafael Cardoso,Bruno,Loja,P10,1,0%
+V0310,05/05/2026,Camila Farias,Carla,Loja,P14,1,0%
+V0310,05/05/2026,Camila Farias,Carla,Loja,P10,2,0%
+V0311,06/05/2026,Aline Esteves,Loja online,Site,P07,1,0%
+V0311,06/05/2026,Aline Esteves,Loja online,Site,P04,2,0%
+V0311,06/05/2026,Aline Esteves,Loja online,Site,P02,1,0%
+V0312,06/05/2026,Marcelo Dias,Ana,Loja,P08,2,10%
+V0313,06/05/2026,João Esteves,Carla,Loja,P11,1,5%
+V0313,06/05/2026,João Esteves,Carla,Loja,P05,1,10%
+V0314,06/05/2026,Mariana Lima,Carla,Loja,P13,2,5%
+V0314,06/05/2026,Mariana Lima,Carla,Loja,P11,1,0%
+V0314,06/05/2026,Mariana Lima,Carla,Loja,P11,2,5%
+V0315,06/05/2026,Gustavo Dias,Loja online,Site,P01,3,5%
+V0315,06/05/2026,Gustavo Dias,Loja online,Site,P04,2,0%
+V0315,06/05/2026,Gustavo Dias,Loja online,Site,P04,1,0%
+V0316,07/05/2026,Diego Moura,Carla,WhatsApp,P11,2,10%
+V0316,07/05/2026,Diego Moura,Carla,WhatsApp,P11,1,0%
+V0317,07/05/2026,Diego Cardoso,Loja online,Site,P12,2,0%
+V0317,07/05/2026,Diego Cardoso,Loja online,Site,P08,1,0%
+V0318,07/05/2026,Fernanda Cardoso,Bruno,Instagram,P04,1,5%
+V0319,07/05/2026,Camila Farias,Ana,Loja,P07,2,5%
+V0319,07/05/2026,Camila Farias,Ana,Loja,P01,2,0%
+V0320,08/05/2026,Diego Gomes,Ana,WhatsApp,P12,1,5%
+V0321,08/05/2026,Fernanda Moura,Bruno,WhatsApp,P03,2,0%
+V0321,08/05/2026,Fernanda Moura,Bruno,WhatsApp,P08,1,0%
+V0321,08/05/2026,Fernanda Moura,Bruno,WhatsApp,P14,1,5%
+V0322,08/05/2026,Gustavo Pires,Bruno,Loja,P08,1,10%
+V0322,08/05/2026,Gustavo Pires,Bruno,Loja,P12,2,0%
+V0323,08/05/2026,Diego Gomes,Bruno,WhatsApp,P10,1,0%
+V0323,08/05/2026,Diego Gomes,Bruno,WhatsApp,P10,2,0%
+V0324,08/05/2026,Aline Gomes,Loja online,Site,P10,1,0%
+V0324,08/05/2026,Aline Gomes,Loja online,Site,P11,2,5%
+V0325,09/05/2026,Rafael Moura,Bruno,Loja,P02,1,0%
+V0325,09/05/2026,Rafael Moura,Bruno,Loja,P01,1,5%
+V0325,09/05/2026,Rafael Moura,Bruno,Loja,P10,1,5%
+V0326,09/05/2026,João Pires,Carla,Loja,P10,1,10%
+V0326,09/05/2026,João Pires,Carla,Loja,P11,2,0%
+V0327,09/05/2026,Marcelo Dias,Carla,WhatsApp,P02,1,5%
+V0328,09/05/2026,Diego Cardoso,Carla,Loja,P05,1,10%
+V0329,09/05/2026,Rafael Moura,Ana,Loja,P05,1,0%
+V0330,11/05/2026,Camila Farias,Bruno,WhatsApp,P13,1,5%
+V0331,11/05/2026,Diego Cardoso,Loja online,Site,P11,1,0%
+V0332,11/05/2026,Diego Gomes,Carla,Loja,P09,1,0%
+V0332,11/05/2026,Diego Gomes,Carla,Loja,P04,2,0%
+V0332,11/05/2026,Diego Gomes,Carla,Loja,P11,1,0%
+V0333,12/05/2026,Gustavo Gomes,Ana,Loja,P10,1,5%
+V0333,12/05/2026,Gustavo Gomes,Ana,Loja,P01,1,0%
+V0334,12/05/2026,Marcelo Almeida,Carla,Instagram,P14,2,0%
+V0335,12/05/2026,Diego Farias,Loja online,Site,P12,1,0%
+V0336,12/05/2026,André Cardoso,Loja online,Site,P01,1,0%
+V0337,12/05/2026,Felipe Barros,Carla,Instagram,P04,2,5%
+V0337,12/05/2026,Felipe Barros,Carla,Instagram,P12,1,0%
+V0338,12/05/2026,Rafael Dias,Bruno,WhatsApp,P11,2,5%
+V0338,12/05/2026,Rafael Dias,Bruno,WhatsApp,P02,2,5%
+V0339,13/05/2026,Mariana Lima,Ana,Instagram,P04,1,0%
+V0340,13/05/2026,Marcelo Dias,Loja online,Site,P10,1,5%
+V0341,13/05/2026,André Cardoso,Ana,Instagram,P01,1,0%
+V0342,13/05/2026,André Cardoso,Ana,WhatsApp,P10,1,0%
+V0343,14/05/2026,Beatriz Barros,Loja online,Site,P11,1,0%
+V0343,14/05/2026,Beatriz Barros,Loja online,Site,P11,1,0%
+V0344,14/05/2026,Lucas Barros,Ana,Instagram,P06,1,0%
+V0344,14/05/2026,Lucas Barros,Ana,Instagram,P04,2,10%
+V0345,14/05/2026,Diego Cardoso,Loja online,Site,P01,1,0%
+V0345,14/05/2026,Diego Cardoso,Loja online,Site,P07,2,5%
+V0345,14/05/2026,Diego Cardoso,Loja online,Site,P07,1,0%
+V0346,14/05/2026,Lucas Cardoso,Ana,Loja,P07,1,5%
+V0347,15/05/2026,Lucas Dias,Carla,WhatsApp,P13,2,5%
+V0347,15/05/2026,Lucas Dias,Carla,WhatsApp,P01,1,0%
+V0347,15/05/2026,Lucas Dias,Carla,WhatsApp,P12,2,0%
+V0348,15/05/2026,João Moura,Bruno,Loja,P05,1,0%
+V0348,15/05/2026,João Moura,Bruno,Loja,P05,2,5%
+V0348,15/05/2026,João Moura,Bruno,Loja,P07,1,0%
+V0349,15/05/2026,Fernanda Dias,Loja online,Site,P13,2,0%
+V0349,15/05/2026,Fernanda Dias,Loja online,Site,P11,1,0%
+V0349,15/05/2026,Fernanda Dias,Loja online,Site,P10,1,0%
+V0350,16/05/2026,Larissa Lima,Loja online,Site,P14,1,5%
+V0350,16/05/2026,Larissa Lima,Loja online,Site,P06,2,5%
+V0350,16/05/2026,Larissa Lima,Loja online,Site,P02,1,0%
+V0351,16/05/2026,Mariana Lima,Bruno,Loja,P07,1,5%
+V0351,16/05/2026,Mariana Lima,Bruno,Loja,P09,1,0%
+V0352,16/05/2026,Fernanda Moura,Loja online,Site,P04,1,10%
+V0352,16/05/2026,Fernanda Moura,Loja online,Site,P06,1,0%
+V0353,18/05/2026,João Moura,Bruno,Instagram,P07,1,5%
+V0353,18/05/2026,João Moura,Bruno,Instagram,P01,1,0%
+V0354,18/05/2026,João Pires,Carla,Loja,P07,1,10%
+V0354,18/05/2026,João Pires,Carla,Loja,P10,1,0%
+V0355,18/05/2026,Marcelo Barros,Ana,Loja,P10,2,0%
+V0355,18/05/2026,Marcelo Barros,Ana,Loja,P01,3,5%
+V0356,19/05/2026,Camila Cardoso,Ana,WhatsApp,P13,2,10%
+V0356,19/05/2026,Camila Cardoso,Ana,WhatsApp,P04,1,0%
+V0357,19/05/2026,Larissa Lima,Ana,WhatsApp,P11,1,0%
+V0358,20/05/2026,Rafael Gomes,Loja online,Site,P12,1,5%
+V0359,20/05/2026,Marcelo Dias,Carla,Instagram,P01,1,0%
+V0360,20/05/2026,Aline Farias,Ana,WhatsApp,P11,1,0%
+V0360,20/05/2026,Aline Farias,Ana,WhatsApp,P10,1,0%
+V0361,21/05/2026,André Barros,Carla,Loja,P12,2,0%
+V0361,21/05/2026,André Barros,Carla,Loja,P05,1,5%
+V0362,21/05/2026,Marcelo Almeida,Carla,WhatsApp,P01,1,0%
+V0363,21/05/2026,Felipe Barros,Bruno,Loja,P10,3,5%
+V0363,21/05/2026,Felipe Barros,Bruno,Loja,P11,3,5%
+V0364,22/05/2026,Felipe Moura,Carla,WhatsApp,P03,3,0%
+V0364,22/05/2026,Felipe Moura,Carla,WhatsApp,P11,1,0%
+V0365,22/05/2026,Felipe Pires,Bruno,Loja,P10,3,5%
+V0365,22/05/2026,Felipe Pires,Bruno,Loja,P12,3,5%
+V0365,22/05/2026,Felipe Pires,Bruno,Loja,P04,1,0%
+V0366,22/05/2026,Rafael Gomes,Ana,WhatsApp,P11,2,5%
+V0367,22/05/2026,Mariana Lima,Bruno,Loja,P10,1,0%
+V0368,23/05/2026,Gustavo Gomes,Bruno,Instagram,P07,3,0%
+V0368,23/05/2026,Gustavo Gomes,Bruno,Instagram,P14,1,0%
+V0368,23/05/2026,Gustavo Gomes,Bruno,Instagram,P04,2,0%
+V0369,23/05/2026,André Esteves,Carla,WhatsApp,P10,2,5%
+V0370,23/05/2026,Aline Farias,Ana,Loja,P04,1,10%
+V0370,23/05/2026,Aline Farias,Ana,Loja,P10,1,0%
+V0371,23/05/2026,Aline Moura,Carla,Loja,P01,1,0%
+V0372,23/05/2026,Larissa Dias,Bruno,WhatsApp,P11,1,0%
+V0373,23/05/2026,Felipe Pires,Bruno,Instagram,P01,3,0%
+V0373,23/05/2026,Felipe Pires,Bruno,Instagram,P12,1,5%
+V0374,25/05/2026,Larissa Almeida,Loja online,Site,P01,1,10%
+V0375,25/05/2026,Juliana Esteves,Carla,Instagram,P02,1,10%
+V0376,25/05/2026,Camila Cardoso,Carla,Instagram,P01,2,0%
+V0377,26/05/2026,Marcelo Barros,Carla,Loja,P05,1,0%
+V0378,26/05/2026,Camila Pires,Loja online,Site,P11,1,0%
+V0379,26/05/2026,João Moura,Bruno,Loja,P12,1,0%
+V0380,26/05/2026,Felipe Pires,Ana,Loja,P07,2,0%
+V0381,26/05/2026,Camila Farias,Bruno,Loja,P01,1,0%
+V0382,26/05/2026,Gustavo Pires,Loja online,Site,P04,2,0%
+V0383,27/05/2026,André Cardoso,Loja online,Site,P08,1,0%
+V0383,27/05/2026,André Cardoso,Loja online,Site,P12,1,0%
+V0383,27/05/2026,André Cardoso,Loja online,Site,P04,3,0%
+V0384,27/05/2026,Diego Cardoso,Ana,Loja,P10,1,0%
+V0385,27/05/2026,Aline Esteves,Bruno,Loja,P08,1,0%
+V0385,27/05/2026,Aline Esteves,Bruno,Loja,P11,1,0%
+V0386,27/05/2026,André Cardoso,Carla,Instagram,P14,2,5%
+V0386,27/05/2026,André Cardoso,Carla,Instagram,P05,2,0%
+V0387,27/05/2026,Aline Pires,Carla,WhatsApp,P01,1,0%
+V0388,28/05/2026,Felipe Barros,Carla,WhatsApp,P01,3,0%
+V0388,28/05/2026,Felipe Barros,Carla,WhatsApp,P07,1,10%
+V0389,28/05/2026,João Esteves,Loja online,Site,P12,1,10%
+V0390,28/05/2026,Diego Cardoso,Ana,WhatsApp,P05,2,0%
+V0391,29/05/2026,Aline Barros,Loja online,Site,P04,1,0%
+V0391,29/05/2026,Aline Barros,Loja online,Site,P11,1,0%
+V0392,29/05/2026,André Cardoso,Loja online,Site,P08,1,5%
+V0393,29/05/2026,João Barros,Ana,Loja,P07,2,0%
+V0394,29/05/2026,Camila Farias,Loja online,Site,P07,1,10%
+V0394,29/05/2026,Camila Farias,Loja online,Site,P01,1,0%
+V0394,29/05/2026,Camila Farias,Loja online,Site,P04,3,5%
+V0395,30/05/2026,Mariana Cardoso,Loja online,Site,P08,1,0%
+V0395,30/05/2026,Mariana Cardoso,Loja online,Site,P10,1,5%
+V0396,30/05/2026,André Pires,Loja online,Site,P12,1,0%
+V0397,30/05/2026,Diego Gomes,Ana,Loja,P10,1,5%
+V0398,30/05/2026,Marcelo Dias,Bruno,Instagram,P07,2,5%
+V0399,01/06/2026,Marcelo Barros,Loja online,Site,P07,3,0%
+V0400,01/06/2026,Rafael Dias,Loja online,Site,P11,1,0%
+V0401,01/06/2026,Beatriz Lima,Ana,Loja,P01,1,0%
+V0402,01/06/2026,Rafael Moura,Ana,Instagram,P05,2,0%
+V0402,01/06/2026,Rafael Moura,Ana,Instagram,P03,1,0%
+V0403,02/06/2026,Lucas Pires,Bruno,WhatsApp,P10,1,5%
+V0403,02/06/2026,Lucas Pires,Bruno,WhatsApp,P14,1,5%
+V0404,02/06/2026,João Dias,Ana,WhatsApp,P12,1,0%
+V0404,02/06/2026,João Dias,Ana,WhatsApp,P01,1,5%
+V0405,02/06/2026,André Esteves,Ana,Loja,P01,1,0%
+V0405,02/06/2026,André Esteves,Ana,Loja,P11,3,0%
+V0406,02/06/2026,André Cardoso,Loja online,Site,P08,1,0%
+V0407,03/06/2026,André Cardoso,Ana,Loja,P10,2,0%
+V0408,03/06/2026,Fernanda Moura,Carla,Loja,P13,1,0%
+V0409,03/06/2026,Lucas Barros,Carla,Loja,P11,2,0%
+V0410,03/06/2026,Marcelo Dias,Ana,WhatsApp,P04,1,0%
+V0410,03/06/2026,Marcelo Dias,Ana,WhatsApp,P10,1,0%
+V0411,04/06/2026,Camila Farias,Carla,Loja,P09,2,0%
+V0412,04/06/2026,João Moura,Ana,Loja,P10,2,0%
+V0412,04/06/2026,João Moura,Ana,Loja,P05,2,0%
+V0413,04/06/2026,Mariana Lima,Ana,WhatsApp,P14,2,0%
+V0413,04/06/2026,Mariana Lima,Ana,WhatsApp,P05,2,0%
+V0414,04/06/2026,Fernanda Pires,Ana,Loja,P13,2,0%
+V0415,05/06/2026,Diego Gomes,Bruno,Instagram,P09,2,0%
+V0415,05/06/2026,Diego Gomes,Bruno,Instagram,P01,1,0%
+V0416,05/06/2026,Diego Cardoso,Carla,Loja,P11,2,0%
+V0417,05/06/2026,Rafael Moura,Loja online,Site,P01,1,0%
+V0417,05/06/2026,Rafael Moura,Loja online,Site,P04,1,10%
+V0418,06/06/2026,Diego Almeida,Bruno,Instagram,P11,2,0%
+V0419,06/06/2026,Aline Gomes,Bruno,Loja,P11,1,0%
+V0420,06/06/2026,Patrícia Barros,Ana,Instagram,P03,2,0%
+V0421,06/06/2026,André Cardoso,Ana,Loja,P11,2,10%
+V0422,06/06/2026,João Dias,Loja online,Site,P07,2,5%
+V0423,06/06/2026,André Barros,Ana,WhatsApp,P05,1,0%
+V0423,06/06/2026,André Barros,Ana,WhatsApp,P07,3,0%
+V0424,08/06/2026,Diego Farias,Ana,WhatsApp,P07,2,5%
+V0425,08/06/2026,João Dias,Ana,WhatsApp,P14,1,5%
+V0425,08/06/2026,João Dias,Ana,WhatsApp,P11,1,0%
+V0425,08/06/2026,João Dias,Ana,WhatsApp,P06,1,0%
+V0426,08/06/2026,Felipe Farias,Ana,WhatsApp,P12,2,0%
+V0426,08/06/2026,Felipe Farias,Ana,WhatsApp,P13,2,10%
+V0427,08/06/2026,Camila Farias,Carla,WhatsApp,P06,2,0%
+V0427,08/06/2026,Camila Farias,Carla,WhatsApp,P09,1,5%
+V0428,08/06/2026,Patrícia Esteves,Loja online,Site,P02,3,5%
+V0428,08/06/2026,Patrícia Esteves,Loja online,Site,P10,2,0%
+V0429,09/06/2026,Marcelo Barros,Bruno,Loja,P12,1,0%
+V0429,09/06/2026,Marcelo Barros,Bruno,Loja,P04,1,0%
+V0430,09/06/2026,Camila Cardoso,Loja online,Site,P01,2,0%
+V0431,09/06/2026,Rafael Moura,Bruno,WhatsApp,P10,2,0%
+V0432,09/06/2026,Gustavo Pires,Bruno,WhatsApp,P10,2,0%
+V0433,10/06/2026,Juliana Esteves,Loja online,Site,P05,1,10%
+V0434,10/06/2026,Aline Gomes,Ana,WhatsApp,P07,2,0%
+V0434,10/06/2026,Aline Gomes,Ana,WhatsApp,P01,1,5%
+V0435,10/06/2026,Lucas Dias,Bruno,Loja,P04,2,10%
+V0435,10/06/2026,Lucas Dias,Bruno,Loja,P07,1,5%
+V0436,11/06/2026,André Pires,Bruno,WhatsApp,P08,2,0%
+V0437,12/06/2026,Gustavo Pires,Ana,WhatsApp,P12,1,10%
+V0437,12/06/2026,Gustavo Pires,Ana,WhatsApp,P04,1,0%
+V0438,13/06/2026,João Esteves,Carla,Loja,P07,1,0%
+V0438,13/06/2026,João Esteves,Carla,Loja,P04,1,0%
+V0439,13/06/2026,Diego Cardoso,Ana,Loja,P11,1,0%
+V0439,13/06/2026,Diego Cardoso,Ana,Loja,P08,1,0%
+V0440,13/06/2026,Lucas Barros,Ana,Instagram,P11,2,0%
+V0440,13/06/2026,Lucas Barros,Ana,Instagram,P12,3,0%
+V0441,13/06/2026,Aline Moura,Bruno,Loja,P10,1,0%
+V0441,13/06/2026,Aline Moura,Bruno,Loja,P10,3,0%
+V0442,15/06/2026,Felipe Farias,Ana,Loja,P05,1,0%
+V0442,15/06/2026,Felipe Farias,Ana,Loja,P01,1,0%
+V0443,15/06/2026,Felipe Pires,Ana,Loja,P08,3,0%
+V0443,15/06/2026,Felipe Pires,Ana,Loja,P04,1,0%
+V0443,15/06/2026,Felipe Pires,Ana,Loja,P02,1,5%
+V0444,15/06/2026,Diego Farias,Bruno,Loja,P06,1,5%
+V0444,15/06/2026,Diego Farias,Bruno,Loja,P10,1,5%
+V0445,15/06/2026,Rafael Gomes,Bruno,Instagram,P07,1,0%
+V0446,16/06/2026,André Cardoso,Loja online,Site,P12,2,0%
+V0447,16/06/2026,Gustavo Pires,Bruno,WhatsApp,P03,1,5%
+V0448,16/06/2026,Fernanda Esteves,Ana,Loja,P05,2,0%
+V0449,16/06/2026,João Moura,Loja online,Site,P05,1,0%
+V0450,17/06/2026,Diego Gomes,Bruno,Loja,P09,1,0%
+V0450,17/06/2026,Diego Gomes,Bruno,Loja,P11,1,0%
+V0450,17/06/2026,Diego Gomes,Bruno,Loja,P01,1,0%
+V0451,17/06/2026,Aline Moura,Ana,Loja,P11,2,10%
+V0452,17/06/2026,André Barros,Loja online,Site,P07,1,5%
+V0452,17/06/2026,André Barros,Loja online,Site,P12,1,0%
+V0452,17/06/2026,André Barros,Loja online,Site,P12,2,0%
+V0453,18/06/2026,Larissa Lima,Ana,Loja,P01,1,0%
+V0453,18/06/2026,Larissa Lima,Ana,Loja,P10,2,10%
+V0454,18/06/2026,Felipe Moura,Loja online,Site,P04,1,10%
+V0455,19/06/2026,André Cardoso,Ana,Loja,P11,1,0%
+V0456,19/06/2026,Marcelo Barros,Ana,Loja,P07,2,0%
+V0456,19/06/2026,Marcelo Barros,Ana,Loja,P05,1,10%
+V0457,19/06/2026,Diego Moura,Ana,Loja,P01,2,5%
+V0457,19/06/2026,Diego Moura,Ana,Loja,P08,1,5%
+V0458,19/06/2026,Lucas Cardoso,Carla,Instagram,P14,3,10%
+V0459,20/06/2026,Rafael Dias,Bruno,Loja,P11,2,10%
+V0459,20/06/2026,Rafael Dias,Bruno,Loja,P10,1,5%
+V0460,20/06/2026,Patrícia Gomes,Carla,Loja,P04,3,0%
+V0461,20/06/2026,Lucas Pires,Carla,Loja,P13,1,0%
+V0461,20/06/2026,Lucas Pires,Carla,Loja,P13,1,5%
+V0462,20/06/2026,Patrícia Moura,Ana,Loja,P11,1,5%
+V0463,22/06/2026,Beatriz Lima,Bruno,WhatsApp,P04,1,10%
+V0463,22/06/2026,Beatriz Lima,Bruno,WhatsApp,P14,3,0%
+V0464,22/06/2026,Lucas Pires,Loja online,Site,P12,1,10%
+V0465,22/06/2026,André Cardoso,Ana,WhatsApp,P01,3,0%
+V0465,22/06/2026,André Cardoso,Ana,WhatsApp,P11,1,0%
+V0466,22/06/2026,Aline Gomes,Ana,WhatsApp,P01,2,5%
+V0467,23/06/2026,Lucas Cardoso,Bruno,WhatsApp,P13,1,0%
+V0468,23/06/2026,Fernanda Moura,Ana,Loja,P02,3,0%
+V0469,24/06/2026,Camila Cardoso,Loja online,Site,P10,3,5%
+V0469,24/06/2026,Camila Cardoso,Loja online,Site,P10,1,5%
+V0469,24/06/2026,Camila Cardoso,Loja online,Site,P07,1,10%
+V0470,24/06/2026,Camila Farias,Carla,WhatsApp,P11,3,10%
+V0471,24/06/2026,Felipe Barros,Carla,Instagram,P02,1,0%
+V0472,24/06/2026,Lucas Pires,Bruno,Instagram,P02,2,0%
+V0472,24/06/2026,Lucas Pires,Bruno,Instagram,P14,3,0%
+V0473,24/06/2026,Diego Moura,Loja online,Site,P05,1,0%
+V0474,25/06/2026,Rafael Moura,Carla,Instagram,P05,3,0%
+V0474,25/06/2026,Rafael Moura,Carla,Instagram,P09,2,0%
+V0475,25/06/2026,Camila Farias,Carla,Loja,P01,1,0%
+V0475,25/06/2026,Camila Farias,Carla,Loja,P04,1,0%
+V0475,25/06/2026,Camila Farias,Carla,Loja,P12,2,0%
+V0476,26/06/2026,Aline Gomes,Carla,Loja,P14,1,0%
+V0477,26/06/2026,João Dias,Bruno,WhatsApp,P01,1,0%
+V0477,26/06/2026,João Dias,Bruno,WhatsApp,P12,1,10%
+V0478,26/06/2026,Fernanda Pires,Loja online,Site,P14,1,0%
+V0479,26/06/2026,André Cardoso,Loja online,Site,P04,1,0%
+V0479,26/06/2026,André Cardoso,Loja online,Site,P10,3,10%
+V0480,26/06/2026,Lucas Cardoso,Carla,Loja,P05,2,0%
+V0481,27/06/2026,Marcelo Dias,Ana,Instagram,P08,1,0%
+V0482,27/06/2026,Aline Moura,Carla,Loja,P04,2,0%
+V0483,27/06/2026,Fernanda Esteves,Ana,Loja,P05,2,0%
+V0484,29/06/2026,Rafael Gomes,Bruno,Instagram,P03,1,0%
+V0484,29/06/2026,Rafael Gomes,Bruno,Instagram,P05,1,0%
+V0485,29/06/2026,Rafael Moura,Bruno,Instagram,P02,1,0%
+V0486,29/06/2026,Aline Gomes,Bruno,Loja,P12,2,0%
+V0487,30/06/2026,André Barros,Bruno,Loja,P11,1,0%
+V0487,30/06/2026,André Barros,Bruno,Loja,P10,1,0%
+V0488,30/06/2026,Aline Barros,Loja online,Site,P06,1,0%
+V0489,30/06/2026,Diego Cardoso,Loja online,Site,P10,1,0%
+V0490,30/06/2026,Aline Moura,Bruno,Loja,P14,3,0%
+V0491,01/07/2026,Fernanda Moura,Ana,Instagram,P04,3,5%
+V0491,01/07/2026,Fernanda Moura,Ana,Instagram,P07,1,0%
+V0492,01/07/2026,João Barros,Carla,Instagram,P01,2,5%
+V0492,01/07/2026,João Barros,Carla,Instagram,P01,1,0%
+V0492,01/07/2026,João Barros,Carla,Instagram,P10,2,0%
+V0493,01/07/2026,Camila Farias,Bruno,WhatsApp,P07,1,0%
+V0493,01/07/2026,Camila Farias,Bruno,WhatsApp,P11,2,0%
+V0493,01/07/2026,Camila Farias,Bruno,WhatsApp,P02,2,5%
+V0494,01/07/2026,Aline Barros,Bruno,Instagram,P05,2,10%
+V0495,02/07/2026,João Barros,Loja online,Site,P10,3,0%
+V0495,02/07/2026,João Barros,Loja online,Site,P03,1,0%
+V0495,02/07/2026,João Barros,Loja online,Site,P05,1,0%
+V0496,02/07/2026,Fernanda Moura,Ana,Loja,P07,2,0%
+V0497,03/07/2026,Larissa Lima,Loja online,Site,P08,1,10%
+V0497,03/07/2026,Larissa Lima,Loja online,Site,P08,1,0%
+V0498,03/07/2026,Fernanda Esteves,Carla,WhatsApp,P04,1,0%
+V0498,03/07/2026,Fernanda Esteves,Carla,WhatsApp,P05,1,5%
+V0499,03/07/2026,Marcelo Barros,Ana,Loja,P10,1,0%
+V0499,03/07/2026,Marcelo Barros,Ana,Loja,P04,1,0%
+V0500,03/07/2026,Gustavo Dias,Loja online,Site,P14,2,0%
+V0500,03/07/2026,Gustavo Dias,Loja online,Site,P05,1,5%
+V0501,04/07/2026,Fernanda Moura,Bruno,Loja,P12,2,5%
+V0501,04/07/2026,Fernanda Moura,Bruno,Loja,P07,1,0%
+V0502,04/07/2026,Camila Pires,Ana,Loja,P12,1,5%
+V0502,04/07/2026,Camila Pires,Ana,Loja,P12,1,0%
+V0502,04/07/2026,Camila Pires,Ana,Loja,P11,1,0%
+V0503,04/07/2026,João Dias,Bruno,Loja,P01,1,0%
+V0504,04/07/2026,Diego Cardoso,Bruno,WhatsApp,P10,1,0%
+V0504,04/07/2026,Diego Cardoso,Bruno,WhatsApp,P10,1,0%
+V0505,04/07/2026,Rafael Dias,Loja online,Site,P10,1,0%
+V0506,06/07/2026,Fernanda Moura,Carla,Instagram,P04,1,0%
+V0507,06/07/2026,André Cardoso,Loja online,Site,P04,2,0%
+V0507,06/07/2026,André Cardoso,Loja online,Site,P10,1,0%
+V0507,06/07/2026,André Cardoso,Loja online,Site,P11,2,0%
+V0508,07/07/2026,Aline Gomes,Loja online,Site,P04,1,5%
+V0509,07/07/2026,Marcelo Dias,Carla,Loja,P04,2,0%
+V0510,07/07/2026,Aline Barros,Bruno,Loja,P01,1,0%
+V0511,07/07/2026,Fernanda Pires,Ana,WhatsApp,P02,1,0%
+V0511,07/07/2026,Fernanda Pires,Ana,WhatsApp,P06,2,0%
+V0511,07/07/2026,Fernanda Pires,Ana,WhatsApp,P12,1,0%
+V0512,08/07/2026,Rafael Moura,Ana,Loja,P01,2,0%
+V0513,08/07/2026,Diego Cardoso,Bruno,WhatsApp,P14,1,0%
+V0514,08/07/2026,Felipe Pires,Carla,Instagram,P04,2,0%
+V0515,08/07/2026,Aline Gomes,Bruno,WhatsApp,P14,2,0%
+V0516,09/07/2026,João Pires,Ana,Loja,P04,2,0%
+V0516,09/07/2026,João Pires,Ana,Loja,P10,1,0%
+V0517,09/07/2026,Fernanda Moura,Carla,Loja,P02,1,0%
+V0517,09/07/2026,Fernanda Moura,Carla,Loja,P09,1,5%
+V0518,09/07/2026,Mariana Lima,Ana,Loja,P11,1,0%
+V0518,09/07/2026,Mariana Lima,Ana,Loja,P14,2,0%
+V0519,09/07/2026,Rafael Moura,Carla,Loja,P11,1,5%
+V0519,09/07/2026,Rafael Moura,Carla,Loja,P03,2,0%
+V0519,09/07/2026,Rafael Moura,Carla,Loja,P01,2,0%
+V0520,10/07/2026,Beatriz Barros,Bruno,WhatsApp,P05,1,0%
+V0520,10/07/2026,Beatriz Barros,Bruno,WhatsApp,P01,1,0%
+V0520,10/07/2026,Beatriz Barros,Bruno,WhatsApp,P01,1,0%
+V0521,10/07/2026,Rafael Dias,Loja online,Site,P14,1,5%
+V0521,10/07/2026,Rafael Dias,Loja online,Site,P04,3,5%
+V0522,10/07/2026,Rafael Gomes,Ana,Loja,P10,2,0%
+V0523,10/07/2026,Fernanda Cardoso,Bruno,WhatsApp,P14,1,5%
+V0524,10/07/2026,Diego Moura,Ana,Instagram,P04,3,0%
+V0525,11/07/2026,Lucas Dias,Ana,WhatsApp,P05,1,0%
+V0525,11/07/2026,Lucas Dias,Ana,WhatsApp,P11,2,0%
+V0526,11/07/2026,Fernanda Dias,Ana,WhatsApp,P11,1,5%
+V0527,11/07/2026,André Barros,Loja online,Site,P10,1,0%
+V0528,11/07/2026,Aline Barros,Ana,Loja,P04,2,0%
+V0528,11/07/2026,Aline Barros,Ana,Loja,P10,1,0%
+V0529,13/07/2026,Marcelo Barros,Loja online,Site,P11,1,0%
+V0529,13/07/2026,Marcelo Barros,Loja online,Site,P14,1,0%
+V0530,13/07/2026,Camila Cardoso,Bruno,Loja,P06,1,0%
+V0530,13/07/2026,Camila Cardoso,Bruno,Loja,P10,1,0%
+V0531,13/07/2026,Patrícia Barros,Bruno,Instagram,P13,1,0%
+V0532,13/07/2026,Beatriz Lima,Carla,Instagram,P05,2,0%
+V0532,13/07/2026,Beatriz Lima,Carla,Instagram,P10,2,0%
+V0533,13/07/2026,Larissa Gomes,Ana,Instagram,P09,2,0%
+V0534,14/07/2026,Camila Farias,Ana,Loja,P08,1,0%
+V0535,14/07/2026,Lucas Barros,Bruno,WhatsApp,P04,1,0%
+V0536,14/07/2026,Beatriz Barros,Carla,WhatsApp,P11,1,10%
+V0537,14/07/2026,Rafael Moura,Bruno,Loja,P07,1,5%
+V0538,15/07/2026,Rafael Cardoso,Ana,Loja,P10,1,0%
+V0539,15/07/2026,Patrícia Gomes,Ana,Instagram,P06,2,10%
+V0540,15/07/2026,Patrícia Barros,Carla,Instagram,P02,1,5%
+V0541,15/07/2026,João Pires,Ana,Instagram,P01,1,0%
+V0541,15/07/2026,João Pires,Ana,Instagram,P10,1,0%
+V0542,15/07/2026,Diego Almeida,Ana,WhatsApp,P11,1,5%
+V0543,16/07/2026,André Esteves,Carla,Loja,P08,1,0%
+V0544,17/07/2026,Diego Moura,Loja online,Site,P04,3,0%
+V0545,17/07/2026,Diego Moura,Loja online,Site,P04,1,0%
+V0545,17/07/2026,Diego Moura,Loja online,Site,P07,2,0%
+V0546,17/07/2026,André Cardoso,Carla,Loja,P07,3,5%
+V0547,17/07/2026,Aline Gomes,Carla,Loja,P13,1,0%
+V0548,18/07/2026,André Cardoso,Loja online,Site,P11,1,0%
+V0549,18/07/2026,André Cardoso,Bruno,Loja,P01,1,0%
+V0550,18/07/2026,Felipe Farias,Ana,WhatsApp,P04,2,0%
+V0551,18/07/2026,Felipe Farias,Ana,WhatsApp,P12,1,0%
+V0551,18/07/2026,Felipe Farias,Ana,WhatsApp,P10,1,5%
+V0552,20/07/2026,Camila Pires,Ana,Loja,P05,1,0%
+V0552,20/07/2026,Camila Pires,Ana,Loja,P01,2,0%
+V0553,20/07/2026,Fernanda Moura,Ana,Instagram,P06,1,5%
+V0553,20/07/2026,Fernanda Moura,Ana,Instagram,P04,3,5%
+V0554,21/07/2026,João Dias,Loja online,Site,P14,2,5%
+V0555,21/07/2026,André Esteves,Ana,WhatsApp,P10,1,0%
+V0556,21/07/2026,André Barros,Ana,Instagram,P10,2,0%
+V0557,21/07/2026,Diego Moura,Loja online,Site,P06,2,5%
+V0558,21/07/2026,Fernanda Pires,Bruno,Instagram,P14,3,5%
+V0559,22/07/2026,Larissa Lima,Ana,WhatsApp,P12,2,0%
+V0559,22/07/2026,Larissa Lima,Ana,WhatsApp,P11,1,0%
+V0559,22/07/2026,Larissa Lima,Ana,WhatsApp,P05,2,5%
+V0560,22/07/2026,André Cardoso,Carla,Loja,P04,1,0%
+V0560,22/07/2026,André Cardoso,Carla,Loja,P02,2,0%
+V0561,22/07/2026,Diego Almeida,Bruno,WhatsApp,P06,1,0%
+V0562,22/07/2026,Diego Gomes,Ana,WhatsApp,P14,1,0%
+V0563,23/07/2026,Fernanda Moura,Carla,Instagram,P04,3,0%
+V0564,24/07/2026,Aline Farias,Loja online,Site,P11,2,0%
+V0564,24/07/2026,Aline Farias,Loja online,Site,P11,1,0%
+V0565,24/07/2026,Larissa Lima,Bruno,Loja,P11,1,0%
+V0565,24/07/2026,Larissa Lima,Bruno,Loja,P13,2,0%
+V0566,24/07/2026,Diego Gomes,Loja online,Site,P05,2,10%
+V0567,24/07/2026,Marcelo Almeida,Carla,WhatsApp,P07,2,0%
+V0568,24/07/2026,Camila Farias,Carla,WhatsApp,P12,1,0%
+V0568,24/07/2026,Camila Farias,Carla,WhatsApp,P08,1,10%
+V0569,25/07/2026,João Esteves,Loja online,Site,P14,1,0%
+V0570,25/07/2026,Felipe Farias,Ana,Loja,P07,2,5%
+V0570,25/07/2026,Felipe Farias,Ana,Loja,P10,1,0%
+V0570,25/07/2026,Felipe Farias,Ana,Loja,P08,1,0%
+V0571,25/07/2026,Beatriz Barros,Bruno,Instagram,P01,1,0%
+V0572,25/07/2026,Larissa Lima,Loja online,Site,P12,1,0%
+V0572,25/07/2026,Larissa Lima,Loja online,Site,P01,1,0%
+V0572,25/07/2026,Larissa Lima,Loja online,Site,P10,1,0%
+V0573,25/07/2026,André Barros,Bruno,Loja,P11,1,0%
+V0573,25/07/2026,André Barros,Bruno,Loja,P10,2,10%
+V0574,25/07/2026,Juliana Esteves,Ana,WhatsApp,P13,2,5%
+V0575,27/07/2026,Lucas Pires,Bruno,Loja,P05,1,10%
+V0575,27/07/2026,Lucas Pires,Bruno,Loja,P10,3,0%
+V0576,27/07/2026,Lucas Cardoso,Bruno,Instagram,P10,1,0%
+V0576,27/07/2026,Lucas Cardoso,Bruno,Instagram,P09,2,10%
+V0576,27/07/2026,Lucas Cardoso,Bruno,Instagram,P01,1,5%
+V0577,28/07/2026,Marcelo Dias,Ana,Instagram,P06,1,5%
+V0578,28/07/2026,João Barros,Carla,Loja,P11,3,0%
+V0578,28/07/2026,João Barros,Carla,Loja,P08,1,0%
+V0578,28/07/2026,João Barros,Carla,Loja,P11,1,0%
+V0579,29/07/2026,Rafael Moura,Ana,Loja,P12,1,0%
+V0580,29/07/2026,André Cardoso,Bruno,Loja,P10,1,0%
+V0581,29/07/2026,Mariana Cardoso,Bruno,Loja,P04,3,5%
+V0581,29/07/2026,Mariana Cardoso,Bruno,Loja,P04,1,5%
+V0582,30/07/2026,João Moura,Carla,WhatsApp,P14,1,5%
+V0582,30/07/2026,João Moura,Carla,WhatsApp,P13,1,0%
+V0583,30/07/2026,Gustavo Pires,Loja online,Site,P04,1,0%
+V0584,30/07/2026,André Cardoso,Carla,Instagram,P11,1,0%
+V0584,30/07/2026,André Cardoso,Carla,Instagram,P04,2,0%
+V0585,31/07/2026,Patrícia Moura,Ana,Loja,P01,2,0%
+V0586,31/07/2026,Juliana Esteves,Ana,Loja,P07,1,0%
+V0586,31/07/2026,Juliana Esteves,Ana,Loja,P05,1,5%
+V0587,31/07/2026,Gustavo Dias,Loja online,Site,P02,1,0%
+V0587,31/07/2026,Gustavo Dias,Loja online,Site,P04,2,0%
+V0588,31/07/2026,João Moura,Ana,WhatsApp,P06,3,10%
+V0589,31/07/2026,Camila Farias,Carla,WhatsApp,P01,1,5%
+V0590,01/08/2026,Fernanda Esteves,Loja online,Site,P12,2,0%
+V0591,01/08/2026,Rafael Gomes,Carla,WhatsApp,P05,1,0%
+V0591,01/08/2026,Rafael Gomes,Carla,WhatsApp,P07,1,10%
+V0592,01/08/2026,Fernanda Esteves,Loja online,Site,P02,3,0%
+V0592,01/08/2026,Fernanda Esteves,Loja online,Site,P12,1,10%
+V0592,01/08/2026,Fernanda Esteves,Loja online,Site,P01,2,5%
+V0593,03/08/2026,Fernanda Dias,Ana,WhatsApp,P04,2,5%
+V0594,03/08/2026,Camila Cardoso,Loja online,Site,P07,1,5%
+V0595,03/08/2026,Aline Moura,Bruno,Loja,P10,1,10%
+V0596,04/08/2026,Rafael Moura,Bruno,Loja,P09,1,0%
+V0596,04/08/2026,Rafael Moura,Bruno,Loja,P05,1,0%
+V0597,04/08/2026,André Cardoso,Ana,Loja,P11,2,0%
+V0598,04/08/2026,Gustavo Dias,Bruno,Instagram,P01,2,0%
+V0599,05/08/2026,Gustavo Pires,Ana,Loja,P04,1,0%
+V0599,05/08/2026,Gustavo Pires,Ana,Loja,P01,2,0%
+V0600,05/08/2026,André Pires,Bruno,Loja,P11,1,5%
+V0601,05/08/2026,João Dias,Loja online,Site,P06,1,0%
+V0601,05/08/2026,João Dias,Loja online,Site,P14,2,0%
+V0602,06/08/2026,Patrícia Barros,Bruno,Loja,P07,2,5%
+V0603,06/08/2026,Larissa Lima,Ana,Loja,P11,1,5%
+V0604,06/08/2026,Diego Moura,Loja online,Site,P01,2,0%
+V0604,06/08/2026,Diego Moura,Loja online,Site,P09,1,5%
+V0604,06/08/2026,Diego Moura,Loja online,Site,P05,1,5%
+V0605,06/08/2026,Aline Gomes,Carla,Loja,P04,1,0%
+V0605,06/08/2026,Aline Gomes,Carla,Loja,P04,2,5%
+V0606,07/08/2026,Beatriz Barros,Carla,Instagram,P10,2,0%
+V0607,07/08/2026,Diego Farias,Bruno,Loja,P10,1,5%
+V0607,07/08/2026,Diego Farias,Bruno,Loja,P01,2,0%
+V0608,07/08/2026,Camila Farias,Ana,Instagram,P13,1,5%
+V0608,07/08/2026,Camila Farias,Ana,Instagram,P10,1,0%
+V0609,08/08/2026,Beatriz Barros,Bruno,Loja,P12,1,5%
+V0610,08/08/2026,Camila Farias,Ana,WhatsApp,P01,1,0%
+V0611,08/08/2026,Felipe Pires,Ana,Instagram,P08,2,5%
+V0612,08/08/2026,Marcelo Dias,Loja online,Site,P07,1,0%
+V0612,08/08/2026,Marcelo Dias,Loja online,Site,P12,1,0%
+V0613,08/08/2026,Aline Gomes,Loja online,Site,P04,1,5%
+V0613,08/08/2026,Aline Gomes,Loja online,Site,P05,1,0%
+V0614,08/08/2026,André Pires,Carla,Loja,P01,1,0%
+V0614,08/08/2026,André Pires,Carla,Loja,P02,1,0%
+V0615,10/08/2026,André Cardoso,Carla,WhatsApp,P11,1,10%
+V0616,10/08/2026,Diego Farias,Bruno,WhatsApp,P12,1,0%
+V0616,10/08/2026,Diego Farias,Bruno,WhatsApp,P14,1,5%
+V0616,10/08/2026,Diego Farias,Bruno,WhatsApp,P11,2,0%
+V0617,10/08/2026,André Barros,Loja online,Site,P11,1,0%
+V0617,10/08/2026,André Barros,Loja online,Site,P07,2,0%
+V0618,10/08/2026,Fernanda Dias,Loja online,Site,P05,1,0%
+V0618,10/08/2026,Fernanda Dias,Loja online,Site,P08,1,5%
+V0619,11/08/2026,Rafael Moura,Loja online,Site,P01,2,5%
+V0619,11/08/2026,Rafael Moura,Loja online,Site,P10,1,10%
+V0619,11/08/2026,Rafael Moura,Loja online,Site,P07,1,5%
+V0620,11/08/2026,Camila Farias,Ana,WhatsApp,P02,3,5%
+V0621,11/08/2026,Juliana Esteves,Ana,WhatsApp,P02,1,10%
+V0621,11/08/2026,Juliana Esteves,Ana,WhatsApp,P01,1,0%
+V0622,12/08/2026,Larissa Gomes,Carla,Loja,P08,1,0%
+V0623,12/08/2026,Felipe Gomes,Ana,WhatsApp,P04,1,0%
+V0624,13/08/2026,Beatriz Lima,Bruno,WhatsApp,P05,1,0%
+V0625,13/08/2026,Fernanda Moura,Ana,WhatsApp,P10,2,5%
+V0625,13/08/2026,Fernanda Moura,Ana,WhatsApp,P05,2,0%
+V0626,13/08/2026,André Cardoso,Carla,WhatsApp,P11,2,10%
+V0627,14/08/2026,Lucas Dias,Ana,WhatsApp,P11,1,0%
+V0627,14/08/2026,Lucas Dias,Ana,WhatsApp,P13,2,0%
+V0628,14/08/2026,Gustavo Pires,Bruno,WhatsApp,P07,1,0%
+V0629,14/08/2026,Felipe Gomes,Bruno,Loja,P14,1,0%
+V0630,15/08/2026,Diego Gomes,Bruno,Instagram,P01,2,10%
+V0631,15/08/2026,Aline Moura,Bruno,Loja,P12,1,0%
+V0631,15/08/2026,Aline Moura,Bruno,Loja,P10,2,0%
+V0631,15/08/2026,Aline Moura,Bruno,Loja,P06,1,5%
+V0632,15/08/2026,André Cardoso,Loja online,Site,P14,2,0%
+V0632,15/08/2026,André Cardoso,Loja online,Site,P02,1,5%
+V0633,15/08/2026,Juliana Esteves,Loja online,Site,P12,3,0%
+V0634,17/08/2026,Rafael Moura,Bruno,Loja,P01,1,0%
+V0634,17/08/2026,Rafael Moura,Bruno,Loja,P10,1,0%
+V0635,17/08/2026,Diego Cardoso,Ana,WhatsApp,P14,1,0%
+V0635,17/08/2026,Diego Cardoso,Ana,WhatsApp,P01,1,0%
+V0635,17/08/2026,Diego Cardoso,Ana,WhatsApp,P10,1,0%
+V0636,17/08/2026,Diego Almeida,Carla,Loja,P12,1,0%
+V0636,17/08/2026,Diego Almeida,Carla,Loja,P10,1,5%
+V0637,18/08/2026,André Cardoso,Bruno,WhatsApp,P02,1,0%
+V0638,18/08/2026,Fernanda Esteves,Carla,Loja,P11,2,0%
+V0639,19/08/2026,Camila Farias,Carla,Loja,P12,1,0%
+V0640,19/08/2026,André Esteves,Bruno,Loja,P10,1,0%
+V0641,20/08/2026,Beatriz Lima,Ana,Loja,P09,1,0%
+V0641,20/08/2026,Beatriz Lima,Ana,Loja,P04,1,0%
+V0642,20/08/2026,Larissa Lima,Loja online,Site,P10,1,0%
+V0642,20/08/2026,Larissa Lima,Loja online,Site,P02,1,0%
+V0643,20/08/2026,Camila Farias,Carla,Loja,P11,1,0%
+V0643,20/08/2026,Camila Farias,Carla,Loja,P14,1,5%
+V0643,20/08/2026,Camila Farias,Carla,Loja,P01,2,0%
+V0644,21/08/2026,João Moura,Ana,WhatsApp,P04,1,0%
+V0644,21/08/2026,João Moura,Ana,WhatsApp,P14,1,0%
+V0645,21/08/2026,Rafael Moura,Ana,Loja,P02,1,0%
+V0646,21/08/2026,André Cardoso,Ana,WhatsApp,P04,1,0%
+V0647,22/08/2026,Fernanda Dias,Loja online,Site,P12,1,0%
+V0648,22/08/2026,André Cardoso,Carla,WhatsApp,P12,2,0%
+V0649,22/08/2026,Felipe Farias,Loja online,Site,P10,1,0%
+V0650,22/08/2026,Diego Moura,Bruno,Loja,P09,1,5%
+V0651,24/08/2026,Patrícia Gomes,Loja online,Site,P11,1,5%
+V0651,24/08/2026,Patrícia Gomes,Loja online,Site,P10,1,0%
+V0651,24/08/2026,Patrícia Gomes,Loja online,Site,P01,2,0%
+V0652,24/08/2026,Larissa Lima,Bruno,Loja,P11,2,0%
+V0652,24/08/2026,Larissa Lima,Bruno,Loja,P02,2,0%
+V0653,25/08/2026,Fernanda Cardoso,Ana,WhatsApp,P05,1,0%
+V0653,25/08/2026,Fernanda Cardoso,Ana,WhatsApp,P11,2,0%
+V0654,25/08/2026,Lucas Pires,Bruno,WhatsApp,P05,1,5%
+V0655,25/08/2026,André Pires,Ana,Loja,P01,2,0%
+V0655,25/08/2026,André Pires,Ana,Loja,P09,1,0%
+V0655,25/08/2026,André Pires,Ana,Loja,P09,1,10%
+V0656,25/08/2026,João Moura,Ana,Instagram,P10,3,0%
+V0656,25/08/2026,João Moura,Ana,Instagram,P01,1,5%
+V0657,26/08/2026,André Cardoso,Loja online,Site,P12,2,0%
+V0658,26/08/2026,Marcelo Barros,Ana,WhatsApp,P05,2,0%
+V0658,26/08/2026,Marcelo Barros,Ana,WhatsApp,P11,1,5%
+V0659,26/08/2026,Mariana Cardoso,Bruno,Instagram,P14,1,5%
+V0660,27/08/2026,André Cardoso,Loja online,Site,P11,2,0%
+V0661,27/08/2026,Aline Moura,Ana,Loja,P05,1,0%
+V0661,27/08/2026,Aline Moura,Ana,Loja,P01,2,5%
+V0662,27/08/2026,João Dias,Bruno,Loja,P14,3,5%
+V0663,28/08/2026,André Cardoso,Ana,Loja,P14,2,10%
+V0664,28/08/2026,Camila Farias,Ana,Loja,P08,1,0%
+V0665,28/08/2026,Lucas Cardoso,Carla,Loja,P11,1,0%
+V0665,28/08/2026,Lucas Cardoso,Carla,Loja,P04,1,0%
+V0666,28/08/2026,Patrícia Moura,Ana,WhatsApp,P11,1,0%
+V0666,28/08/2026,Patrícia Moura,Ana,WhatsApp,P04,2,10%
+V0667,28/08/2026,Diego Farias,Ana,Loja,P01,2,0%
+V0667,28/08/2026,Diego Farias,Ana,Loja,P13,1,0%
+V0668,29/08/2026,Aline Moura,Carla,WhatsApp,P11,3,10%
+V0669,29/08/2026,Gustavo Dias,Bruno,WhatsApp,P04,1,10%
+V0669,29/08/2026,Gustavo Dias,Bruno,WhatsApp,P04,1,0%
+V0669,29/08/2026,Gustavo Dias,Bruno,WhatsApp,P10,3,10%
+V0670,29/08/2026,Aline Esteves,Ana,WhatsApp,P14,1,0%
+V0671,31/08/2026,André Barros,Carla,Instagram,P01,2,0%
+V0671,31/08/2026,André Barros,Carla,Instagram,P02,1,10%
+V0671,31/08/2026,André Barros,Carla,Instagram,P11,1,5%
+V0672,31/08/2026,Lucas Cardoso,Ana,Instagram,P12,1,0%
+V0672,31/08/2026,Lucas Cardoso,Ana,Instagram,P12,1,5%
+V0673,01/09/2026,Rafael Gomes,Carla,Loja,P04,1,0%
+V0674,01/09/2026,Larissa Lima,Ana,Loja,P04,2,5%
+V0675,02/09/2026,Diego Gomes,Ana,WhatsApp,P07,1,0%
+V0676,02/09/2026,André Cardoso,Ana,Instagram,P08,3,0%
+V0677,02/09/2026,Felipe Barros,Bruno,Loja,P05,2,0%
+V0677,02/09/2026,Felipe Barros,Bruno,Loja,P01,1,0%
+V0678,03/09/2026,André Cardoso,Carla,Loja,P11,1,0%
+V0678,03/09/2026,André Cardoso,Carla,Loja,P11,1,0%
+V0679,03/09/2026,Rafael Cardoso,Bruno,Instagram,P10,1,0%
+V0679,03/09/2026,Rafael Cardoso,Bruno,Instagram,P10,2,0%
+V0679,03/09/2026,Rafael Cardoso,Bruno,Instagram,P11,3,0%
+V0680,04/09/2026,Beatriz Barros,Loja online,Site,P14,1,0%
+V0681,04/09/2026,Larissa Almeida,Carla,Instagram,P01,1,0%
+V0682,04/09/2026,Beatriz Barros,Bruno,Instagram,P07,3,0%
+V0682,04/09/2026,Beatriz Barros,Bruno,Instagram,P10,1,0%
+V0683,04/09/2026,Patrícia Moura,Ana,Loja,P01,1,0%
+V0684,05/09/2026,Diego Moura,Loja online,Site,P07,1,10%
+V0685,05/09/2026,Lucas Cardoso,Loja online,Site,P02,1,5%
+V0685,05/09/2026,Lucas Cardoso,Loja online,Site,P11,1,0%
+V0686,05/09/2026,Gustavo Dias,Loja online,Site,P06,1,0%
+V0687,05/09/2026,Mariana Cardoso,Loja online,Site,P07,1,5%
+V0688,05/09/2026,Marcelo Dias,Loja online,Site,P01,1,5%
+V0689,07/09/2026,André Cardoso,Ana,WhatsApp,P01,3,0%
+V0690,07/09/2026,João Barros,Loja online,Site,P11,3,10%
+V0690,07/09/2026,João Barros,Loja online,Site,P01,2,0%
+V0690,07/09/2026,João Barros,Loja online,Site,P05,1,10%
+V0691,07/09/2026,Fernanda Moura,Bruno,Loja,P10,2,0%
+V0691,07/09/2026,Fernanda Moura,Bruno,Loja,P07,2,5%
+V0692,07/09/2026,Lucas Cardoso,Loja online,Site,P07,1,0%
+V0692,07/09/2026,Lucas Cardoso,Loja online,Site,P01,1,0%
+V0693,08/09/2026,Beatriz Barros,Carla,Instagram,P11,1,0%
+V0693,08/09/2026,Beatriz Barros,Carla,Instagram,P10,1,0%
+V0694,08/09/2026,João Moura,Loja online,Site,P03,1,0%
+V0694,08/09/2026,João Moura,Loja online,Site,P01,1,0%
+V0694,08/09/2026,João Moura,Loja online,Site,P09,3,0%
+V0695,09/09/2026,Diego Gomes,Loja online,Site,P14,2,0%
+V0696,09/09/2026,André Cardoso,Ana,Instagram,P09,1,0%
+V0697,09/09/2026,Camila Farias,Ana,Loja,P05,1,0%
+V0698,09/09/2026,Lucas Dias,Ana,WhatsApp,P01,1,10%
+V0699,10/09/2026,Rafael Cardoso,Loja online,Site,P09,1,0%
+V0700,10/09/2026,João Esteves,Carla,Instagram,P07,1,0%
+V0700,10/09/2026,João Esteves,Carla,Instagram,P11,2,10%
+V0701,10/09/2026,André Esteves,Loja online,Site,P04,2,5%
+V0702,10/09/2026,Camila Farias,Bruno,WhatsApp,P11,1,0%
+V0702,10/09/2026,Camila Farias,Bruno,WhatsApp,P01,2,0%
+V0703,11/09/2026,Gustavo Dias,Carla,Instagram,P11,1,0%
+V0703,11/09/2026,Gustavo Dias,Carla,Instagram,P03,1,0%
+V0704,11/09/2026,João Pires,Bruno,WhatsApp,P04,1,0%
+V0705,11/09/2026,Aline Pires,Ana,Instagram,P04,1,0%
+V0705,11/09/2026,Aline Pires,Ana,Instagram,P06,3,0%
+V0706,12/09/2026,Marcelo Almeida,Loja online,Site,P11,2,10%
+V0707,12/09/2026,Gustavo Pires,Carla,Loja,P04,2,0%
+V0708,12/09/2026,Larissa Lima,Bruno,Loja,P14,3,5%
+V0708,12/09/2026,Larissa Lima,Bruno,Loja,P04,2,0%
+V0709,12/09/2026,Aline Farias,Bruno,Loja,P10,1,0%
+V0710,14/09/2026,Diego Farias,Ana,Loja,P10,1,0%
+V0711,14/09/2026,Camila Pires,Carla,WhatsApp,P05,2,0%
+V0712,14/09/2026,Beatriz Barros,Ana,Loja,P07,1,10%
+V0713,14/09/2026,João Moura,Carla,WhatsApp,P11,1,0%
+V0713,14/09/2026,João Moura,Carla,WhatsApp,P14,1,0%
+V0714,15/09/2026,Camila Pires,Bruno,Instagram,P06,1,5%
+V0714,15/09/2026,Camila Pires,Bruno,Instagram,P04,1,0%
+V0714,15/09/2026,Camila Pires,Bruno,Instagram,P14,1,0%
+V0715,15/09/2026,Marcelo Barros,Ana,Loja,P11,1,5%
+V0715,15/09/2026,Marcelo Barros,Ana,Loja,P06,2,0%
+V0716,16/09/2026,Fernanda Moura,Ana,Loja,P03,2,0%
+V0717,16/09/2026,André Cardoso,Bruno,Loja,P13,2,0%
+V0718,16/09/2026,Aline Gomes,Loja online,Site,P03,1,0%
+V0718,16/09/2026,Aline Gomes,Loja online,Site,P10,1,0%
+V0719,16/09/2026,Gustavo Gomes,Ana,WhatsApp,P11,3,10%
+V0720,17/09/2026,Camila Farias,Bruno,Loja,P12,1,0%
+V0720,17/09/2026,Camila Farias,Bruno,Loja,P14,2,0%
+V0721,17/09/2026,Marcelo Barros,Bruno,Instagram,P05,3,0%
+V0722,17/09/2026,Felipe Gomes,Ana,WhatsApp,P04,2,0%
+V0722,17/09/2026,Felipe Gomes,Ana,WhatsApp,P01,1,0%
+V0722,17/09/2026,Felipe Gomes,Ana,WhatsApp,P07,3,0%
+V0723,17/09/2026,Gustavo Gomes,Ana,Instagram,P10,1,0%
+V0724,17/09/2026,André Barros,Carla,Loja,P04,2,10%
+V0725,18/09/2026,Lucas Pires,Loja online,Site,P14,1,0%
+V0726,18/09/2026,João Esteves,Ana,Instagram,P01,1,10%
+V0726,18/09/2026,João Esteves,Ana,Instagram,P04,1,5%
+V0727,18/09/2026,Rafael Cardoso,Loja online,Site,P10,1,0%
+V0727,18/09/2026,Rafael Cardoso,Loja online,Site,P10,2,0%
+V0728,18/09/2026,Aline Pires,Ana,Instagram,P04,2,0%
+V0729,18/09/2026,João Barros,Loja online,Site,P10,2,0%
+V0730,19/09/2026,João Moura,Loja online,Site,P10,1,0%
+V0731,19/09/2026,Mariana Cardoso,Ana,Instagram,P10,1,0%
+V0732,19/09/2026,Lucas Pires,Bruno,Loja,P06,1,5%
+V0733,19/09/2026,Camila Farias,Loja online,Site,P10,1,5%
+V0734,21/09/2026,André Cardoso,Bruno,Instagram,P11,2,0%
+V0735,21/09/2026,Aline Gomes,Ana,Loja,P10,3,0%
+V0735,21/09/2026,Aline Gomes,Ana,Loja,P13,1,0%
+V0736,21/09/2026,Fernanda Moura,Bruno,WhatsApp,P06,1,0%
+V0737,21/09/2026,Lucas Pires,Bruno,WhatsApp,P01,2,0%
+V0738,22/09/2026,Patrícia Barros,Ana,Loja,P01,1,10%
+V0738,22/09/2026,Patrícia Barros,Ana,Loja,P10,1,5%
+V0739,22/09/2026,André Barros,Loja online,Site,P11,1,0%
+V0740,23/09/2026,Gustavo Pires,Ana,Loja,P10,2,0%
+V0740,23/09/2026,Gustavo Pires,Ana,Loja,P10,1,0%
+V0740,23/09/2026,Gustavo Pires,Ana,Loja,P02,1,0%
+V0741,23/09/2026,Marcelo Almeida,Carla,WhatsApp,P12,1,10%
+V0742,23/09/2026,André Esteves,Ana,WhatsApp,P10,2,0%
+V0742,23/09/2026,André Esteves,Ana,WhatsApp,P05,2,5%
+V0742,23/09/2026,André Esteves,Ana,WhatsApp,P08,1,0%
+V0743,23/09/2026,Fernanda Moura,Ana,Loja,P01,1,10%
+V0743,23/09/2026,Fernanda Moura,Ana,Loja,P04,2,0%
+V0744,23/09/2026,Marcelo Almeida,Bruno,WhatsApp,P11,1,0%
+V0745,24/09/2026,André Cardoso,Ana,Instagram,P12,1,0%
+V0746,24/09/2026,Gustavo Pires,Bruno,Loja,P06,1,10%
+V0747,24/09/2026,Camila Pires,Ana,WhatsApp,P11,1,5%
+V0747,24/09/2026,Camila Pires,Ana,WhatsApp,P04,2,0%
+V0748,25/09/2026,Diego Gomes,Ana,Loja,P12,2,0%
+V0749,25/09/2026,Aline Moura,Loja online,Site,P11,1,0%
+V0750,25/09/2026,Diego Farias,Ana,Instagram,P12,3,0%
+V0750,25/09/2026,Diego Farias,Ana,Instagram,P10,1,0%
+V0750,25/09/2026,Diego Farias,Ana,Instagram,P01,1,10%
+V0751,25/09/2026,Aline Gomes,Bruno,Loja,P12,1,10%
+V0751,25/09/2026,Aline Gomes,Bruno,Loja,P11,1,0%
+V0752,25/09/2026,Rafael Cardoso,Bruno,WhatsApp,P01,2,0%
+V0753,26/09/2026,Diego Gomes,Ana,WhatsApp,P14,1,0%
+V0754,26/09/2026,André Cardoso,Carla,WhatsApp,P14,2,5%
+V0754,26/09/2026,André Cardoso,Carla,WhatsApp,P14,2,0%
+V0755,26/09/2026,João Esteves,Loja online,Site,P03,1,0%
+V0755,26/09/2026,João Esteves,Loja online,Site,P12,2,0%
+V0756,26/09/2026,Aline Pires,Ana,Loja,P06,1,5%
+V0756,26/09/2026,Aline Pires,Ana,Loja,P10,1,0%
+V0756,26/09/2026,Aline Pires,Ana,Loja,P08,3,0%
+V0757,28/09/2026,Fernanda Moura,Ana,Loja,P07,1,10%
+V0757,28/09/2026,Fernanda Moura,Ana,Loja,P02,2,0%
+V0758,28/09/2026,Felipe Gomes,Ana,Loja,P07,1,0%
+V0758,28/09/2026,Felipe Gomes,Ana,Loja,P10,1,10%
+V0759,28/09/2026,Diego Farias,Ana,Instagram,P01,2,0%
+V0759,28/09/2026,Diego Farias,Ana,Instagram,P13,1,0%
+V0760,28/09/2026,Larissa Almeida,Bruno,Loja,P11,1,0%
+V0761,29/09/2026,Aline Pires,Carla,Loja,P02,1,0%
+V0762,29/09/2026,Camila Farias,Bruno,WhatsApp,P04,1,0%
+V0763,29/09/2026,Larissa Almeida,Ana,WhatsApp,P10,2,0%
+V0764,29/09/2026,Diego Gomes,Bruno,WhatsApp,P01,2,5%
+V0764,29/09/2026,Diego Gomes,Bruno,WhatsApp,P07,1,0%
+V0765,30/09/2026,Fernanda Moura,Ana,Instagram,P14,2,10%
+V0765,30/09/2026,Fernanda Moura,Ana,Instagram,P11,1,0%
+V0765,30/09/2026,Fernanda Moura,Ana,Instagram,P14,2,0%
+V0766,30/09/2026,André Cardoso,Bruno,Loja,P05,1,5%
+V0767,30/09/2026,Diego Almeida,Loja online,Site,P05,2,0%
+V0767,30/09/2026,Diego Almeida,Loja online,Site,P11,1,0%
+V0768,01/10/2026,Beatriz Barros,Bruno,WhatsApp,P05,2,0%
+V0769,01/10/2026,Larissa Lima,Ana,Loja,P01,1,10%
+V0770,02/10/2026,Aline Gomes,Bruno,Instagram,P10,1,0%
+V0770,02/10/2026,Aline Gomes,Bruno,Instagram,P04,3,5%
+V0771,02/10/2026,Beatriz Barros,Carla,Instagram,P11,1,0%
+V0772,02/10/2026,João Pires,Ana,Loja,P14,2,0%
+V0772,02/10/2026,João Pires,Ana,Loja,P01,3,0%
+V0773,03/10/2026,Felipe Barros,Bruno,Loja,P10,1,5%
+V0774,03/10/2026,Larissa Lima,Carla,Instagram,P05,2,0%
+V0774,03/10/2026,Larissa Lima,Carla,Instagram,P12,2,5%
+V0774,03/10/2026,Larissa Lima,Carla,Instagram,P10,1,10%
+V0775,05/10/2026,Larissa Dias,Loja online,Site,P11,1,0%
+V0775,05/10/2026,Larissa Dias,Loja online,Site,P11,2,0%
+V0776,05/10/2026,André Barros,Ana,Loja,P01,2,0%
+V0776,05/10/2026,André Barros,Ana,Loja,P02,2,0%
+V0777,05/10/2026,Fernanda Moura,Carla,Instagram,P08,1,0%
+V0778,05/10/2026,Lucas Pires,Carla,WhatsApp,P06,1,0%
+V0779,06/10/2026,Fernanda Esteves,Carla,WhatsApp,P04,1,0%
+V0779,06/10/2026,Fernanda Esteves,Carla,WhatsApp,P11,1,0%
+V0780,07/10/2026,Larissa Lima,Ana,Loja,P11,1,0%
+V0781,07/10/2026,Beatriz Barros,Carla,WhatsApp,P04,1,5%
+V0782,07/10/2026,Fernanda Moura,Ana,Loja,P05,2,0%
+V0783,08/10/2026,João Pires,Ana,Instagram,P10,1,5%
+V0784,08/10/2026,André Esteves,Loja online,Site,P11,2,0%
+V0785,08/10/2026,Patrícia Moura,Ana,Loja,P11,2,0%
+V0785,08/10/2026,Patrícia Moura,Ana,Loja,P10,1,0%
+V0786,09/10/2026,André Cardoso,Ana,WhatsApp,P12,3,0%
+V0787,09/10/2026,Beatriz Barros,Loja online,Site,P11,1,5%
+V0788,09/10/2026,Aline Pires,Ana,Loja,P06,2,0%
+V0789,10/10/2026,Rafael Cardoso,Ana,WhatsApp,P10,1,0%
+V0789,10/10/2026,Rafael Cardoso,Ana,WhatsApp,P04,1,0%
+V0790,10/10/2026,Mariana Lima,Carla,Instagram,P12,1,0%
+V0791,10/10/2026,Lucas Barros,Carla,Loja,P02,1,5%
+V0791,10/10/2026,Lucas Barros,Carla,Loja,P01,1,0%
+V0792,10/10/2026,Fernanda Esteves,Bruno,Loja,P01,1,0%
+V0792,10/10/2026,Fernanda Esteves,Bruno,Loja,P10,1,0%
+V0793,10/10/2026,Diego Gomes,Loja online,Site,P11,1,0%
+V0793,10/10/2026,Diego Gomes,Loja online,Site,P01,3,0%
+V0794,10/10/2026,Larissa Almeida,Bruno,Loja,P13,1,0%
+V0795,12/10/2026,Patrícia Moura,Carla,WhatsApp,P11,1,5%
+V0796,12/10/2026,Marcelo Dias,Bruno,WhatsApp,P14,1,5%
+V0796,12/10/2026,Marcelo Dias,Bruno,WhatsApp,P11,1,0%
+V0796,12/10/2026,Marcelo Dias,Bruno,WhatsApp,P10,1,0%
+V0797,12/10/2026,Larissa Lima,Loja online,Site,P10,1,0%
+V0797,12/10/2026,Larissa Lima,Loja online,Site,P01,1,10%
+V0798,12/10/2026,Camila Farias,Bruno,Loja,P01,2,5%
+V0798,12/10/2026,Camila Farias,Bruno,Loja,P12,1,10%
+V0799,13/10/2026,Gustavo Gomes,Loja online,Site,P01,1,0%
+V0799,13/10/2026,Gustavo Gomes,Loja online,Site,P01,2,0%
+V0800,13/10/2026,Gustavo Dias,Ana,WhatsApp,P11,2,0%
+V0801,13/10/2026,Lucas Dias,Bruno,Loja,P02,1,0%
+V0801,13/10/2026,Lucas Dias,Bruno,Loja,P01,1,0%
+V0802,14/10/2026,Gustavo Gomes,Carla,WhatsApp,P10,1,10%
+V0802,14/10/2026,Gustavo Gomes,Carla,WhatsApp,P04,3,0%
+V0802,14/10/2026,Gustavo Gomes,Carla,WhatsApp,P07,1,0%
+V0803,15/10/2026,Lucas Barros,Loja online,Site,P12,1,0%
+V0804,15/10/2026,Larissa Almeida,Loja online,Site,P08,1,0%
+V0805,15/10/2026,João Barros,Bruno,Instagram,P05,1,0%
+V0805,15/10/2026,João Barros,Bruno,Instagram,P01,2,10%
+V0805,15/10/2026,João Barros,Bruno,Instagram,P02,1,10%
+V0806,16/10/2026,Fernanda Moura,Ana,Loja,P04,1,0%
+V0807,16/10/2026,André Barros,Ana,Loja,P01,2,5%
+V0808,16/10/2026,Patrícia Barros,Loja online,Site,P05,2,0%
+V0808,16/10/2026,Patrícia Barros,Loja online,Site,P01,3,0%
+V0809,16/10/2026,João Pires,Ana,Loja,P11,2,0%
+V0810,17/10/2026,João Esteves,Loja online,Site,P10,1,5%
+V0810,17/10/2026,João Esteves,Loja online,Site,P11,1,0%
+V0811,17/10/2026,Camila Farias,Carla,Instagram,P04,1,0%
+V0812,17/10/2026,Fernanda Moura,Carla,Loja,P10,1,0%
+V0812,17/10/2026,Fernanda Moura,Carla,Loja,P11,2,0%
+V0813,17/10/2026,Camila Farias,Carla,Loja,P06,1,0%
+V0814,19/10/2026,Rafael Gomes,Bruno,Instagram,P10,3,0%
+V0815,19/10/2026,Mariana Cardoso,Bruno,Loja,P06,1,5%
+V0816,19/10/2026,Aline Barros,Ana,Loja,P05,1,0%
+V0817,20/10/2026,Larissa Dias,Bruno,Loja,P01,2,5%
+V0818,20/10/2026,André Cardoso,Ana,Instagram,P11,1,0%
+V0818,20/10/2026,André Cardoso,Ana,Instagram,P05,1,10%
+V0818,20/10/2026,André Cardoso,Ana,Instagram,P02,1,0%
+V0819,21/10/2026,Lucas Dias,Loja online,Site,P04,1,0%
+V0820,21/10/2026,Rafael Gomes,Ana,Loja,P05,3,0%
+V0820,21/10/2026,Rafael Gomes,Ana,Loja,P02,1,5%
+V0821,21/10/2026,Gustavo Gomes,Loja online,Site,P05,1,0%
+V0821,21/10/2026,Gustavo Gomes,Loja online,Site,P11,1,5%
+V0822,21/10/2026,Patrícia Esteves,Ana,Loja,P02,2,0%
+V0822,21/10/2026,Patrícia Esteves,Ana,Loja,P08,1,5%
+V0823,21/10/2026,Aline Gomes,Carla,Loja,P11,1,5%
+V0823,21/10/2026,Aline Gomes,Carla,Loja,P12,1,0%
+V0824,21/10/2026,João Pires,Loja online,Site,P11,1,0%
+V0825,22/10/2026,Camila Cardoso,Bruno,Loja,P11,2,0%
+V0826,22/10/2026,Lucas Dias,Ana,Instagram,P07,1,10%
+V0826,22/10/2026,Lucas Dias,Ana,Instagram,P10,2,0%
+V0827,22/10/2026,Rafael Cardoso,Carla,Loja,P11,1,5%
+V0827,22/10/2026,Rafael Cardoso,Carla,Loja,P02,3,0%
+V0828,22/10/2026,Larissa Lima,Ana,Loja,P11,1,0%
+V0828,22/10/2026,Larissa Lima,Ana,Loja,P11,2,10%
+V0829,23/10/2026,Gustavo Dias,Ana,Instagram,P07,2,5%
+V0830,23/10/2026,André Cardoso,Bruno,WhatsApp,P13,1,0%
+V0830,23/10/2026,André Cardoso,Bruno,WhatsApp,P02,1,0%
+V0830,23/10/2026,André Cardoso,Bruno,WhatsApp,P11,3,0%
+V0831,24/10/2026,Felipe Gomes,Carla,Loja,P02,2,0%
+V0832,24/10/2026,Aline Gomes,Bruno,Instagram,P11,1,0%
+V0833,24/10/2026,Aline Gomes,Bruno,WhatsApp,P01,1,10%
+V0834,24/10/2026,Diego Gomes,Ana,Instagram,P11,1,0%
+V0834,24/10/2026,Diego Gomes,Ana,Instagram,P07,1,0%
+V0834,24/10/2026,Diego Gomes,Ana,Instagram,P10,1,0%
+V0835,24/10/2026,Lucas Dias,Bruno,Instagram,P11,1,5%
+V0835,24/10/2026,Lucas Dias,Bruno,Instagram,P04,1,0%
+V0836,24/10/2026,Lucas Dias,Ana,Loja,P12,1,10%
+V0837,26/10/2026,Felipe Pires,Loja online,Site,P01,2,0%
+V0837,26/10/2026,Felipe Pires,Loja online,Site,P11,1,0%
+V0838,26/10/2026,André Esteves,Carla,Instagram,P14,1,5%
+V0838,26/10/2026,André Esteves,Carla,Instagram,P14,2,0%
+V0839,26/10/2026,Aline Moura,Bruno,Loja,P03,2,0%
+V0840,26/10/2026,Rafael Cardoso,Loja online,Site,P08,1,0%
+V0840,26/10/2026,Rafael Cardoso,Loja online,Site,P05,2,0%
+V0841,26/10/2026,Gustavo Gomes,Bruno,Loja,P14,1,10%
+V0841,26/10/2026,Gustavo Gomes,Bruno,Loja,P14,1,0%
+V0841,26/10/2026,Gustavo Gomes,Bruno,Loja,P04,2,0%
+V0842,27/10/2026,André Cardoso,Carla,Instagram,P01,1,10%
+V0843,27/10/2026,Aline Moura,Ana,Loja,P04,1,0%
+V0843,27/10/2026,Aline Moura,Ana,Loja,P13,1,5%
+V0844,27/10/2026,Aline Esteves,Bruno,Loja,P10,1,10%
+V0845,27/10/2026,Mariana Cardoso,Loja online,Site,P08,1,5%
+V0845,27/10/2026,Mariana Cardoso,Loja online,Site,P02,1,0%
+V0846,28/10/2026,Felipe Barros,Loja online,Site,P01,2,0%
+V0847,28/10/2026,Aline Gomes,Loja online,Site,P08,3,0%
+V0848,28/10/2026,Aline Esteves,Loja online,Site,P05,2,0%
+V0849,28/10/2026,Mariana Cardoso,Loja online,Site,P08,1,0%
+V0850,29/10/2026,Camila Pires,Carla,Loja,P13,2,0%
+V0851,30/10/2026,Fernanda Pires,Ana,Instagram,P10,1,0%
+V0851,30/10/2026,Fernanda Pires,Ana,Instagram,P14,1,0%
+V0852,30/10/2026,Patrícia Barros,Carla,Loja,P14,1,0%
+V0852,30/10/2026,Patrícia Barros,Carla,Loja,P14,2,0%
+V0853,30/10/2026,Aline Moura,Loja online,Site,P13,2,10%
+V0853,30/10/2026,Aline Moura,Loja online,Site,P10,2,0%
+V0853,30/10/2026,Aline Moura,Loja online,Site,P04,1,5%
+V0854,31/10/2026,Camila Farias,Carla,Loja,P10,2,5%
+V0854,31/10/2026,Camila Farias,Carla,Loja,P07,1,0%
+V0855,31/10/2026,Patrícia Moura,Loja online,Site,P11,1,0%
+V0856,31/10/2026,Lucas Barros,Loja online,Site,P11,2,0%
+V0857,31/10/2026,Diego Moura,Bruno,Loja,P10,1,0%
+V0858,02/11/2026,Patrícia Gomes,Carla,Loja,P02,1,0%
+V0859,02/11/2026,Aline Barros,Ana,Instagram,P14,2,0%
+V0860,02/11/2026,Patrícia Barros,Bruno,Instagram,P13,2,10%
+V0860,02/11/2026,Patrícia Barros,Bruno,Instagram,P02,2,0%
+V0861,02/11/2026,Lucas Pires,Loja online,Site,P10,2,0%
+V0862,03/11/2026,Lucas Cardoso,Carla,Loja,P11,2,0%
+V0863,03/11/2026,Camila Farias,Bruno,WhatsApp,P07,2,0%
+V0864,03/11/2026,Felipe Farias,Bruno,WhatsApp,P07,1,0%
+V0865,03/11/2026,Aline Gomes,Carla,Loja,P05,2,0%
+V0866,04/11/2026,Fernanda Pires,Carla,Instagram,P10,1,0%
+V0866,04/11/2026,Fernanda Pires,Carla,Instagram,P08,2,10%
+V0867,04/11/2026,Camila Farias,Loja online,Site,P01,2,0%
+V0867,04/11/2026,Camila Farias,Loja online,Site,P08,1,0%
+V0868,04/11/2026,Aline Gomes,Carla,Instagram,P13,1,0%
+V0869,04/11/2026,André Cardoso,Bruno,WhatsApp,P03,1,0%
+V0870,05/11/2026,André Cardoso,Ana,Loja,P02,1,0%
+V0871,05/11/2026,Felipe Gomes,Loja online,Site,P02,1,5%
+V0871,05/11/2026,Felipe Gomes,Loja online,Site,P12,1,0%
+V0872,05/11/2026,Aline Moura,Carla,WhatsApp,P01,2,5%
+V0872,05/11/2026,Aline Moura,Carla,WhatsApp,P05,1,5%
+V0873,05/11/2026,Mariana Cardoso,Carla,Loja,P06,1,10%
+V0873,05/11/2026,Mariana Cardoso,Carla,Loja,P07,1,0%
+V0873,05/11/2026,Mariana Cardoso,Carla,Loja,P11,3,0%
+V0874,06/11/2026,Lucas Pires,Bruno,WhatsApp,P11,3,10%
+V0874,06/11/2026,Lucas Pires,Bruno,WhatsApp,P10,1,0%
+V0875,06/11/2026,Aline Esteves,Bruno,Loja,P11,2,0%
+V0876,06/11/2026,Lucas Pires,Ana,WhatsApp,P10,2,0%
+V0877,06/11/2026,Lucas Cardoso,Bruno,WhatsApp,P11,1,0%
+V0878,06/11/2026,Marcelo Almeida,Loja online,Site,P06,1,0%
+V0879,07/11/2026,Aline Moura,Loja online,Site,P10,3,5%
+V0879,07/11/2026,Aline Moura,Loja online,Site,P11,2,0%
+V0879,07/11/2026,Aline Moura,Loja online,Site,P02,2,5%
+V0880,07/11/2026,Fernanda Pires,Ana,Loja,P08,1,10%
+V0881,09/11/2026,André Esteves,Loja online,Site,P07,1,0%
+V0881,09/11/2026,André Esteves,Loja online,Site,P11,1,0%
+V0882,09/11/2026,Fernanda Moura,Loja online,Site,P14,1,0%
+V0882,09/11/2026,Fernanda Moura,Loja online,Site,P12,1,0%
+V0883,09/11/2026,Diego Moura,Loja online,Site,P07,2,5%
+V0883,09/11/2026,Diego Moura,Loja online,Site,P06,1,0%
+V0883,09/11/2026,Diego Moura,Loja online,Site,P05,1,5%
+V0884,09/11/2026,Marcelo Barros,Loja online,Site,P11,1,5%
+V0884,09/11/2026,Marcelo Barros,Loja online,Site,P12,1,0%
+V0885,10/11/2026,João Moura,Loja online,Site,P11,1,0%
+V0886,10/11/2026,Gustavo Gomes,Carla,Loja,P04,2,0%
+V0887,10/11/2026,Aline Gomes,Carla,Loja,P10,1,0%
+V0887,10/11/2026,Aline Gomes,Carla,Loja,P10,2,0%
+V0888,11/11/2026,Rafael Cardoso,Bruno,WhatsApp,P01,1,0%
+V0888,11/11/2026,Rafael Cardoso,Bruno,WhatsApp,P10,2,0%
+V0889,11/11/2026,Aline Gomes,Bruno,Loja,P04,1,10%
+V0890,11/11/2026,João Moura,Ana,Loja,P11,1,0%
+V0891,11/11/2026,Aline Gomes,Carla,Loja,P01,3,0%
+V0891,11/11/2026,Aline Gomes,Carla,Loja,P02,1,0%
+V0892,11/11/2026,Rafael Dias,Bruno,WhatsApp,P11,1,0%
+V0892,11/11/2026,Rafael Dias,Bruno,WhatsApp,P11,1,0%
+V0893,11/11/2026,Larissa Dias,Ana,Loja,P05,1,0%
+V0893,11/11/2026,Larissa Dias,Ana,Loja,P04,1,5%
+V0893,11/11/2026,Larissa Dias,Ana,Loja,P04,1,0%
+V0894,12/11/2026,André Pires,Ana,Loja,P11,1,0%
+V0894,12/11/2026,André Pires,Ana,Loja,P05,1,5%
+V0895,12/11/2026,Diego Moura,Loja online,Site,P04,1,10%
+V0896,12/11/2026,Patrícia Barros,Bruno,Loja,P08,1,0%
+V0897,12/11/2026,Lucas Barros,Loja online,Site,P04,1,0%
+V0897,12/11/2026,Lucas Barros,Loja online,Site,P01,3,5%
+V0898,13/11/2026,Marcelo Almeida,Ana,Instagram,P01,2,0%
+V0899,13/11/2026,Patrícia Moura,Bruno,WhatsApp,P10,1,0%
+V0900,13/11/2026,Camila Farias,Carla,WhatsApp,P10,1,0%
+V0901,13/11/2026,Patrícia Esteves,Bruno,Loja,P11,2,0%
+V0901,13/11/2026,Patrícia Esteves,Bruno,Loja,P13,1,0%
+V0902,14/11/2026,André Cardoso,Ana,Loja,P10,1,0%
+V0903,14/11/2026,André Barros,Bruno,Loja,P02,1,0%
+V0904,14/11/2026,Patrícia Moura,Ana,WhatsApp,P01,3,0%
+V0905,16/11/2026,André Cardoso,Bruno,WhatsApp,P12,2,5%
+V0905,16/11/2026,André Cardoso,Bruno,WhatsApp,P07,1,5%
+V0906,16/11/2026,Beatriz Barros,Ana,Loja,P13,1,0%
+V0907,16/11/2026,André Barros,Carla,Loja,P05,3,0%
+V0908,16/11/2026,Rafael Dias,Ana,Loja,P11,1,0%
+V0909,17/11/2026,Gustavo Pires,Loja online,Site,P13,1,0%
+V0909,17/11/2026,Gustavo Pires,Loja online,Site,P11,2,0%
+V0909,17/11/2026,Gustavo Pires,Loja online,Site,P11,2,0%
+V0910,17/11/2026,André Barros,Ana,Instagram,P07,3,5%
+V0910,17/11/2026,André Barros,Ana,Instagram,P07,1,0%
+V0911,17/11/2026,Rafael Cardoso,Loja online,Site,P01,2,0%
+V0912,17/11/2026,Mariana Cardoso,Loja online,Site,P11,1,10%
+V0912,17/11/2026,Mariana Cardoso,Loja online,Site,P11,1,0%
+V0913,17/11/2026,Camila Pires,Ana,WhatsApp,P10,3,0%
+V0914,18/11/2026,Patrícia Moura,Carla,WhatsApp,P10,1,0%
+V0914,18/11/2026,Patrícia Moura,Carla,WhatsApp,P11,1,0%
+V0915,18/11/2026,Patrícia Barros,Bruno,WhatsApp,P07,1,10%
+V0915,18/11/2026,Patrícia Barros,Bruno,WhatsApp,P13,1,0%
+V0916,18/11/2026,Juliana Esteves,Ana,Loja,P11,2,0%
+V0917,18/11/2026,João Pires,Loja online,Site,P11,1,5%
+V0917,18/11/2026,João Pires,Loja online,Site,P13,2,0%
+V0917,18/11/2026,João Pires,Loja online,Site,P06,2,0%
+V0918,18/11/2026,Fernanda Esteves,Bruno,Loja,P11,1,10%
+V0919,19/11/2026,João Esteves,Carla,Loja,P10,1,0%
+V0920,19/11/2026,Patrícia Moura,Carla,Loja,P08,1,0%
+V0921,19/11/2026,Fernanda Cardoso,Ana,WhatsApp,P08,1,0%
+V0922,20/11/2026,Aline Moura,Ana,Loja,P10,2,0%
+V0923,20/11/2026,Gustavo Pires,Loja online,Site,P02,2,0%
+V0924,20/11/2026,Felipe Barros,Ana,Loja,P10,1,0%
+V0925,20/11/2026,Larissa Gomes,Carla,WhatsApp,P08,3,0%
+V0926,20/11/2026,Aline Farias,Carla,WhatsApp,P08,1,5%
+V0926,20/11/2026,Aline Farias,Carla,WhatsApp,P01,1,0%
+V0927,21/11/2026,Lucas Pires,Bruno,Loja,P10,2,10%
+V0927,21/11/2026,Lucas Pires,Bruno,Loja,P04,2,5%
+V0928,21/11/2026,João Barros,Loja online,Site,P12,2,0%
+V0928,21/11/2026,João Barros,Loja online,Site,P08,1,5%
+V0928,21/11/2026,João Barros,Loja online,Site,P07,2,0%
+V0929,21/11/2026,Camila Pires,Ana,Loja,P10,1,0%
+V0930,21/11/2026,Aline Pires,Carla,Instagram,P01,1,5%
+V0931,21/11/2026,Larissa Almeida,Carla,Loja,P11,3,10%
+V0931,21/11/2026,Larissa Almeida,Carla,Loja,P07,3,5%
+V0932,23/11/2026,André Barros,Bruno,WhatsApp,P11,1,0%
+V0932,23/11/2026,André Barros,Bruno,WhatsApp,P07,1,5%
+V0932,23/11/2026,André Barros,Bruno,WhatsApp,P07,2,5%
+V0933,23/11/2026,André Pires,Ana,WhatsApp,P07,1,0%
+V0933,23/11/2026,André Pires,Ana,WhatsApp,P07,1,0%
+V0934,23/11/2026,Lucas Dias,Ana,WhatsApp,P07,1,5%
+V0935,24/11/2026,Felipe Moura,Bruno,Loja,P10,1,0%
+V0935,24/11/2026,Felipe Moura,Bruno,Loja,P10,1,0%
+V0936,24/11/2026,Patrícia Moura,Bruno,Loja,P12,1,0%
+V0937,24/11/2026,Patrícia Moura,Bruno,Instagram,P01,1,5%
+V0938,25/11/2026,Larissa Gomes,Bruno,Loja,P13,1,0%
+V0938,25/11/2026,Larissa Gomes,Bruno,Loja,P11,2,0%
+V0939,25/11/2026,Larissa Gomes,Ana,Instagram,P04,1,5%
+V0940,25/11/2026,Felipe Farias,Loja online,Site,P11,1,5%
+V0941,25/11/2026,Camila Cardoso,Bruno,Loja,P08,2,5%
+V0941,25/11/2026,Camila Cardoso,Bruno,Loja,P10,3,0%
+V0942,26/11/2026,André Cardoso,Ana,WhatsApp,P04,1,0%
+V0942,26/11/2026,André Cardoso,Ana,WhatsApp,P05,1,0%
+V0943,26/11/2026,André Barros,Ana,WhatsApp,P05,1,0%
+V0944,26/11/2026,João Esteves,Ana,Instagram,P06,1,5%
+V0945,26/11/2026,Diego Gomes,Bruno,Loja,P07,1,0%
+V0945,26/11/2026,Diego Gomes,Bruno,Loja,P01,2,0%
+V0946,27/11/2026,Camila Farias,Loja online,Site,P06,1,0%
+V0947,27/11/2026,Larissa Gomes,Loja online,Site,P05,1,0%
+V0947,27/11/2026,Larissa Gomes,Loja online,Site,P12,1,0%
+V0947,27/11/2026,Larissa Gomes,Loja online,Site,P03,1,0%
+V0948,27/11/2026,Gustavo Pires,Bruno,WhatsApp,P10,3,0%
+V0949,28/11/2026,Mariana Lima,Carla,Loja,P11,1,5%
+V0949,28/11/2026,Mariana Lima,Carla,Loja,P10,1,10%
+V0950,28/11/2026,Larissa Gomes,Carla,WhatsApp,P14,2,0%
+V0951,28/11/2026,Rafael Cardoso,Bruno,Loja,P10,1,5%
+V0951,28/11/2026,Rafael Cardoso,Bruno,Loja,P01,1,0%
+V0952,28/11/2026,Rafael Dias,Bruno,Instagram,P02,1,5%
+V0953,28/11/2026,André Barros,Bruno,Loja,P12,1,0%
+V0954,30/11/2026,João Moura,Ana,Instagram,P01,1,0%
+V0954,30/11/2026,João Moura,Ana,Instagram,P05,1,0%
+V0954,30/11/2026,João Moura,Ana,Instagram,P11,1,5%
+V0955,30/11/2026,Aline Farias,Loja online,Site,P12,1,0%
+V0955,30/11/2026,Aline Farias,Loja online,Site,P07,2,0%
+V0956,30/11/2026,André Pires,Bruno,Loja,P11,2,0%
+V0956,30/11/2026,André Pires,Bruno,Loja,P07,2,0%
+V0957,30/11/2026,Aline Esteves,Carla,Instagram,P03,1,0%
+V0957,30/11/2026,Aline Esteves,Carla,Instagram,P11,1,10%
+V0958,01/12/2026,Diego Moura,Ana,WhatsApp,P11,1,10%
+V0958,01/12/2026,Diego Moura,Ana,WhatsApp,P07,1,5%
+V0959,01/12/2026,Rafael Cardoso,Loja online,Site,P02,1,0%
+V0960,01/12/2026,Lucas Cardoso,Ana,WhatsApp,P02,1,0%
+V0960,01/12/2026,Lucas Cardoso,Ana,WhatsApp,P01,2,0%
+V0961,01/12/2026,João Pires,Loja online,Site,P10,1,0%
+V0961,01/12/2026,João Pires,Loja online,Site,P11,2,0%
+V0962,01/12/2026,Diego Gomes,Bruno,WhatsApp,P14,2,5%
+V0963,02/12/2026,Fernanda Moura,Ana,Loja,P11,1,10%
+V0964,02/12/2026,Camila Farias,Ana,WhatsApp,P04,1,0%
+V0964,02/12/2026,Camila Farias,Ana,WhatsApp,P04,2,10%
+V0965,02/12/2026,Felipe Pires,Ana,Loja,P10,3,10%
+V0965,02/12/2026,Felipe Pires,Ana,Loja,P11,1,0%
+V0966,02/12/2026,André Esteves,Bruno,WhatsApp,P12,2,0%
+V0967,02/12/2026,Felipe Gomes,Ana,WhatsApp,P12,1,0%
+V0968,02/12/2026,João Pires,Ana,Instagram,P10,1,5%
+V0969,03/12/2026,Diego Moura,Carla,Instagram,P06,1,0%
+V0970,03/12/2026,Larissa Lima,Bruno,Loja,P02,2,0%
+V0971,03/12/2026,Patrícia Gomes,Bruno,WhatsApp,P05,1,5%
+V0972,03/12/2026,Lucas Dias,Carla,WhatsApp,P11,1,0%
+V0973,04/12/2026,Gustavo Pires,Loja online,Site,P01,1,10%
+V0973,04/12/2026,Gustavo Pires,Loja online,Site,P04,2,0%
+V0974,04/12/2026,Marcelo Almeida,Ana,Instagram,P12,1,0%
+V0975,04/12/2026,André Esteves,Carla,WhatsApp,P04,1,0%
+V0976,04/12/2026,André Cardoso,Carla,Loja,P11,1,0%
+V0976,04/12/2026,André Cardoso,Carla,Loja,P02,3,0%
+V0977,05/12/2026,Diego Moura,Ana,WhatsApp,P11,2,0%
+V0977,05/12/2026,Diego Moura,Ana,WhatsApp,P14,3,0%
+V0978,05/12/2026,Diego Farias,Loja online,Site,P04,1,0%
+V0979,05/12/2026,Felipe Farias,Carla,Loja,P04,1,0%
+V0979,05/12/2026,Felipe Farias,Carla,Loja,P01,2,0%
+V0980,05/12/2026,Diego Gomes,Loja online,Site,P02,1,5%
+V0981,05/12/2026,Rafael Gomes,Loja online,Site,P01,1,0%
+V0982,05/12/2026,Camila Cardoso,Bruno,WhatsApp,P07,1,5%
+V0982,05/12/2026,Camila Cardoso,Bruno,WhatsApp,P04,2,5%
+V0983,07/12/2026,Larissa Gomes,Ana,Loja,P10,1,0%
+V0984,07/12/2026,André Cardoso,Carla,Loja,P02,1,0%
+V0984,07/12/2026,André Cardoso,Carla,Loja,P10,2,0%
+V0985,07/12/2026,Felipe Gomes,Carla,WhatsApp,P01,1,5%
+V0986,07/12/2026,Patrícia Barros,Loja online,Site,P02,1,5%
+V0986,07/12/2026,Patrícia Barros,Loja online,Site,P05,1,0%
+V0986,07/12/2026,Patrícia Barros,Loja online,Site,P10,1,0%
+V0987,08/12/2026,Patrícia Moura,Ana,WhatsApp,P02,1,0%
+V0988,08/12/2026,Camila Farias,Carla,Instagram,P11,3,0%
+V0989,08/12/2026,João Barros,Ana,Loja,P10,1,0%
+V0990,09/12/2026,João Esteves,Ana,Instagram,P10,2,0%
+V0990,09/12/2026,João Esteves,Ana,Instagram,P12,3,0%
+V0991,09/12/2026,André Cardoso,Carla,Loja,P11,2,5%
+V0992,09/12/2026,Diego Gomes,Loja online,Site,P07,1,5%
+V0993,10/12/2026,Patrícia Esteves,Carla,Loja,P02,1,5%
+V0993,10/12/2026,Patrícia Esteves,Carla,Loja,P04,3,0%
+V0994,10/12/2026,Rafael Gomes,Carla,Instagram,P01,1,0%
+V0995,10/12/2026,Camila Pires,Bruno,WhatsApp,P10,1,10%
+V0995,10/12/2026,Camila Pires,Bruno,WhatsApp,P04,1,0%
+V0996,11/12/2026,Gustavo Pires,Bruno,Loja,P01,1,5%
+V0996,11/12/2026,Gustavo Pires,Bruno,Loja,P12,1,0%
+V0997,11/12/2026,André Barros,Loja online,Site,P01,1,10%
+V0997,11/12/2026,André Barros,Loja online,Site,P11,3,0%
+V0997,11/12/2026,André Barros,Loja online,Site,P14,2,0%
+V0998,11/12/2026,Beatriz Lima,Loja online,Site,P11,1,10%
+V0999,11/12/2026,Camila Farias,Bruno,Loja,P04,2,5%
+V0999,11/12/2026,Camila Farias,Bruno,Loja,P10,1,0%
+V1000,12/12/2026,Helena Prado,Loja online,Site,P13,1,0%
+V1001,12/12/2026,Larissa Dias,Loja online,Site,P01,1,0%
+V1002,12/12/2026,Beatriz Lima,Carla,Loja,P06,1,0%
+V1002,12/12/2026,Beatriz Lima,Carla,Loja,P10,1,0%
+V1003,14/12/2026,Beatriz Lima,Carla,Instagram,P14,2,10%
+V1003,14/12/2026,Beatriz Lima,Carla,Instagram,P14,1,0%
+V1004,14/12/2026,André Cardoso,Loja online,Site,P08,1,10%
+V1005,15/12/2026,André Barros,Bruno,WhatsApp,P10,2,0%
+V1006,15/12/2026,Vitor Saraiva,Loja online,Site,P05,2,5%
+V1006,15/12/2026,Vitor Saraiva,Loja online,Site,P11,2,0%
+V1007,15/12/2026,André Barros,Bruno,Loja,P03,1,0%
+V1008,16/12/2026,Gustavo Dias,Loja online,Site,P07,1,5%
+V1009,16/12/2026,André Pires,Bruno,Loja,P01,1,0%
+V1010,16/12/2026,Lucas Pires,Carla,Loja,P10,1,5%
+V1011,16/12/2026,Camila Farias,Ana,Instagram,P06,1,0%
+V1011,16/12/2026,Camila Farias,Ana,Instagram,P14,1,0%
+V1012,17/12/2026,Larissa Dias,Bruno,Loja,P14,1,0%
+V1012,17/12/2026,Larissa Dias,Bruno,Loja,P04,1,0%
+V1013,17/12/2026,André Barros,Loja online,Site,P12,1,0%
+V1014,17/12/2026,Aline Moura,Ana,Loja,P11,1,0%
+V1015,17/12/2026,Larissa Dias,Carla,WhatsApp,P05,1,0%
+V1016,17/12/2026,Juliana Esteves,Bruno,Instagram,P08,2,0%
+V1017,17/12/2026,Vitor Saraiva,Ana,Loja,P10,1,0%
+V1017,17/12/2026,Vitor Saraiva,Ana,Loja,P07,1,0%

@@ -1,0 +1,25 @@
+Matrícula,Nome,Cargo,Setor,Admissão,Nascimento,Salário,Desligamento
+F001,Otávio Lopes,Recepcionista,Atendimento,30/11/2019,02/01/1976,"2250,00",
+F002,Samuel Macedo,Recepcionista,Atendimento,02/01/2020,28/07/1982,"1930,00",
+F003,Marcos Rocha,Recepcionista,Atendimento,25/12/2024,06/07/1974,"2090,00",
+F004,Wesley Prado,Técnico(a) de enfermagem,Assistencial,10/02/2024,06/11/1996,"2700,00",
+F005,Raquel Rocha,Técnico(a) de enfermagem,Assistencial,04/10/2023,02/08/1976,"2690,00",
+F006,Tatiane Queiroz,Técnico(a) de enfermagem,Assistencial,07/04/2020,11/01/2001,"2950,00",15/08/2026
+F007,Gabriel Rocha,Técnico(a) de enfermagem,Assistencial,02/07/2024,27/06/1973,"2820,00",
+F008,Flávia Oliveira,Técnico(a) de enfermagem,Assistencial,31/01/2025,26/08/1991,"2710,00",
+F009,Paula Teixeira,Técnico(a) de enfermagem,Assistencial,30/03/2017,23/03/1980,"2620,00",
+F010,Kátia Rocha,Enfermeiro(a),Assistencial,06/11/2021,04/12/1979,"4580,00",
+F011,Jéssica Campos,Enfermeiro(a),Assistencial,16/04/2024,12/11/1995,"5120,00",
+F012,Mônica Araújo,Fisioterapeuta,Assistencial,06/09/2024,02/06/1993,"4030,00",
+F013,Carlos Queiroz,Fisioterapeuta,Assistencial,12/07/2025,10/10/2000,"3980,00",
+F014,Bruna Duarte,Fisioterapeuta,Assistencial,17/08/2021,13/03/1998,"4110,00",
+F015,Helena Queiroz,Auxiliar administrativo,Administrativo,12/02/2021,16/11/2003,"2140,00",07/07/2026
+F016,Eduardo Batista,Auxiliar administrativo,Administrativo,13/02/2018,13/05/1981,"2230,00",
+F017,Leonardo Prado,Analista financeiro,Administrativo,04/08/2017,01/07/1991,"3760,00",
+F018,Adriana Lopes,Auxiliar de limpeza,Apoio,17/11/2024,07/06/1997,"1930,00",
+F019,Igor Prado,Auxiliar de limpeza,Apoio,20/02/2025,02/03/2002,"1860,00",
+F020,Luana Araújo,Coordenador(a),Gestão,12/05/2023,28/03/1973,"6710,00",
+F021,Daniela Batista,Técnico(a) de enfermagem,Assistencial,08/07/2026,12/01/2001,"2720,00",
+F022,Yasmin Neves,Recepcionista,Atendimento,13/10/2026,08/12/1977,"2230,00",
+F023,Vinícius Vieira,Fisioterapeuta,Assistencial,14/12/2019,08/07/1994,"4040,00",01/07/2026
+F024,Nathalia Vieira,Auxiliar de limpeza,Apoio,01/01/2023,20/07/1991,"1720,00",

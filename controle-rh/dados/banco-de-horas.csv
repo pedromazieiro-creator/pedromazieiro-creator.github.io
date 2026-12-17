@@ -1,0 +1,353 @@
+Data,Matrícula,Horas,Motivo
+01/07/2026,F022,2,Cobertura de folga
+02/07/2026,F001,-4,Saída antecipada
+02/07/2026,F004,1,Mutirão de atendimentos
+02/07/2026,F006,6,Cobertura de folga
+02/07/2026,F007,4,Cobertura de folga
+03/07/2026,F003,-4,Compensação de horas
+03/07/2026,F007,3,Fechamento do mês
+03/07/2026,F016,2,Fechamento do mês
+04/07/2026,F006,-4,Compensação de horas
+04/07/2026,F012,-8,Saída antecipada
+05/07/2026,F006,2,Mutirão de atendimentos
+05/07/2026,F011,-1,Saída antecipada
+05/07/2026,F014,2,Cobertura de folga
+05/07/2026,F016,6,Plantão extra
+06/07/2026,F002,2,Mutirão de atendimentos
+06/07/2026,F004,4,Fechamento do mês
+07/07/2026,F001,1,Fechamento do mês
+07/07/2026,F017,-8,Saída antecipada
+08/07/2026,F004,2,Mutirão de atendimentos
+08/07/2026,F011,-1,Saída antecipada
+09/07/2026,F021,3,Plantão extra
+10/07/2026,F002,4,Fechamento do mês
+11/07/2026,F005,2,Fechamento do mês
+12/07/2026,F012,2,Mutirão de atendimentos
+12/07/2026,F022,-2,Atraso
+13/07/2026,F002,-1,Compensação de horas
+13/07/2026,F003,1,Cobertura de folga
+14/07/2026,F014,-4,Atraso
+15/07/2026,F021,-1,Compensação de horas
+16/07/2026,F001,1,Cobertura de folga
+16/07/2026,F003,3,Plantão extra
+16/07/2026,F010,-2,Compensação de horas
+16/07/2026,F021,-1,Atraso
+17/07/2026,F009,2,Fechamento do mês
+18/07/2026,F001,3,Cobertura de folga
+19/07/2026,F008,4,Mutirão de atendimentos
+20/07/2026,F013,-1,Atraso
+21/07/2026,F007,6,Fechamento do mês
+21/07/2026,F009,1,Fechamento do mês
+22/07/2026,F006,2,Cobertura de folga
+22/07/2026,F008,-1,Saída antecipada
+22/07/2026,F017,1,Mutirão de atendimentos
+22/07/2026,F021,-4,Saída antecipada
+23/07/2026,F013,2,Fechamento do mês
+25/07/2026,F003,6,Fechamento do mês
+26/07/2026,F013,1,Cobertura de folga
+26/07/2026,F021,4,Cobertura de folga
+27/07/2026,F002,4,Mutirão de atendimentos
+27/07/2026,F009,-8,Saída antecipada
+28/07/2026,F001,-8,Compensação de horas
+28/07/2026,F013,6,Mutirão de atendimentos
+28/07/2026,F022,6,Cobertura de folga
+29/07/2026,F009,-1,Compensação de horas
+29/07/2026,F011,2,Plantão extra
+29/07/2026,F013,-1,Atraso
+29/07/2026,F016,1,Fechamento do mês
+30/07/2026,F001,4,Plantão extra
+30/07/2026,F003,1,Cobertura de folga
+30/07/2026,F004,-4,Atraso
+30/07/2026,F009,4,Mutirão de atendimentos
+30/07/2026,F013,1,Cobertura de folga
+30/07/2026,F014,2,Cobertura de folga
+31/07/2026,F001,3,Mutirão de atendimentos
+01/08/2026,F001,2,Fechamento do mês
+01/08/2026,F008,6,Mutirão de atendimentos
+01/08/2026,F016,3,Fechamento do mês
+02/08/2026,F001,4,Cobertura de folga
+02/08/2026,F005,-4,Atraso
+02/08/2026,F010,-4,Saída antecipada
+02/08/2026,F013,3,Cobertura de folga
+02/08/2026,F016,1,Cobertura de folga
+03/08/2026,F001,4,Fechamento do mês
+03/08/2026,F004,-1,Compensação de horas
+04/08/2026,F007,3,Fechamento do mês
+04/08/2026,F012,4,Mutirão de atendimentos
+04/08/2026,F013,-4,Atraso
+04/08/2026,F021,-4,Saída antecipada
+05/08/2026,F006,2,Plantão extra
+05/08/2026,F007,2,Mutirão de atendimentos
+05/08/2026,F009,4,Mutirão de atendimentos
+05/08/2026,F016,2,Mutirão de atendimentos
+06/08/2026,F021,3,Fechamento do mês
+06/08/2026,F022,6,Plantão extra
+08/08/2026,F009,1,Fechamento do mês
+08/08/2026,F011,1,Plantão extra
+08/08/2026,F016,3,Plantão extra
+09/08/2026,F021,4,Cobertura de folga
+10/08/2026,F008,1,Plantão extra
+10/08/2026,F012,1,Fechamento do mês
+10/08/2026,F017,6,Fechamento do mês
+12/08/2026,F006,6,Mutirão de atendimentos
+12/08/2026,F008,1,Fechamento do mês
+12/08/2026,F009,3,Fechamento do mês
+13/08/2026,F002,3,Plantão extra
+13/08/2026,F008,2,Plantão extra
+13/08/2026,F010,2,Plantão extra
+14/08/2026,F005,-8,Compensação de horas
+14/08/2026,F007,3,Cobertura de folga
+14/08/2026,F014,1,Mutirão de atendimentos
+14/08/2026,F017,-1,Saída antecipada
+15/08/2026,F002,-8,Atraso
+16/08/2026,F011,4,Fechamento do mês
+17/08/2026,F002,4,Fechamento do mês
+17/08/2026,F012,4,Fechamento do mês
+18/08/2026,F004,2,Plantão extra
+18/08/2026,F014,2,Fechamento do mês
+18/08/2026,F017,6,Fechamento do mês
+18/08/2026,F021,1,Mutirão de atendimentos
+20/08/2026,F001,1,Plantão extra
+20/08/2026,F009,-1,Saída antecipada
+20/08/2026,F011,3,Plantão extra
+20/08/2026,F022,-1,Atraso
+21/08/2026,F016,3,Plantão extra
+22/08/2026,F013,1,Plantão extra
+23/08/2026,F017,-4,Atraso
+25/08/2026,F011,2,Plantão extra
+26/08/2026,F011,3,Plantão extra
+26/08/2026,F021,-4,Saída antecipada
+27/08/2026,F012,2,Plantão extra
+28/08/2026,F004,-8,Atraso
+28/08/2026,F005,2,Plantão extra
+29/08/2026,F011,1,Mutirão de atendimentos
+30/08/2026,F007,2,Mutirão de atendimentos
+30/08/2026,F008,2,Fechamento do mês
+30/08/2026,F022,3,Plantão extra
+01/09/2026,F021,-4,Compensação de horas
+02/09/2026,F003,1,Plantão extra
+02/09/2026,F004,-1,Saída antecipada
+03/09/2026,F002,2,Plantão extra
+03/09/2026,F003,1,Plantão extra
+03/09/2026,F005,3,Fechamento do mês
+04/09/2026,F001,2,Plantão extra
+04/09/2026,F009,4,Plantão extra
+04/09/2026,F010,-2,Atraso
+05/09/2026,F001,2,Plantão extra
+06/09/2026,F001,4,Cobertura de folga
+06/09/2026,F009,-8,Saída antecipada
+07/09/2026,F001,3,Mutirão de atendimentos
+07/09/2026,F008,4,Plantão extra
+07/09/2026,F009,6,Plantão extra
+07/09/2026,F013,2,Fechamento do mês
+08/09/2026,F002,-1,Atraso
+08/09/2026,F005,2,Mutirão de atendimentos
+08/09/2026,F022,3,Mutirão de atendimentos
+09/09/2026,F004,3,Plantão extra
+09/09/2026,F010,2,Mutirão de atendimentos
+11/09/2026,F008,2,Cobertura de folga
+11/09/2026,F012,-8,Atraso
+11/09/2026,F016,2,Mutirão de atendimentos
+12/09/2026,F001,2,Mutirão de atendimentos
+12/09/2026,F004,3,Plantão extra
+12/09/2026,F016,6,Mutirão de atendimentos
+12/09/2026,F021,4,Cobertura de folga
+13/09/2026,F002,4,Cobertura de folga
+13/09/2026,F008,2,Cobertura de folga
+13/09/2026,F010,2,Cobertura de folga
+13/09/2026,F013,-1,Saída antecipada
+14/09/2026,F001,3,Plantão extra
+14/09/2026,F004,6,Fechamento do mês
+15/09/2026,F008,3,Plantão extra
+15/09/2026,F017,2,Plantão extra
+17/09/2026,F005,2,Fechamento do mês
+17/09/2026,F009,1,Cobertura de folga
+18/09/2026,F001,6,Plantão extra
+18/09/2026,F004,-1,Atraso
+18/09/2026,F005,6,Cobertura de folga
+18/09/2026,F017,3,Plantão extra
+20/09/2026,F007,4,Mutirão de atendimentos
+20/09/2026,F021,4,Fechamento do mês
+21/09/2026,F014,3,Cobertura de folga
+22/09/2026,F013,-1,Compensação de horas
+22/09/2026,F014,1,Cobertura de folga
+23/09/2026,F008,-4,Compensação de horas
+23/09/2026,F016,2,Plantão extra
+23/09/2026,F017,6,Cobertura de folga
+24/09/2026,F009,-1,Saída antecipada
+26/09/2026,F004,3,Plantão extra
+26/09/2026,F009,-4,Saída antecipada
+26/09/2026,F010,-2,Atraso
+27/09/2026,F017,-8,Compensação de horas
+28/09/2026,F011,-2,Compensação de horas
+29/09/2026,F007,3,Plantão extra
+29/09/2026,F016,1,Mutirão de atendimentos
+01/10/2026,F002,-1,Atraso
+01/10/2026,F016,-8,Compensação de horas
+01/10/2026,F021,1,Plantão extra
+02/10/2026,F002,3,Fechamento do mês
+02/10/2026,F013,-1,Atraso
+03/10/2026,F004,1,Cobertura de folga
+03/10/2026,F013,-2,Saída antecipada
+04/10/2026,F011,2,Fechamento do mês
+06/10/2026,F001,2,Fechamento do mês
+06/10/2026,F013,2,Cobertura de folga
+06/10/2026,F017,2,Plantão extra
+08/10/2026,F002,2,Mutirão de atendimentos
+08/10/2026,F010,-1,Compensação de horas
+08/10/2026,F011,3,Plantão extra
+09/10/2026,F002,2,Cobertura de folga
+10/10/2026,F003,6,Plantão extra
+10/10/2026,F004,2,Plantão extra
+10/10/2026,F010,1,Cobertura de folga
+10/10/2026,F013,6,Cobertura de folga
+10/10/2026,F021,3,Plantão extra
+10/10/2026,F022,-1,Atraso
+11/10/2026,F014,2,Fechamento do mês
+11/10/2026,F017,3,Plantão extra
+11/10/2026,F022,-2,Saída antecipada
+12/10/2026,F002,-8,Atraso
+12/10/2026,F017,2,Plantão extra
+13/10/2026,F001,-1,Compensação de horas
+13/10/2026,F011,-1,Atraso
+13/10/2026,F016,-1,Compensação de horas
+14/10/2026,F010,1,Cobertura de folga
+14/10/2026,F022,2,Mutirão de atendimentos
+15/10/2026,F005,2,Cobertura de folga
+15/10/2026,F010,6,Plantão extra
+15/10/2026,F014,4,Mutirão de atendimentos
+15/10/2026,F016,2,Plantão extra
+15/10/2026,F021,3,Cobertura de folga
+15/10/2026,F022,2,Fechamento do mês
+16/10/2026,F002,2,Mutirão de atendimentos
+17/10/2026,F008,-4,Compensação de horas
+18/10/2026,F002,6,Fechamento do mês
+18/10/2026,F009,2,Mutirão de atendimentos
+18/10/2026,F010,-8,Compensação de horas
+18/10/2026,F017,6,Mutirão de atendimentos
+19/10/2026,F002,3,Fechamento do mês
+19/10/2026,F005,-4,Atraso
+19/10/2026,F021,-4,Saída antecipada
+20/10/2026,F005,-1,Atraso
+20/10/2026,F009,-4,Compensação de horas
+21/10/2026,F010,2,Plantão extra
+21/10/2026,F012,3,Mutirão de atendimentos
+21/10/2026,F013,6,Plantão extra
+22/10/2026,F001,6,Cobertura de folga
+22/10/2026,F012,3,Mutirão de atendimentos
+23/10/2026,F009,4,Plantão extra
+23/10/2026,F010,-8,Saída antecipada
+25/10/2026,F002,3,Fechamento do mês
+25/10/2026,F008,3,Mutirão de atendimentos
+26/10/2026,F012,2,Fechamento do mês
+26/10/2026,F022,-4,Saída antecipada
+27/10/2026,F012,-2,Atraso
+30/10/2026,F002,-2,Saída antecipada
+30/10/2026,F005,-1,Saída antecipada
+30/10/2026,F009,2,Fechamento do mês
+30/10/2026,F013,2,Cobertura de folga
+30/10/2026,F014,1,Cobertura de folga
+31/10/2026,F007,1,Mutirão de atendimentos
+01/11/2026,F007,6,Fechamento do mês
+01/11/2026,F013,2,Fechamento do mês
+01/11/2026,F022,2,Mutirão de atendimentos
+02/11/2026,F003,-1,Compensação de horas
+02/11/2026,F007,3,Fechamento do mês
+02/11/2026,F014,2,Fechamento do mês
+02/11/2026,F016,2,Fechamento do mês
+03/11/2026,F005,-1,Saída antecipada
+03/11/2026,F007,4,Fechamento do mês
+03/11/2026,F009,-2,Saída antecipada
+03/11/2026,F010,4,Mutirão de atendimentos
+03/11/2026,F012,-8,Compensação de horas
+04/11/2026,F005,-2,Compensação de horas
+04/11/2026,F016,-4,Saída antecipada
+04/11/2026,F017,-8,Atraso
+05/11/2026,F010,1,Plantão extra
+06/11/2026,F010,-1,Compensação de horas
+06/11/2026,F012,-2,Atraso
+06/11/2026,F021,-1,Compensação de horas
+07/11/2026,F004,-2,Atraso
+07/11/2026,F010,-8,Atraso
+08/11/2026,F014,2,Cobertura de folga
+10/11/2026,F014,-1,Atraso
+11/11/2026,F001,2,Cobertura de folga
+11/11/2026,F010,2,Fechamento do mês
+11/11/2026,F013,3,Plantão extra
+11/11/2026,F021,6,Cobertura de folga
+12/11/2026,F001,2,Fechamento do mês
+12/11/2026,F003,2,Plantão extra
+13/11/2026,F011,2,Fechamento do mês
+13/11/2026,F013,4,Mutirão de atendimentos
+14/11/2026,F003,2,Plantão extra
+14/11/2026,F009,2,Mutirão de atendimentos
+14/11/2026,F022,1,Plantão extra
+15/11/2026,F014,-2,Atraso
+15/11/2026,F017,2,Plantão extra
+15/11/2026,F022,1,Cobertura de folga
+16/11/2026,F010,-2,Saída antecipada
+16/11/2026,F012,3,Fechamento do mês
+16/11/2026,F021,6,Cobertura de folga
+17/11/2026,F003,4,Plantão extra
+18/11/2026,F008,-2,Compensação de horas
+18/11/2026,F014,6,Mutirão de atendimentos
+18/11/2026,F016,3,Plantão extra
+19/11/2026,F009,1,Plantão extra
+19/11/2026,F011,1,Mutirão de atendimentos
+20/11/2026,F003,1,Cobertura de folga
+20/11/2026,F013,6,Cobertura de folga
+20/11/2026,F016,2,Cobertura de folga
+21/11/2026,F003,-4,Saída antecipada
+21/11/2026,F012,6,Cobertura de folga
+21/11/2026,F016,3,Plantão extra
+22/11/2026,F002,3,Plantão extra
+22/11/2026,F004,4,Fechamento do mês
+22/11/2026,F008,3,Mutirão de atendimentos
+23/11/2026,F002,6,Plantão extra
+23/11/2026,F009,2,Mutirão de atendimentos
+23/11/2026,F013,1,Cobertura de folga
+23/11/2026,F014,3,Fechamento do mês
+23/11/2026,F016,4,Cobertura de folga
+24/11/2026,F016,4,Fechamento do mês
+25/11/2026,F008,3,Cobertura de folga
+25/11/2026,F009,-1,Compensação de horas
+25/11/2026,F016,2,Fechamento do mês
+26/11/2026,F008,1,Plantão extra
+27/11/2026,F005,6,Plantão extra
+27/11/2026,F017,1,Fechamento do mês
+28/11/2026,F012,6,Fechamento do mês
+28/11/2026,F014,-4,Atraso
+28/11/2026,F017,-1,Saída antecipada
+29/11/2026,F021,3,Cobertura de folga
+29/11/2026,F022,-1,Saída antecipada
+30/11/2026,F008,2,Cobertura de folga
+30/11/2026,F009,-1,Atraso
+30/11/2026,F011,-4,Saída antecipada
+30/11/2026,F014,1,Cobertura de folga
+01/12/2026,F013,-1,Compensação de horas
+01/12/2026,F017,-1,Atraso
+02/12/2026,F005,3,Fechamento do mês
+02/12/2026,F008,3,Plantão extra
+03/12/2026,F003,1,Fechamento do mês
+03/12/2026,F013,6,Fechamento do mês
+04/12/2026,F017,-1,Atraso
+05/12/2026,F005,2,Cobertura de folga
+05/12/2026,F012,1,Cobertura de folga
+06/12/2026,F001,4,Mutirão de atendimentos
+06/12/2026,F008,-1,Atraso
+07/12/2026,F002,6,Cobertura de folga
+07/12/2026,F003,1,Fechamento do mês
+07/12/2026,F005,6,Mutirão de atendimentos
+07/12/2026,F011,2,Cobertura de folga
+07/12/2026,F016,-8,Atraso
+08/12/2026,F017,-4,Compensação de horas
+09/12/2026,F009,-1,Compensação de horas
+09/12/2026,F012,-2,Saída antecipada
+10/12/2026,F002,3,Plantão extra
+10/12/2026,F016,3,Plantão extra
+11/12/2026,F002,2,Fechamento do mês
+12/12/2026,F001,6,Plantão extra
+13/12/2026,F008,2,Mutirão de atendimentos
+14/12/2026,F010,-1,Compensação de horas
+15/12/2026,F013,1,Cobertura de folga
+16/12/2026,F014,2,Cobertura de folga
