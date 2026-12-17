@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle de RH · demonstração</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div>
+    <p class="marca">Controle de RH</p>
+    <p class="sub">Clínica Bem Viver · empresa fictícia · dados de demonstração</p>
+  </div>
+  <nav class="abas" role="tablist">
+    <button class="ativa" data-aba="painel">Painel</button>
+    <button data-aba="equipe">Equipe</button>
+    <button data-aba="ferias">Férias</button>
+    <button data-aba="folha">Folha</button>
+  </nav>
+</header>
+
+<main>
+  <section id="painel" class="aba ativa">
+    <div class="kpis" id="kpis"></div>
+    <div class="duas">
+      <div class="cartao"><h2>Atenção com férias</h2><div id="alertas"></div></div>
+      <div class="cartao"><h2>Pessoas por setor</h2><div id="setores"></div>
+        <h2 style="margin-top:20px">Aniversariantes do mês</h2><div id="aniversarios"></div></div>
+    </div>
+  </section>
+
+  <section id="equipe" class="aba">
+    <div class="cartao">
+      <div class="barra">
+        <h2>Equipe</h2>
+        <select id="filtro-setor"></select>
+        <label class="check"><input type="checkbox" id="mostrar-desl"> Mostrar desligados</label>
+        <button id="reset" class="sec">Restaurar exemplo</button>
+      </div>
+      <div class="tabela-wrap"><table id="tabela"></table></div>
+    </div>
+  </section>
+
+  <section id="ferias" class="aba">
+    <form id="nova-ferias" class="cartao form">
+      <h2>Programar férias</h2>
+      <label class="largo">Funcionário<select name="matricula"></select></label>
+      <label>Início<input type="date" name="inicio" required></label>
+      <label>Dias<input type="number" name="dias" min="5" max="30" value="30" required></label>
+      <button type="submit">Programar</button>
+      <p class="nota" id="aviso-ferias" style="grid-column:1/-1;margin:0"></p>
+    </form>
+    <div class="cartao"><h2>Calendário de férias</h2><div class="tabela-wrap"><table id="tabela-ferias"></table></div></div>
+  </section>
+
+  <section id="folha" class="aba">
+    <div class="cartao"><h2>Custo mensal estimado por setor</h2>
+      <div class="tabela-wrap"><table id="tabela-folha"></table></div>
+      <p class="nota">Salário + FGTS (8%) + provisão de 13º (1/12) + provisão de férias com 1/3. Estimativa para empresa do Simples Nacional, sem INSS patronal; não substitui o cálculo da contabilidade.</p>
+    </div>
+  </section>
+</main>
+
+<footer>Demonstração com dados fictícios. O que você alterar fica só no seu navegador.</footer>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
