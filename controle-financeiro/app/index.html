@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Finanças</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="menu">
+    <div class="logo"><span class="logo-marca">A</span><div><strong>Aurora Finanças</strong><small id="empresa">Café Aurora</small></div></div>
+    <nav>
+      <button class="ativo" data-tela="inicio"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>Como estou</button>
+      <button data-tela="lancar"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>Lançar</button>
+      <button data-tela="contas"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Contas <span class="bolha" id="bolha-contas"></span></button>
+      <button data-tela="relatorio"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v9l7 4"/><circle cx="12" cy="12" r="9"/></svg></span>Para onde foi</button>
+      <button data-tela="historico"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>Histórico</button>
+    </nav>
+    <p class="modo" id="modo"></p>
+  </aside>
+
+  <main>
+    <!-- ======== Como estou ======== -->
+    <section id="inicio" class="tela ativa">
+      <header class="cab">
+        <div><p class="data" id="hoje-texto"></p><h1 id="saudacao">Bom dia!</h1></div>
+        <button class="btn" data-ir="lancar">＋ Lançar movimento</button>
+      </header>
+
+      <div class="destaque" id="destaque"></div>
+
+      <div class="grade">
+        <article class="cartao" id="c-folego"></article>
+        <article class="cartao" id="c-equilibrio"></article>
+        <article class="cartao largo" id="c-semana"></article>
+        <article class="cartao largo" id="c-meses"></article>
+        <article class="cartao largo" id="c-alertas"></article>
+      </div>
+    </section>
+
+    <!-- ======== Lançar ======== -->
+    <section id="lancar" class="tela">
+      <header class="cab"><div><p class="data">Novo movimento</p><h1>O que aconteceu?</h1></div></header>
+      <form id="form" class="cartao form">
+        <div class="tipo">
+          <label><input type="radio" name="tipo" value="entrada" checked><span>↓ Entrou dinheiro</span></label>
+          <label><input type="radio" name="tipo" value="saida"><span>↑ Saiu dinheiro</span></label>
+        </div>
+        <label class="valor">Valor<div><span>R$</span><input name="valor" inputmode="decimal" placeholder="0,00" required autocomplete="off"></div></label>
+        <label>Descrição<input name="descricao" placeholder="Ex.: Vendas de sábado" required></label>
+        <fieldset><legend>Categoria</legend><div class="chips" id="chips"></div></fieldset>
+        <div class="linha">
+          <label>Data<input type="date" name="data" required></label>
+          <label>Vencimento<input type="date" name="vencimento"></label>
+          <label class="interruptor"><input type="checkbox" name="pago" checked><span></span>Já foi pago</label>
+        </div>
+        <button class="btn grande" type="submit">Salvar</button>
+        <p class="ok" id="ok"></p>
+      </form>
+    </section>
+
+    <!-- ======== Contas ======== -->
+    <section id="contas" class="tela">
+      <header class="cab"><div><p class="data">Contas a pagar e a receber</p><h1>O que está pendente</h1></div></header>
+      <div class="colunas">
+        <div><h2>Para pagar</h2><div id="lista-pagar"></div></div>
+        <div><h2>Para receber</h2><div id="lista-receber"></div></div>
+      </div>
+    </section>
+
+    <!-- ======== Para onde foi ======== -->
+    <section id="relatorio" class="tela">
+      <header class="cab">
+        <div><p class="data">Relatório</p><h1>Para onde foi o dinheiro</h1></div>
+        <select id="periodo" class="seletor"></select>
+      </header>
+      <div class="cartao">
+        <p class="frase" id="cem-frase"></p>
+        <div class="cem" id="cem"></div>
+        <div class="legenda-cem" id="cem-legenda"></div>
+      </div>
+      <div class="grade">
+        <article class="cartao largo" id="c-categorias"></article>
+      </div>
+      <details class="cartao detalhes">
+        <summary>Ver o demonstrativo completo (DRE)</summary>
+        <table id="dre"></table>
+      </details>
+    </section>
+
+    <!-- ======== Histórico ======== -->
+    <section id="historico" class="tela">
+      <header class="cab">
+        <div><p class="data">Histórico</p><h1>Tudo que entrou e saiu</h1></div>
+        <input id="busca" class="seletor" type="search" placeholder="Buscar…">
+      </header>
+      <div class="cartao"><div id="lista-hist"></div></div>
+      <p class="rodape"><button class="link" id="reset">Restaurar dados de exemplo</button></p>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
