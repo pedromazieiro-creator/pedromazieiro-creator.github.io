@@ -110,11 +110,11 @@ nav .links a:hover,nav .links a:focus-visible{opacity:1;text-decoration:underlin
 /* github */
 .code{background:var(--deep2);color:#fff}
 .code .lead{color:var(--lime)}
-.repo{display:block;background:#0a3a32;border:1px solid #1f5a4f;border-radius:16px;padding:22px;text-decoration:none}
-.repo:hover,.repo:focus-visible{border-color:var(--lime)}
-.repo p{color:#cfe3dc;margin:0 0 10px}
-.repo small{font-size:13px;color:#9fc7bb}
-.code .grid .repo.soon{border-style:dashed}
+.repo{display:flex;flex-direction:column;background:#0a3a32;border:1px solid #1f5a4f;border-radius:16px;padding:22px}
+.repo p{color:#cfe3dc;margin:0 0 6px}
+.repo small{font-size:13px;color:#9fc7bb;margin-bottom:16px}
+.repo .btns{margin-top:auto}
+.repo .btn{min-height:44px;padding:0 18px;font-size:15px}
 
 /* contato */
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
@@ -223,7 +223,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <section id="projetos" class="code band">
   <div class="wrap">
     <h2>Projetos no GitHub</h2>
-    <p class="lead">Sistemas e modelos abertos, com dados fictícios, para você ver como eu trabalho antes de contratar.</p>
+    <p class="lead">Três pequenos sistemas abertos, com dados fictícios, para você testar e ver como eu trabalho antes de contratar. Cada um tem planilha com fórmulas, demo no navegador e explicação.</p>
     <div class="grid" id="repos"></div>
     <div class="btns" style="margin-top:28px">
       <a class="btn" href="https://github.com/pedromazieiro-creator">Ver meu GitHub</a>
@@ -274,7 +274,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     ["Ajustes", "15 dias de ajustes inclusos depois da entrega."]
   ];
   const repos = [
-    ["Fluxo de caixa automático", "Pequeno sistema de controle financeiro: lançamentos, saldo projetado e alerta de vencimentos.", "Em breve", "https://github.com/pedromazieiro-creator"]
+    ["Controle financeiro", "Lançamentos, contas a pagar e a receber, fluxo de caixa, DRE e painel do mês.", "Exemplo: uma cafeteria", "controle-financeiro"],
+    ["Controle de vendas", "Pedidos, metas por vendedor, ranking de produtos e curva ABC de clientes.", "Exemplo: uma loja de decoração", "controle-vendas"],
+    ["Controle de RH", "Equipe, férias pela regra da CLT, banco de horas e folha por setor.", "Exemplo: uma clínica", "controle-rh"]
   ];
   const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 
@@ -287,8 +289,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   document.getElementById("steps").innerHTML = steps.map(([t, d]) =>
     `<div class="step"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
 
-  document.getElementById("repos").innerHTML = repos.map(([t, d, s, u]) =>
-    `<a class="repo soon" href="${esc(u)}"><h3>${esc(t)}</h3><p>${esc(d)}</p><small>${esc(s)}</small></a>`).join("");
+  document.getElementById("repos").innerHTML = repos.map(([t, d, s, f]) =>
+    `<div class="repo"><h3>${esc(t)}</h3><p>${esc(d)}</p><small>${esc(s)}, com dados fictícios</small><div class="btns"><a class="btn main" href="https://pedromazieiro-creator.github.io/${f}/demo/">Testar a demo</a><a class="btn" href="https://github.com/pedromazieiro-creator/pedromazieiro-creator.github.io/tree/main/${f}">Ver o código</a></div></div>`).join("");
 
   // gráfico fictício do painel
   const data = [["Jan",38,35],["Fev",36,37],["Mar",41,36],["Abr",43,38],["Mai",44,40],["Jun",48,40]];
